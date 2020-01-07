@@ -32,7 +32,7 @@ to create online HTML and PDF documentation.
 
 3) Where are the documentation files kept?
 
-   The RST source files for generating HTML and PDF are stored in the master branch of the repository under /doc/source/. 
+   The RST source files for generating HTML and PDF are stored in the master branch of the repository under [`/doc/source/`](https://github.com/CICE-Consortium/CICE/tree/master/doc/source). 
 
    Links to the "master" and static versions of CICE and Icepack documentation can be found in the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).   
 
