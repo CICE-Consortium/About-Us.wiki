@@ -36,26 +36,11 @@ To get started coding, take a look at the Developer Guide section of the model d
 ### Version control workflow
 CICE uses a forking and Pull Request (PR) workflow, so start by [forking][cice-fork] the repo to your GitHub account. We use feature branches for development, so please keep your pull requests self-contained, i.e. your pull request branch should be separate from `master` and should not contain unrelated changes.  
 
-A detailed overview of our [Git workflow][git-workflow], including a Git primer for less experienced users, is found on the [About-Us wiki][about-us].
-
-The column portion of the model, [Icepack][icepack], is included in CICE as a Git submodule. Submodules are a more advanced feature of Git that even experienced Git users might not have encountered, and we recommend getting comfortable with the concept.
-Some reading materials, in increasing level of complexity:
-- The [Submodules section][git-tower] of the Git Tower tutorial (introductory)
-- The [Submodules chapter][git-book-submodule] of the [Pro Git][pro-git] book (in depth)
-- The official Git documentation: [gitsubmodules][gitsubmodules], [git-submodule][git-submodule], [gitmodules][gitmodules] (reference)
-
-We strongly recommend you review the [Git workflow][git-workflow] page, which describes how to work with the Icepack submodule.  
+A detailed overview of our [Git workflow][git-workflow] includes a Git primer for less experienced users and guidance for working with the column portion of the model, [Icepack][icepack], which is included in CICE as a Git submodule. We strongly recommend you review the [Git workflow][git-workflow] page.  
 
 [cice-fork]: https://github.com/CICE-Consortium/CICE/fork
 [git-workflow]: https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance
-[about-us]: https://github.com/CICE-Consortium/About-Us/wiki
 [icepack]: https://github.com/CICE-Consortium/Icepack
-[git-book-submodule]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
-[pro-git]: https://git-scm.com/book/en/v2
-[git-tower]: https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/submodules
-[gitsubmodules]: https://git-scm.com/docs/gitsubmodules
-[git-submodule]: https://git-scm.com/docs/git-submodule
-[gitmodules]: https://git-scm.com/docs/gitmodules
 
 ### Testing
 Any contribution to CICE must be properly tested to ensure that code modifications do not unexpectedly change the model output.  This is a prerequisite for a PR to be reviewed.  The required level of testing is described briefly in our Software Development Practices, and both CICE and Icepack have thorough testing documentation linked from the [Resources][resources] index. For example, a detailed walk-through is available in the End-To-End Testing Procedure section of the User Guide in the CICE documentation.  
@@ -69,15 +54,11 @@ The CICE and Icepack model documentation source is in the `doc/source` folder of
 
 `https://external-builds.readthedocs.io/html/cice-consortium-cice/<pr-number>/index.html`, 
 
-so we can read the new, formatted docs when reviewing the PR.  When the PR is merged, the documentation is also automatically updated. We even have documentation about the documentation:  the [About-Us wiki][wiki-doc] has information about syntax, building the documentation locally, and Frequently Asked Questions.
+so we can read the new, formatted docs when reviewing the PR.  When the PR is merged, the documentation is also automatically updated. We even have documentation about the documentation: the [Documentation Workflow Document][wiki-doc] has information about syntax, building the documentation locally, and Frequently Asked Questions.
 
 [wiki-doc]: https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guidance
 
 ### Code review and merging process
-Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `master` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be [squashed-merged][squash] into the `master` branch. Any forward development at this point should happen in a new branch.
+Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `master` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be merged into the `master` branch. Any forward development at this point should happen in a new branch.
 
-A helpful hint: Use [GitHub Flavored Markdown][gfm] appropriately.
-
-[squash]: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#squash-and-merge-your-pull-request-commits
-[gfm]: https://help.github.com/en/github/writing-on-github
 
