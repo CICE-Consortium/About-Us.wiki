@@ -444,6 +444,19 @@ There are times where a PR is conflicting with the destination code, where the P
 
 ## Submodule Overview
 
+Submodules are a more advanced feature of Git that even experienced Git users might not have encountered.
+Here are some reading materials, in increasing level of complexity, about submodules:
+- The [Submodules section][git-tower] of the Git Tower tutorial (introductory)
+- The [Submodules chapter][git-book-submodule] of the [Pro Git][pro-git] book (in depth)
+- The official Git documentation: [gitsubmodules][gitsubmodules], [git-submodule][git-submodule], [gitmodules][gitmodules] (reference)
+
+[git-book-submodule]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
+[pro-git]: https://git-scm.com/book/en/v2
+[git-tower]: https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/submodules
+[gitsubmodules]: https://git-scm.com/docs/gitsubmodules
+[git-submodule]: https://git-scm.com/docs/git-submodule
+[gitmodules]: https://git-scm.com/docs/gitmodules
+
 Icepack is a submodule of CICE.  Submodules are pointers to specific versions in an external repository.  Working with Icepack in CICE is like working with a repository in a repository.  When Icepack is cloned by CICE as a submodule, a specific version of Icepack will be downloaded.  Without going into too much detail, Icepack will in a detached HEAD state which means it is a fixed version and cannot be modified easily.  
 
       git clone https://github.com/username/cice --recursive
