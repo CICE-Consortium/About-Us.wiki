@@ -13,7 +13,7 @@
 ### Consortium contact
 How do I contact the Consortium?
 
-**A:** You may contact the Consortium and interact with the community through the community liaison or posting to the Community bulletin board. More information can be found at https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium
+**A:** You may contact the Consortium and interact with the community through the community liaison or posting to the Community forum. More information can be found at https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium
 
 ### Contributing to the Consortium
 How do I contribute to the Consortium?
