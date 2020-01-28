@@ -10,7 +10,7 @@
 ### Frequently Asked Questions
 [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions))
 
-[Community Bulletin Board](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/) - first point of contact for the Consortium
+[Community Forum](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/) - first point of contact for the Consortium
 
 ### Repository Information
 _**CICE**_
