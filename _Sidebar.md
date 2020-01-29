@@ -5,7 +5,7 @@
 ### [**News and Highlights**](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-News-and-Highlights)    
 ### [**List of publications**](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations)    
 ### [**Contact Information**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
-### [**Community Bulletin Board**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
+### [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
 ### [**CICE releases**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)     
 ### [**Icepack releases**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)     
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)    
