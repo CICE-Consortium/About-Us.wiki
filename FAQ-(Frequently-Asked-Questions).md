@@ -18,20 +18,9 @@ How do I contact the Consortium?
 ### Contributing to the Consortium
 How do I contribute to the Consortium?
 
-**A:** If you would like to contribute to CICE development and are *not* a [Consortium Member](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#consortium-membership), you will be able to access the code and contribute developments for use by the community, via the Consortium's procedures and with help from Consortium Members. Please see the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) that provides links on Information for Developers. 
+**A:** The Consortium welcomes all community contributions and can provide assistance.  If you would like to contribute code changes to the Icepack or CICE repositories, you'll need to create a Pull Request in Github.  Various documents exist on the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) that outline the process in detail.  We expect new code to be documented and tested before a Pull Request is made. The code will then be carefully reviewed by Consortium team members before being merged into the code repositories.
 
-Also please note that the following code acceptance testing criteria **must** be completed for consideration of a pull request to the Consortium repositories:
-
-   * *Icepack-only contribution:*
-      1. Code contributor must run the Icepack base_suite with at least 1 compiler; all tests must PASS.
-      2. If all tests PASS, then run the CICE quick_suite with at least one compiler; all tests must PASS.
-
-   * *CICE contributions:*
-      1. If there are changes in Icepack, perform step 'i' above.
-      2. Run the CICE base_suite with at least 1 compiler; all tests must PASS.
-      3. If all tests do not pass, then perform QC testing to classify the changes
-
-In some instances, a new physics parameterization etc. may require a more thorough investigation of the model output to determine if the model is performing appropriately.
+The Community Forum (linked from the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)) is the best contract if you would like to contribute feedback or propose changes to any documentation, or if you would like to contribute new ideas, discuss new features, or discuss science results.
 
 ### Consortium membership
 Who can be a CICE Consortium Member?
