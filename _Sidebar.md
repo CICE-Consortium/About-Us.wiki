@@ -9,4 +9,4 @@
 ### [**CICE releases**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)     
 ### [**Icepack releases**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)     
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)    
-### [**Frequently Asked Questions**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index#frequently-asked-questions)    
+### [**Frequently Asked Questions**](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions))    
