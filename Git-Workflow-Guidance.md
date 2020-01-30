@@ -55,7 +55,7 @@
 # Introduction
 This document provides a simplified overview of git and how to use it within CICE-Consortium development.  In most cases, it does not fully represent the details and complexity associated with git.  It should provide a starting point for working in the CICE-Consortium, and it will hopefully encourage users to look for more detailed documentation on the web.  This document is not a substitute for a proper and detailed git user guide.  
 
-If any information is confusing or missing, please provide feedback thru the bulletin board which can be found on the [resource page](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
+If any information is confusing or missing, please provide feedback thru the community forum which can be found on the [resource page](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
 
 ## General Recommendations
 * _Create your own forks for each repository._
@@ -650,7 +650,7 @@ It's easy to accidently update the Icepack submodule in CICE when you don't mean
 
 We suggest avoiding `git commit -a` if there are Icepack changes.  Use `git add` and `git commit` to explicitly add the set of changes that are desired.  You can use `git add` on a directory to add everything under that directory to speed up the process.
 
-If the submodule is problematic, just checkout a new copy of Icepack, continue to work, and avoid submodule commands.  The CICE submodule setting can be fixed as a separate step.  If you really get stuck, create a new sandbox and start again.  Do not delete the old sandbox in case you need to recover anything.  You should be able to create a useful sandbox and then carefully step forward using the appropriate process.   Finally, feel free to contact folks in the Consortium thru the bulletin board for help.  The bulletin board is linked on the [resource page](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
+If the submodule is problematic, just checkout a new copy of Icepack, continue to work, and avoid submodule commands.  The CICE submodule setting can be fixed as a separate step.  If you really get stuck, create a new sandbox and start again.  Do not delete the old sandbox in case you need to recover anything.  You should be able to create a useful sandbox and then carefully step forward using the appropriate process.   Finally, feel free to contact folks in the Consortium thru the community form for help.  The community forum is linked on the [resource page](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
 
 ## Problems with Pull Requests
 
