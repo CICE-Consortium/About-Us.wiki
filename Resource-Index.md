@@ -68,7 +68,8 @@ _**CICE**_
 
 [Input data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
 [Porting](http://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_running.html#porting)      
-[Testing](http://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_testing.html)   
+[Testing](http://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_testing.html)
+Additional information is also available below in the [Information for Developers](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index#information-for-developers) section.
 
 _**Icepack**_ 
 
@@ -92,7 +93,7 @@ _**Test Results**_
 [Contact Information](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)
 
 ### Information for Developers
-[Contributing to model development](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)) 
+[Contributing to model development](https://github.com/CICE-Consortium/About-Us/wiki/Contributing) 
        
 [Software Development Practices Guide](https://github.com/CICE-Consortium/About-Us/wiki/Software-Development-Practices) 
     
