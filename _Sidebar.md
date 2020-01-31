@@ -8,5 +8,6 @@
 ### [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
 ### [**CICE releases**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)     
 ### [**Icepack releases**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index)     
+### [**Contributing Page**](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)    
 ### [**Frequently Asked Questions**](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions))    
