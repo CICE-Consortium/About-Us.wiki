@@ -18,7 +18,9 @@ How do I contact the Consortium?
 ### Contributing to the Consortium
 How do I contribute to the Consortium?
 
-**A:** The Consortium welcomes all community contributions and can provide assistance.  If you would like to contribute code changes to the Icepack or CICE repositories, you'll need to create a Pull Request in Github.  Various documents exist on the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) that outline the process in detail.  We expect new code to be documented and tested before a Pull Request is made. The code will then be carefully reviewed by Consortium team members before being merged into the code repositories.
+**A:** The Consortium welcomes all community contributions and can provide assistance.  The [Contributing Page](https://github.com/CICE-Consortium/About-Us/wiki/Contributing) is a good place to start for an overview.
+
+If you would like to contribute code changes to the Icepack or CICE repositories, you'll need to create a Pull Request in Github.  Various documents exist on the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) that outline the process in detail.  We expect new code to be documented and tested before a Pull Request is made. The code will then be carefully reviewed by Consortium team members before being merged into the code repositories.
 
 The [Community Forum](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/) is the best contact if you would like to contribute feedback or propose changes to any documentation, or if you would like to contribute new ideas, discuss new features, or discuss science results.
 
