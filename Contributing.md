@@ -18,10 +18,12 @@ We use GitHub issues mainly for confirmed bugs in the model and discussion of Co
 If you believe you have found a bug in CICE, please open a thread on the [Forum][forum]. We will create a GitHub issue if needed.  
 In your thread, be sure to:
 - Document (1) the steps you took, (2) the expected behavior of the model and (3) its actual behavior.
-- Identify the [supported machine](/configuration/scripts/machines) on which you are running CICE, if applicable.
+- Identify the [supported machine][machines] on which you are running CICE, if applicable.
 - If you are running on an unsupported machine and have a porting related problem:
    - Talk with your local IT help desk.  They will likely be more help than we can be.
    - If you are still stuck, then let us know your operating system and version, and provide the `env.<machine>_<compiler>` and `Macros.<machine>_<compiler>` files you are using.
+
+[machines]: https://github.com/CICE-Consortium/CICE/tree/master/configuration/scripts/machines
 
 ## Contributing to development
 For feature/enhancement proposals, we suggest first opening a [new thread][new-thread] on the [Forum][forum] for discussion with Consortium team members.  We want the transition of your new features into our main repositories to be as smooth as possible.
