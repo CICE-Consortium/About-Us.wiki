@@ -420,6 +420,11 @@ To execute a pull request,
 * Add any relevant documentation in the template box and propose reviewers
 * Click on the “create pull request” box
 
+Once the reviewers are satisfied with the pull request, it will be [squashed-merged][squash] into the master branch.
+Any forward development at this point should happen in a new branch created from from the updated master.
+
+[squash]: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#squash-and-merge-your-pull-request-commits
+
 ## Refreshing your PR
 
 There are times where a PR is conflicting with the destination code, where the PR shows changes related to pulls from master, where the PR isn't running correctly, or where the PR just is not reviewable or readable for various reasons.  One option is to pull (or pull --rebase) the Consortium master to your branch.  Sometimes this creates problems for the PR.  Another option is to create a new branch and reissue the PR.  Lets assume the current branch is called feature.  These steps (or similar) should allow you to continue fairly quickly
