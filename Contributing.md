@@ -30,7 +30,7 @@ For feature/enhancement proposals, we suggest first opening a [new thread][new-t
 
 [new-thread]: https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/post-thread
 
-Please review and follow our Software Development Practices when contributing code. 
+Please review and follow our Code of Conduct and Software Development Practices when contributing code. 
 To get started coding, take a look at the Developer Guide section of the model documentation and other information for developers linked from the [Resources][resources-contr] index.
 
 [resources-contr]: https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index#information-for-developers
