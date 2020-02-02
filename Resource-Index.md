@@ -87,6 +87,7 @@ _**Test Results**_
 [Overview](https://github.com/CICE-Consortium/About-Us/wiki)   
 [History](https://github.com/CICE-Consortium/About-Us/wiki/History)   
 [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-Organization-and-Governance)      
+   * [Code of Conduct](https://github.com/CICE-Consortium/About-Us/blob/master/CodeOfConduct.md)
    * [Governance policy](https://github.com/CICE-Consortium/About-Us/blob/master/Governance.pdf) 
    * [Policies and guidelines](https://github.com/CICE-Consortium/About-Us/blob/master/PoliciesandGuidelines.pdf)
    * [Distribution policy](https://github.com/CICE-Consortium/About-Us/blob/master/DistributionPolicy.pdf)   
