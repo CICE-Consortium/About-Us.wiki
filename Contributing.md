@@ -1,6 +1,6 @@
 # Contributing to the CICE Consortium
 
-First, thanks a lot for considering a contribution to CICE!
+First, thanks a lot for considering a contribution to CICE or Icepack!
 
 ## Getting help
 The central index for CICE repository information is the [Resources][resources] page, which contains links to code, extensive documentation, testing information and procedures, helpful guidelines, and more.  
