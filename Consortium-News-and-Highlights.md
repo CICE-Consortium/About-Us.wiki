@@ -2,8 +2,9 @@
 ***
 
 ### **CICE and Icepack Workshop and Tutorial**   -   *February 3-5, 2020*   
-A one-day user's workshop and 2-day tutorial will be held at NCAR's Mesa Lab in Boulder, Colorado.  The workshop will be webcast, and tutorial materials will be posted on this wiki following the event. 
-[Registration and other information](http://www.cesm.ucar.edu/events/2020/cice-icepack/).
+*Update*
+A one-day user's workshop and 2-day tutorial was held at NCAR's Mesa Lab in Boulder, Colorado. A summary of the event, workshop presentations, and tutorial materials have been posted and are freely available. 
+[Event information](http://www.cesm.ucar.edu/events/2020/cice-icepack/).
 
 ***
 
