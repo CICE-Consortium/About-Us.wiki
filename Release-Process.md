@@ -72,9 +72,9 @@ This generates documentation at readthedocs
 -----------------------------------------
 **Template for zenodo record** 
 
-When a release is tagged, GitHub sends the information to zenodo, which assigns a DOI and creates a draft page for the release.  The draft must be edited for correctness.  To find it, search [zenodo.org](zenodo.org) for CICE-Consortium -- the record will not appear on the CICE-Consortium community page until it has been edited.
+When a release is tagged, GitHub sends the information to zenodo, which assigns a DOI and creates a draft page for the release.  The draft must be edited for correctness.  The record will not appear on the CICE-Consortium community page until it has been edited. To find it, log in to [zenodo.org](zenodo.org) and click on 'Upload'. 
 
-> An easier method is to Edit the previous release on Zenodo, deleting the previous file and uploading a new one (which creates a new DOI), and then update the entries as needed.
+> Another method is to Edit the previous release on Zenodo, deleting the previous file and uploading a new one (which creates a new DOI), and then update the entries as needed.
 
 Template:
 
@@ -95,8 +95,9 @@ All people assigned to work on Consortium issues and code since the last release
 * Danish Meteorological Institute
 * National Oceanographic and Atmospheric Administration
 * Geophysical Fluid Dynamics Laboratory
-- [ ] Description will be automatically populated from GitHub, edit if needed
-- [ ] Version will be automatically populated
+* Institute of Oceanology, Polish Academy of Sciences
+- [ ] Edit description as needed
+- [ ] Edit version number
 - [ ] Language:  English
 - [ ] Keywords:  sea ice model, Icepack, CICE (as appropriate)
 - [ ] Access right:  Open Access
