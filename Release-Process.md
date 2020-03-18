@@ -72,7 +72,7 @@ This generates documentation at readthedocs
 -----------------------------------------
 **Template for zenodo record** 
 
-When a release is tagged, GitHub sends the information to zenodo, which assigns a DOI and creates a draft page for the release.  The draft must be edited for correctness.  The record will not appear on the CICE-Consortium community page until it has been edited. To find it, log in to [zenodo.org](zenodo.org) and click on 'Upload'. 
+When a release is tagged, GitHub sends the information to zenodo, which assigns a DOI and creates a draft page for the release.  The draft must be edited for correctness.  The record will not appear on the CICE-Consortium community page until it has been edited. To find it, log in to [zenodo.org](https://zenodo.org) and click on 'Upload'. 
 
 > Another method is to Edit the previous release on Zenodo, deleting the previous file and uploading a new one (which creates a new DOI), and then update the entries as needed.
 
