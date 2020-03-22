@@ -254,12 +254,6 @@ To delete a branch in your remote repository
 
       git push origin --delete branchname
 
-If your branch has a submodule (all CICE branches should since Icepack is a submodule!), when you switch to the branch, you may want to update your submodule via a sync and update call,
-
-      cd CICE
-      git checkout branchname
-      git submodule sync
-      git submodule update --init
 
 
 ## Commit
