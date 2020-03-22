@@ -480,7 +480,7 @@ Icepack is a submodule of CICE.  Submodules are pointers to specific versions in
          HEAD detached at 192fbaa
          nothing to commit, working directory clean
 
-In this case, the CICE has downloaded Icepack hash is 192fbaa from the CICE-Consortium repository into the CICE directory structure.
+In this case, CICE is using Icepack hash is 192fbaa from the CICE-Consortium repository into the CICE directory structure.
 
 ## Icepack Version in CICE
 
@@ -490,14 +490,13 @@ In general, to update Icepack to the version CICE is pointing to, do
 
 This should generally be done after any pull, after switching to an older branch, or after executing any other command that might have modified the Icepack version in CICE.  This should not be done if you have clone Icepack manually in your CICE sandbox.
 
-Normally, CICE is pointing to a particular version of Icepack in the CICE-Consortium fork.  If a pull or branch ever changes the fork that submodules are pointing to (say to a user fork), you will additionally need to do a sync operation,
+Normally, CICE is pointing to a particular version of Icepack in the CICE-Consortium fork.  If a pull or branch ever changes the Icepack fork (to a user fork for example), you will additionally need to do a sync operation,
 
       git submodule sync
       git submodule update --init
 
-In general, we do not encourage that process (see
+In general, we do not encourage changing the Icepack fork in CICE.
 
-**NOTE: Again, if you have cloned your own version of Icepack in CICE, do NOT do this as you may lose local changes.**
 
 ## Update Icepack in CICE
 
