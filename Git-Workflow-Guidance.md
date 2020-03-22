@@ -330,7 +330,18 @@ Is the same as
       git fetch origin
       git merge origin/branchname
 
+When you pull, you may have to update submodules manually if they've changed.  The pull will not automatically do that.
+
+      git pull origin branchname
+      git submodule update --init
+
 ## Some Examples
+
+In all these examples, you may need to update submodules manually after a pull.  This can be done safely in most cases by executing
+
+      git submodule update --init
+
+If the submodule has not changed, there is no harm done.  However, if you have manually cloned Icepack in your CICE sandbox, then the submodule update is not appropriate.
 
 ### Update fork master from Consortium master
 
@@ -377,6 +388,7 @@ Pull and rebase can result in conflicts.  If there are conflicts, they will be r
       git push --force-with-least origin branchname
 
 Your branch will now be rebased to the current master and your pull request should update and reflect that.
+
 
 ### Rejected pushes
 
