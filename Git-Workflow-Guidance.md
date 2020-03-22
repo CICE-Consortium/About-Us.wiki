@@ -144,8 +144,9 @@ and for CICE
       git remote add upstream https://github.com/CICE-Consortium/CICE
       git pull upstream master
       git push origin master
+      git submodule update --init
 
-This entire process clones your fork master which creates a local repo and sandbox, pulls changes from the CICE-Consortium (ie. upstream) master into your local sandbox (which commits those changes to your local repository), and pushes those changes to your fork (origin).  We encourage all users to NOT commit local changes to master (always work on a branch), and to keep the fork master up to date with the consortium master.
+This entire process clones your fork master which creates a local repo and sandbox, pulls changes from the CICE-Consortium (ie. upstream) master into your local sandbox (which commits those changes to your local repository), and pushes those changes to your fork (origin).  Finally, you will probably want to formally update the submodule in case the pull from the upstream is pointing to a different version.  We encourage all users to NOT commit local changes to master (always work on a branch), and to keep the fork master up to date with the consortium master.
 
 ## Git Collaborators
 
