@@ -121,7 +121,15 @@ Template:
 - [ ] Title will be descriptive followed by - YYYY.MM.DD that matches the date string on the file being uploaded (e.g. "Icepack Forcing Data - 2020.03.26").
 - [ ] Authors: CICE-Consortium
 - [ ] Affiliation: CICE-Consortium
-- [ ] Edit description with following text from the README.txt file: This file contains the near surface data required for testing Icepack at a single point. The latest information about CICE or Icepack forcing data and files can be found at the GitHub Resource Index: https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index under the "Input Data" link. These data are provided by the CICE Consortium (https://github.com/CICE-Consortium).
+- [ ] Edit description with the following text block (change data name as appropriate)
+
+   This file contains the _DATA NAME_ forcing data for CICE. 
+
+   The latest information about CICE forcing data and files can be found at the GitHub Resource 
+   Index: https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index under the "Input Data" link.
+
+   These data are provided by the CICE Consortium (https://github.com/CICE-Consortium).
+
 - [ ] Edit version number: YYYY.MM.DD to match the date string on the file being uploaded.
 - [ ] Language:  English
 - [ ] Keywords:  sea ice model, Icepack, CICE (as appropriate)
