@@ -70,7 +70,7 @@ This generates documentation at readthedocs
 - [ ] Send out release email s if needed
 
 -----------------------------------------
-**Template for zenodo record** 
+**Template for zenodo software record** 
 
 When a release is tagged, GitHub sends the information to zenodo, which assigns a DOI and creates a draft page for the release.  The draft must be edited for correctness.  The record will not appear on the CICE-Consortium community page until it has been edited. To find it, log in to [zenodo.org](https://zenodo.org) and click on 'Upload'. 
 
@@ -103,3 +103,29 @@ All people assigned to work on Consortium issues and code since the last release
 - [ ] Access right:  Open Access
 - [ ] License:  Other (Open)
 - [ ] Save and Publish
+
+-----------------------------------------
+**Template for zenodo dataset record** 
+
+When a new forcing dataset is created, we need to upload it manually to zenodo, which assigns a DOI.  To upload a dataset, log in to [zenodo.org](https://zenodo.org) and click on 'Upload'. 
+
+> If a dataset is being modified, you can Edit the previous version on Zenodo or create a new version if an entirely new file needs to be uploaded.
+
+Template:
+
+- [ ] Files:  Need to drag and drop the file here and then click "Start upload" green button in the upper right corner. Maximum size is 50GB.
+- [ ] Communities:  Add CICE-Consortium
+- [ ] Upload type should be Dataset
+- [ ] DOI number will be assigned
+- [ ] Publication date should match the date string on the file being uploaded.
+- [ ] Title will be descriptive followed by - YYYY.MM.DD that matches the date string on the file being uploaded (e.g. "Icepack Forcing Data - 2020.03.26").
+- [ ] Authors: CICE-Consortium
+- [ ] Affiliation: CICE-Consortium
+- [ ] Edit description with following text from the README.txt file: This file contains the near surface data required for testing Icepack at a single point. The latest information about CICE or Icepack forcing data and files can be found at the GitHub Resource Index: https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index under the "Input Data" link. These data are provided by the CICE Consortium (https://github.com/CICE-Consortium).
+- [ ] Edit version number: YYYY.MM.DD to match the date string on the file being uploaded.
+- [ ] Language:  English
+- [ ] Keywords:  sea ice model, Icepack, CICE (as appropriate)
+- [ ] Access right:  Open Access
+- [ ] License:  "Creative Commons Attribution 4.0 International"
+- [ ] Save and Publish
+
