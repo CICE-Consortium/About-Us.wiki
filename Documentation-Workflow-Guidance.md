@@ -126,23 +126,25 @@ Click on the project you are editing then click on the 'Admin' tab on the far ri
 has found the following settings to be important for proper building.
 
 Under 'Settings' modify and save the following:
-      - Name: USERNAME CICE    (this is the local name of the repository on readthedocs.org)
-      - Repository URL: https://github.com/USERNAME/CICE.git
-      - Repository type: Git
-      - Description: (Add anything that would be useful to you to describe your fork.)
-      - Documentation type: Sphinx html
-      - Language: English
-      - Programming Language: Only Words
+
+   - Name: USERNAME CICE    (this is the local name of the repository on readthedocs.org)
+   - Repository URL: https://github.com/USERNAME/CICE.git
+   - Repository type: Git
+   - Description: (Add anything that would be useful to you to describe your fork.)
+   - Documentation type: Sphinx html
+   - Language: English
+   - Programming Language: Only Words
 
 Under 'Advanced Settings' modify the following:
-      - Install Project: Unchecked box
-      - Requirements file: doc/requirements.txt  (*VERY IMPORTANT, see below*)
-      - Default branch: readthedocs  (whatever branch you are working on for development. If not set, this will default to master. When testing documentation on a development branch, you can set the branch to the name of the development branch and the "latest" version of the documentation will reflect the rst files that are in your development branch.)
-      - Default version: latest (what your documentation build will be called)
-      - Enable PDF build: Checked box
-      - Enable EPUB build: Checked box
-      - Privacy Level: Public  (this is useful to keep public if you want to point to the tested documentation as part of a Pull Request)
-      - Python Interpreter: Python 2.x
+
+   - Install Project: Unchecked box
+   - Requirements file: doc/requirements.txt  (*VERY IMPORTANT, see below*)
+   - Default branch: readthedocs  (whatever branch you are working on for development. If not set, this will default to master. When testing documentation on a development branch, you can set the branch to the name of the development branch and the "latest" version of the documentation will reflect the rst files that are in your development branch.)
+   - Default version: latest (what your documentation build will be called)
+   - Enable PDF build: Checked box
+   - Enable EPUB build: Checked box
+   - Privacy Level: Public  (this is useful to keep public if you want to point to the tested documentation as part of a Pull Request)
+   - Python Interpreter: Python 2.x
 
 ## Building documentation on your personal readthedocs.org account
 
@@ -195,15 +197,15 @@ master branch and automatically included in your checkout. To use linked referen
 
 Move into the /doc/ directory of your sandbox. Then execute the following command::
 
-   $ make clean 
+     $ make clean 
 
 to get rid of old HTML files. Then execute::
 
-   $ make html
+     $ make html
 
 to build HTML into /build/html/ directory. It will also give you errors if there is a problem with the build that will help you figure out how you need to modify your RST files for a successful HTML build. Finally ::
 
-   $ open /build/html/FILE.html 
+     $ open /build/html/FILE.html 
 
 Open the HTML on your browser for testing.
 
