@@ -50,6 +50,7 @@ CICE Consortium Member representatives and community developers should strive to
 * Make interfaces modular
   * Pass most variables and constants through subroutine arguments instead of use statements
   * Declare most constants in shared modules, do not hard-wire constants
+  * Adhere to the icepack interface standards including no use statements of icepack columnphysics data outside icepack columnphysics, all icepack columnphysics public data and interfaces are defined in icepack_intfc.F90, and icepack interfaces should be backwards compatible as much as possible.
 * Maintain bit-for-bit output from the default configuration (to the extent possible) via namelist flags
 * Maintain global conservation of heat, water, salt
 
@@ -60,7 +61,7 @@ CICE Consortium Member representatives and community developers should strive to
 |CICEcore namelist|ice_in|
 |Icepack driver modules|icepack_drv*.F90|
 |Icepack namelist|icepack_in|
-|Icepack interface modules|icepack_intfc*.F90|
+|Icepack public interface module|icepack_intfc*.F90|
 |Icepack modules|icepack_*.F90|
 
 # **Required Testing**
