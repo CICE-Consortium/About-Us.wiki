@@ -78,7 +78,16 @@ The following code acceptance testing criteria **must** be completed for conside
 
 In some instances, a new physics parameterization etc. may require a more thorough investigation of the model output to determine if the model is performing appropriately.
 
+# **New Fortran Features and External Libraries**
+
+Icepack and CICE are currently based on the Fortran 95 coding standard.  Use of newer Fortran features needs to be balanced with the desire to compile on as many systems and compilers as possible.  Lags exist because as new standards are introduced, compilers are slowly updated and become robust over time and then systems install new compilers on varied schedules.  In some sense, for portability, the models need to be coded to the lowest robust compiler implementation standard expected to be installed on all systems.  New Fortran features can be used in Icepack and CICE if they demonstrate a benefit in performance or coding, and they are highly likely to be robustly implemented in all compilers in a typical system installation.  Developers are encouraged to contact the Consortium as early as possible to discuss inclusion of new Fortran coding features if there are questions.  The models are regularly tested on multiple systems with multiple compilers to ensure the portability standard is maintained.
+
+In the same way, new features in external software packages such as NetCDF, MPI, or OpenMP should be avoided until the features can be expected to be robustly available on all systems.  Again, if there are any questions, developers are encouraged to contact the Consortium as early as possible to discuss.
+
+External libraries such as NetCDF, MPI, BLAS, PIO, Trilinos or LAPACK will be supported in Icepack and CICE when appropriate. Developers are encouraged to contact the Consortium as early as possible to discuss requirements and implementation.  As much as possible, external libraries should be limited to particular kernels or algorithms within the model and should be optional.  The code can be protected with preprocessor macros, and alternative implementations or aborts should be included when the external library is not available.  The goal is to allow the CICE and Icepack models to compile and run without the external library, even if a subset of algorithms cannot.  In general, external libraries should be installed separately from Icepack and CICE.  Implementation details related to the build such as preprocessor directives and library linking may need to be addressed on a machine by machine basis thru the env and Macros files.
+
 ### Document history
 16 January 2017:  Initial draft  
 1 July 2017:  Dated for public posting  
 28 August 2018: Updates for testing practices  
+03 June 2020: Add Section on external libraries and new compiler features
