@@ -172,10 +172,10 @@ If you choose to follow this workflow, below are some tips for using Sphinx.
 Sphinx must be installed once on each platform. See [Sphinx](http://www.sphinx-doc.org/en/stable/) or 
 [Installing Sphinx](http://www.sphinx-doc.org/en/stable/install.html) for details. Below are the
 commands for installing Sphinx on a mac laptop at the command line. 
-Other platforms may require other steps.::
+Other platforms may require other steps::
 
-   $ sudo pip install --ignore-installed sphinx
-   $ sudo pip install --ignore-installed sphinxcontrib-bibtex
+     $ sudo pip install --ignore-installed sphinx
+     $ sudo pip install --ignore-installed sphinxcontrib-bibtex
 
 The CICE Consortium has used the following software to get successful Sphinx HTML builds, including linked
 references:
