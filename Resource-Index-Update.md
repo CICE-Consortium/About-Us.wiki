@@ -34,8 +34,8 @@
 * [Icepack releases](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
 * [Icepack input data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
 * [Icepack github repository](https://github.com/CICE-Consortium/Icepack)
-* [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1891650#.XAX0qhNKhjU) and how to cite the code _(check this)_    
 * Icepack latest documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
+* [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1891650#.XAX0qhNKhjU) and how to cite the code _(check this)_    
 
 ***
 
