@@ -1,4 +1,11 @@
-Our open-source codes are covered by a standard 3-clause BSD license.  PDFs with our policies on governance, distribution, development practices, and policies are available: https://github.com/CICE-Consortium/About-Us.  Our [Distribution Policy](https://github.com/CICE-Consortium/About-Us/blob/master/DistributionPolicy.pdf) protects intellectual property rights for shared development code before it is released via a public repository.
+Our open-source codes are covered by a standard 3-clause BSD license.  PDFs with our policies on governance, distribution, development practices, and policies are available: https://github.com/CICE-Consortium/About-Us.  
+
+   * [Code of Conduct](https://github.com/CICE-Consortium/About-Us/blob/master/CodeOfConduct.md)
+   * [Governance policy](https://github.com/CICE-Consortium/About-Us/blob/master/Governance.pdf) 
+   * [Policies and guidelines](https://github.com/CICE-Consortium/About-Us/blob/master/PoliciesandGuidelines.pdf)
+   * [Distribution policy](https://github.com/CICE-Consortium/About-Us/blob/master/DistributionPolicy.pdf)   
+
+Our Distribution Policy protects intellectual property rights for shared development code before it is released via a public repository.
 
 ### 1. Our mission 
 
