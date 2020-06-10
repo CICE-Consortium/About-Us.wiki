@@ -12,6 +12,14 @@
 
 ***
 
+### Information for Developers
+* [Contributing to model development](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
+* [Documentation Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guidance) has information on how to document CICE or Icepack model development.
+* [Software Development Practices Guide](https://github.com/CICE-Consortium/About-Us/wiki/Software-Development-Practices)
+* [Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) 
+
+***
+
 ### CICE Model
 * [CICE releases](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
 * [CICE input data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
@@ -28,14 +36,6 @@
 * [Icepack github repository](https://github.com/CICE-Consortium/Icepack)
 * [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1891650#.XAX0qhNKhjU) and how to cite the code     
 * Icepack latest documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
-
-***
-
-### Information for Developers
-* [Contributing to model development](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
-* [Documentation Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guidance) has information on how to document CICE or Icepack model development.
-* [Software Development Practices Guide](https://github.com/CICE-Consortium/About-Us/wiki/Software-Development-Practices)
-* [Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) 
 
 ***
 
