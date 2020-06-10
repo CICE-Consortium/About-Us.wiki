@@ -39,7 +39,7 @@
 
 ***
 
-### Internal Processes
+### Internal Documentation
 * [Release Process](https://github.com/CICE-Consortium/About-Us/wiki/Release-Process)
 
 ***
