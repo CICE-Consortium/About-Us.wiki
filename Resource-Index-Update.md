@@ -4,7 +4,7 @@
 ### About the Consortium
 * [Overview](https://github.com/CICE-Consortium/About-Us/blob/master/README.md)
 * [History](https://github.com/CICE-Consortium/About-Us/wiki/History)
-* [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-Organization-and-Governance)  _(NOTE: expand page to include links to code of conduct, governance policy, policies and guidelines, distribution policy)_
+* [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-Organization-and-Governance)  
 * [News and Highlights](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-News-and-Highlights)
 * [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)) Frequently Asked Questions
 * [List of publications](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations) that use CICE, Icepack, or a component of either model
