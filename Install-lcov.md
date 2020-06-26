@@ -21,7 +21,7 @@ Install in your `$HOME`
 
     make install PREFIX= DESTDIR=~
 
-lcov and supporting scripts has been added to your ~/bin directory.  Add that path to your PATH if it doesn't already exist.  A good place to put this is in the env.${mach}_${env} file.  This has been done for a couple machines as follows,
+lcov and supporting scripts has now been added to your ~/bin directory.  Add that path to your PATH if it doesn't already exist.  A good place to put this is in the env.${mach}_${env} file.  This has been done for a couple machines as follows,
 
     set lcovpath = "/glade/u/home/tcraig/bin"
 
