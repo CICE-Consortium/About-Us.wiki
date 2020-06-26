@@ -15,7 +15,7 @@ Install
     setenv DESTDIR ~
     make install
 
-Add lcov install directory to your path in your login script (something like .cshrc)
+lcov and supporting scripts has been added to your ~/bin directory.  Add lcov install directory to your path in your login script (something like .cshrc) if it doesn't already exist.
 
     setenv PATH ${PATH}:~/bin
 
