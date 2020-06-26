@@ -6,16 +6,11 @@
 
 ## Install lcov in your local directory
 
-Edit Makefile
+Install in your `$HOME`
 
-    set PREFIX  :=
+    make install PREFIX= DESTDIR=~
 
-Install
-
-    setenv DESTDIR ~
-    make install
-
-lcov and supporting scripts has been added to your ~/bin directory.  Add lcov install directory to your path in your login script (something like .cshrc) if it doesn't already exist.
+lcov and supporting scripts has been added to your ~/bin directory.  Add lcov install directory to your `PATH` in your shell startup script (ex. `.cshrc` for Csh/Tcsh, `.bashrc` for Bash, etc.) if it doesn't already exist.
 
     setenv PATH ${PATH}:~/bin
 
@@ -25,7 +20,7 @@ Check whether PerlIO-gzip is already installed
 
     perl -e 'use PerlIO::gzip;'
 
-If this returns nothing, you're OK.  If it returns "Can't Locate PerlIO/gzip.pm in @INC ..." then you'll have to install that module yourself.  If you can install it as root or if you can get your sys admins to install it, that's the best long term solution.  But if that's not an option, you'll have to install PerlIO-gzip locally.
+If this returns nothing, you're OK.  If it returns "Can't Locate PerlIO/gzip.pm in @INC ..." then you'll have to install that Perl module yourself.  If you can install it as root or if you can get your sys admins to install it, that's the best long term solution.  But if that's not an option, you'll have to install PerlIO-gzip locally.
 
 Setup compilation environment for the gnu compiler (this is machine specific)
 
@@ -56,7 +51,7 @@ If you installed locally, this will be installed in something like ~/user/lib/pe
 
     setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/:${PERL5LIB}
 
-You can also add the PERL5LIB variable in your login script (something like .cshrc)
+You can also add the PERL5LIB variable in your shell startup script (something like .cshrc)
 
     setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/
 
