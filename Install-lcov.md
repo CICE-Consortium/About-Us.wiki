@@ -47,13 +47,13 @@ Download and build PerlIO-gzip in your local directory
     tar -xvf PerlIO-gzip-0.20.tar
     cd PerlIO-gzip-0.20
     perl Makefile.PL DESTDIR=~
+       # NOTE: if you are installing as root, you just want to do "perl Makefile.pl" above.
     make
     make test
     make install
 
-This will be installed in something like ~/user/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/.  You will need to add this to an env variable called PERL5LIB.  If you grep for PERL5LIB in icepack.setup or cice.setup, you'll see where that variable is defined and you can modify that definition.  You can also define PERL5LIB in your login script (ie. .cshrc).  If you are going to modify icepack.setup or cice.setup, the best approach seems to be to add the new definition on a separate line like
+If you installed locally, this will be installed in something like ~/user/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/.  You will need to add this to an env variable called PERL5LIB.  If you grep for PERL5LIB in icepack.setup or cice.setup, you'll see where that variable is defined and you can modify that definition.  You can also define PERL5LIB in your login script (ie. .cshrc).  If you are going to modify icepack.setup or cice.setup, the best approach seems to be to add the new definition on a separate line like
 
     setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/:${PERL5LIB}
 
-
-    
+You should now be able to run report_lcov.csh as part of testing coverage.
