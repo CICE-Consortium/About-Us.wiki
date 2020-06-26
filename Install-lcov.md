@@ -21,11 +21,39 @@ Add lcov install directory to your path in your login script (something like .cs
 
 ## Install PerlIO-gzip
 
+Check whether PerlIO-gzip is already installed
+
+    perl -e 'use PerlIO::gzip;'
+
+If this returns nothing, you're OK.  If it returns "Can't Locate PerlIO/gzip.pm in @INC ..." then you'll have to install that module yourself.  If you can install it as root or if you can get your sys admins to install it, that's the best long term solution.  But if that's not an option, you'll have to install PerlIO-gzip locally.
+
+Setup compilation environment for the gnu compiler (this is machine specific)
+
+    module unload PrgEnv-cray
+    module unload PrgEnv-gnu
+    module unload PrgEnv-intel
+    module unload PrgEnv-pgi
+    module load PrgEnv-gnu/5.2.82
+    module unload gcc
+    module load gcc/6.3.0
+
+Download and build PerlIO-gzip in your local directory
+
     cd ~
     mkdir perlio-gzip
+    cd perlio-gzip
     wget --no-check-certificate https://cpan.metacpan.org/authors/id/N/NW/NWCLARK/PerlIO-gzip-0.20.tar.gz
     gunzip PerlIO-gzip-0.20.tar.gz
     tar -xvf PerlIO-gzip-0.20.tar
     cd PerlIO-gzip-0.20
+    perl Makefile.PL DESTDIR=~
+    make
+    make test
+    make install
+
+This will be installed in something like ~/user/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/.  You will need to add this to an env variable called PERL5LIB.  If you grep for PERL5LIB in icepack.setup or cice.setup, you'll see where that variable is defined and you can modify that definition.  You can also define PERL5LIB in your login script (ie. .cshrc).  If you are going to modify icepack.setup or cice.setup, the best approach seems to be to add the new definition on a separate line like
+
+    setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/:${PERL5LIB}
+
 
     
