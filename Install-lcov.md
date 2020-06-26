@@ -1,4 +1,15 @@
 
+
+## Check if lcov already exists
+
+On some machines, lcov is already installed either on the system or by someone in the Consortium.  You can try
+
+    source configurations/scripts/machines/env.${mach}_${env}
+    which lcov
+    perl -e 'use PerlIO::gzip;'
+
+If those don't return errors, you are probably OK.  If not,
+
 ## Download lcov
 
     git clone https://github.com/linux-test-project/lcov.git
@@ -10,9 +21,17 @@ Install in your `$HOME`
 
     make install PREFIX= DESTDIR=~
 
-lcov and supporting scripts has been added to your ~/bin directory.  Add lcov install directory to your `PATH` in your shell startup script (ex. `~|.cshrc` for Csh/Tcsh, `~/.bashrc` for Bash, etc.) if it doesn't already exist.
+lcov and supporting scripts has been added to your ~/bin directory.  Add that path to your PATH if it doesn't already exist.  A good place to put this is in the env.${mach}_${env} file.  This has been done for a couple machines as follows,
 
-    setenv PATH ${PATH}:~/bin
+    set lcovpath = "/glade/u/home/tcraig/bin"
+
+    if ($?PATH) then
+      if ("$PATH" !~ "*${lcovpath}*") then
+        setenv PATH ${PATH}:$lcovpath
+      endif
+    else
+      setenv PATH $lcovpath
+    endif
 
 ## Install PerlIO-gzip
 
@@ -47,12 +66,16 @@ Download and build PerlIO-gzip in your local directory
     make test
     make install
 
-If you installed locally, this will be installed in something like ~/user/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/.  You will need to add this to an env variable called PERL5LIB.  If you grep for PERL5LIB in icepack.setup or cice.setup, you'll see where that variable is defined and you can modify that definition.  If you are going to modify icepack.setup or cice.setup, the best approach seems to be to add the new definition on a separate line like
+If you installed locally, this will be installed in something like ~/user/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/.  Add that path to your PERL5LIB env variable.  A good place to put this is in the env.${mach}_${env} file.  This has been done for a couple machines as follows,
 
-    setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/:${PERL5LIB}
+    set lcovp5l  = "/glade/u/home/tcraig/usr/lib/perl5/site_perl/5.18.2/x86_64-linux-thread-multi"
 
-You can also add the PERL5LIB variable in your shell startup script (something like `~/.cshrc`)
-
-    setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/
+    if ($?PERL5LIB) then
+      if ("$PERL5LIB" !~ "*${lcovp5l}*") then
+        setenv PERL5LIB ${PERL5LIB}:$lcovp5l
+      endif
+    else
+      setenv PERL5LIB $lcovp5l
+    endif
 
 You should now be able to run report_lcov.csh as part of testing coverage.
