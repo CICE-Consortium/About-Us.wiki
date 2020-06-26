@@ -10,7 +10,7 @@ Install in your `$HOME`
 
     make install PREFIX= DESTDIR=~
 
-lcov and supporting scripts has been added to your ~/bin directory.  Add lcov install directory to your `PATH` in your shell startup script (ex. `.cshrc` for Csh/Tcsh, `.bashrc` for Bash, etc.) if it doesn't already exist.
+lcov and supporting scripts has been added to your ~/bin directory.  Add lcov install directory to your `PATH` in your shell startup script (ex. `~|.cshrc` for Csh/Tcsh, `~/.bashrc` for Bash, etc.) if it doesn't already exist.
 
     setenv PATH ${PATH}:~/bin
 
@@ -51,7 +51,7 @@ If you installed locally, this will be installed in something like ~/user/lib/pe
 
     setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/:${PERL5LIB}
 
-You can also add the PERL5LIB variable in your shell startup script (something like .cshrc)
+You can also add the PERL5LIB variable in your shell startup script (something like `~/.cshrc`)
 
     setenv PERL5LIB ~/usr/lib/perl5/site_perl/5.x.y/x86_64-linux-thread-multi/
 
