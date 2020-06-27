@@ -78,4 +78,17 @@ If you installed locally, this will be installed in something like ~/user/lib/pe
       setenv PERL5LIB $lcovp5l
     endif
 
+## Setup automated push to web page
+
+You may need to request write access to the lcov results webpage
+
+    https://github.com/apcraig/apcraig.github.io
+
+Please contact the consortium for more information.  In addition, you may want to add
+
+    [credential "https://github.com/apcraig/apcraig.github.io"]
+	helper = store
+
+to your .gitconfig file.  This will remember the login and password of the credential github site after first use and will allow push to the website without username/password.  
+
 You should now be able to run report_lcov.csh as part of testing coverage.
