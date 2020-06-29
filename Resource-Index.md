@@ -25,7 +25,7 @@
 * [CICE input data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
 * [CICE github repository](https://github.com/CICE-Consortium/CICE)
 * CICE latest documentation [(html)](http://cice-consortium-cice.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-cice/master/cice-consortium-cice.pdf) including quick start, science guide, user guide, developer guide, porting information, and more.
-* [CICE DOI (Digital Object Identifier)](https://zenodo.org/record/1900639#.XAX0cRNKhjU) and how to cite the code _(check this)_  
+* [CICE DOI (Digital Object Identifier)](https://zenodo.org/record/1900639#.XAX0cRNKhjU) and how to cite the code   
 * [CICE version 5 and prior](https://github.com/CICE-Consortium/CICE-svn-trunk) 
 
 ***
@@ -35,7 +35,7 @@
 * [Icepack input data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
 * [Icepack github repository](https://github.com/CICE-Consortium/Icepack)
 * Icepack latest documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
-* [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1891650#.XAX0qhNKhjU) and how to cite the code _(check this)_    
+* [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1891650#.XAX0qhNKhjU) and how to cite the code     
 
 ***
 
