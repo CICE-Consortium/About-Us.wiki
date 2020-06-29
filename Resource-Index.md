@@ -41,5 +41,6 @@
 
 ### Internal Documentation
 * [Release Process](https://github.com/CICE-Consortium/About-Us/wiki/Release-Process)
+* [LCOV Installation](https://github.com/CICE-Consortium/About-Us/wiki/LCOV-Installation)
 
 ***
