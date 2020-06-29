@@ -15,7 +15,7 @@
 ### Information for Developers
 * [Contributing to model development](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
 * [Documentation Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guidance) has information on how to document CICE or Icepack model development.
-* [Software Development Practices Guide](https://github.com/CICE-Consortium/About-Us/wiki/Software-Development-Practices)
+* [Software Development Practices](https://github.com/CICE-Consortium/About-Us/wiki/Software-Development-Practices)
 * [Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) 
 
 ***
