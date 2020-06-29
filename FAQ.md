@@ -1,13 +1,13 @@
 ## Topics
-* [Contact the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#consortium-contact)
-* [Contribute to the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)#contributing-to-the-consortium)
-* [Access to the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#consortium-membership)
-* [Stand-alone configuration and forcing](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#stand-alone-configuration-and-forcing)
-* [Enthalpy corrections](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#enthalpy-corrections)
-* [[EVP time steps|https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#evp-time-steps]]    
-* [[Boundaries|https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#boundaries]]   
-* [[Rigid ice|https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#rigid-ice]]    
-* [[Time to compile|https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)/#time-to-compile]]       
+* [Contact the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#consortium-contact)
+* [Contribute to the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ#contributing-to-the-consortium)
+* [Access to the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#consortium-membership)
+* [Stand-alone configuration and forcing](https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#stand-alone-configuration-and-forcing)
+* [Enthalpy corrections](https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#enthalpy-corrections)
+* [[EVP time steps|https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#evp-time-steps]]    
+* [[Boundaries|https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#boundaries]]   
+* [[Rigid ice|https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#rigid-ice]]    
+* [[Time to compile|https://github.com/CICE-Consortium/About-Us/wiki/FAQ/#time-to-compile]]       
 
 
 ### Consortium contact
