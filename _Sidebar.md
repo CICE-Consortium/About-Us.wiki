@@ -3,7 +3,7 @@
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)    
 
 ***
-### [**How to Contribute**](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
+### [**Contributing**](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
 ### [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
 ### [**Frequently Asked Questions**](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions))    
 ### [**Contacting the Consortium**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
