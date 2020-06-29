@@ -4,8 +4,8 @@
 ### About the Consortium
 * [Overview](https://github.com/CICE-Consortium/About-Us/blob/master/README.md)
 * [History](https://github.com/CICE-Consortium/About-Us/wiki/History)
-* [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-Organization-and-Governance)  
-* [News and Highlights](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-News-and-Highlights)
+* [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Organization-and-Governance)  
+* [News and Highlights](https://github.com/CICE-Consortium/About-Us/wiki/News-and-Highlights)
 * [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)) Frequently Asked Questions
 * [List of publications](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations) that use CICE, Icepack, or a component of either model
 * [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/) - **first point of contact with the Consortium**
