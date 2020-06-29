@@ -7,7 +7,7 @@
 * [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Organization-and-Governance)  
 * [News and Highlights](https://github.com/CICE-Consortium/About-Us/wiki/News-and-Highlights)
 * [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions)) Frequently Asked Questions
-* [Users and Citations (publications)](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations) that use CICE, Icepack, or a component of either model
+* [Users and Citations](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations) (publications) that use CICE, Icepack, or a component of either model
 * [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/) - **first point of contact with the Consortium**
 
 ***
@@ -21,20 +21,20 @@
 ***
 
 ### CICE Model
-* [CICE releases](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
-* [CICE input data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
-* [CICE github repository](https://github.com/CICE-Consortium/CICE)
-* CICE latest documentation [(html)](http://cice-consortium-cice.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-cice/master/cice-consortium-cice.pdf) including quick start, science guide, user guide, developer guide, porting information, and more.
+* [CICE Version Index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) (releases) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
+* [CICE Input Data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
+* [CICE Github Repository](https://github.com/CICE-Consortium/CICE)
+* CICE Latest Documentation [(html)](http://cice-consortium-cice.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-cice/master/cice-consortium-cice.pdf) including quick start, science guide, user guide, developer guide, porting information, and more.
 * [CICE DOI (Digital Object Identifier)](https://zenodo.org/record/1900639#.XAX0cRNKhjU) and how to cite the code   
-* [CICE version 5 and prior](https://github.com/CICE-Consortium/CICE-svn-trunk) 
+* [CICE Version 5 and Prior](https://github.com/CICE-Consortium/CICE-svn-trunk) 
 
 ***
 
 ### Icepack Model
-* [Icepack releases](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
-* [Icepack input data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
-* [Icepack github repository](https://github.com/CICE-Consortium/Icepack)
-* Icepack latest documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
+* [Icepack Version Index](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index) (releases) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
+* [Icepack Input Data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
+* [Icepack Github Repository](https://github.com/CICE-Consortium/Icepack)
+* Icepack Latest Documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
 * [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1891650#.XAX0qhNKhjU) and how to cite the code     
 
 ***
