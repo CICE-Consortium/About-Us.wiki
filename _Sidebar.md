@@ -5,7 +5,7 @@
 ***
 ### [**Contributing**](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
 ### [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
-### [**Frequently Asked Questions**](https://github.com/CICE-Consortium/About-Us/wiki/FAQ-(Frequently-Asked-Questions))    
+### [**Frequently Asked Questions**](https://github.com/CICE-Consortium/About-Us/wiki/FAQ)    
 ### [**Contacting the Consortium**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
 
 ***
