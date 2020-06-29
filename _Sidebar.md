@@ -1,5 +1,4 @@
-### [**Home**](https://github.com/CICE-Consortium/About-Us/wiki/Home)    
-### [**Overview**](https://github.com/CICE-Consortium/About-Us/wiki)    
+### [**Home**](https://github.com/CICE-Consortium/About-Us/wiki/Home)
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)    
 
 ***
