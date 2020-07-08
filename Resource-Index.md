@@ -26,7 +26,7 @@
 * [CICE Releases](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
 * [CICE Input Data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
 * [CICE Github Repository](https://github.com/CICE-Consortium/CICE)
-* [CICE Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent Changes) since the last release
+* [CICE Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-Changes) since the last release
 * CICE Latest Documentation [(html)](http://cice-consortium-cice.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-cice/master/cice-consortium-cice.pdf) including quick start, science guide, user guide, developer guide, porting information, and more.
 * [CICE DOI (Digital Object Identifier)](https://zenodo.org/record/1205674) and how to cite the code   
 * [CICE Version 5 and Prior](https://github.com/CICE-Consortium/CICE-svn-trunk)
@@ -38,7 +38,7 @@
 * [Icepack Releases](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
 * [Icepack Input Data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
 * [Icepack Github Repository](https://github.com/CICE-Consortium/Icepack)
-* [Icepack Recent Changes](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent Changes) since the last release
+* [Icepack Recent Changes](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent-Changes) since the last release
 * Icepack Latest Documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
 * [Icepack DOI (Digital Object Identifier)](https://zenodo.org/record/1213462) and how to cite the code     
 
