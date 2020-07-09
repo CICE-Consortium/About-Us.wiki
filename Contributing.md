@@ -30,6 +30,10 @@ For feature/enhancement proposals, we suggest first opening a [new thread][new-t
 
 [new-thread]: https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/post-thread
 
+If you are proposing new CICE or Icepack code development as part of a proposal for funding, please see our [statement of collaboration][statement] and would like to include a statement of collaboration.
+
+[statement]: https://github.com/CICE-Consortium/About-Us/wiki/Contributing/#collaboration-statement
+
 Please review and follow our Code of Conduct and Software Development Practices when contributing code. 
 To get started coding, take a look at the Developer Guide section of the model documentation and other information for developers linked from the [Resources][resources-contr] index.
 
@@ -63,4 +67,6 @@ so we can read the new, formatted docs when reviewing the PR.  When the PR is me
 ### Code review and merging process
 Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `master` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be merged into the `master` branch. Any forward development at this point should happen in a new branch.
 
+## Statement of Collaboration
+The CICE Consortium's goal is to accelerate scientific sea ice model development and its transfer into operational use. As such, the CICE Consortium is a vehicle for collaboration as the community continues to use and improve the CICE sea ice model and its column physics package, Icepack. Consortium team members are supported through in-kind FTE contributions by their respective agencies, to maintain the current model for existing and new users, and to assist in incorporating and maintaining new research and development. The Consortium’s codes are open-source with a standard 3-clause BSD license, and a Distribution Policy protects intellectual property rights for shared development code before it is released via a public repository. Scientific review is done by the community in publicly accessible code, leading to further development. Community model developers are responsible for following the Consortium’s Software Development Practices, including thoroughly documenting and testing their new and modified code, with guidance from Consortium members. Consortium team member participation in community code development is contingent upon mutually agreed upon terms and conditions.
 
