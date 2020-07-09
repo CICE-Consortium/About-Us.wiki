@@ -32,7 +32,7 @@ For feature/enhancement proposals, we suggest first opening a [new thread][new-t
 
 If you are proposing new CICE or Icepack code development as part of a proposal for funding, please see our [statement of collaboration][statement] and would like to include a statement of collaboration.
 
-[statement]: https://github.com/CICE-Consortium/About-Us/wiki/Contributing/#collaboration-statement
+[statement]: https://github.com/CICE-Consortium/About-Us/wiki/Contributing#statement-of-collaboration
 
 Please review and follow our Code of Conduct and Software Development Practices when contributing code. 
 To get started coding, take a look at the Developer Guide section of the model documentation and other information for developers linked from the [Resources][resources-contr] index.
