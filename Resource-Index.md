@@ -23,7 +23,7 @@
 ***
 
 ### CICE Model
-* [CICE Releases](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
+* [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
 * [CICE Input Data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
 * [CICE Github Repository](https://github.com/CICE-Consortium/CICE)
 * [CICE Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-Changes) since the last release
@@ -35,7 +35,7 @@
 ***
 
 ### Icepack Model
-* [Icepack Releases](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
+* [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table) with links to related information including the release notes, source code, documentation, release DOIs, test results, and sample output.
 * [Icepack Input Data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
 * [Icepack Github Repository](https://github.com/CICE-Consortium/Icepack)
 * [Icepack Recent Changes](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent-Changes) since the last release
