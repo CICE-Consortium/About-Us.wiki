@@ -7,8 +7,8 @@
 ### [**Contacting the Consortium**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
 
 ***
-### [**CICE Releases**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
-### [**Icepack Releases**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index) 
+### [**CICE Release Table**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Release-Table)
+### [**Icepack Release Table**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table) 
 
 <!---
 ***
