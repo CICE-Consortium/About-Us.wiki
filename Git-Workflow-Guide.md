@@ -345,7 +345,7 @@ If the submodule has not changed, there is no harm done.  However, if you have m
 
 ### Update fork master from Consortium master
 
-As noted [earlier in this document](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance#updating-your-github-fork-master), if you want to update your master fork to recent changes in the CICE-Consortium master, you would pull from the consortium and push to your fork as follows
+As noted [earlier in this document](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#updating-your-github-fork-master), if you want to update your master fork to recent changes in the CICE-Consortium master, you would pull from the consortium and push to your fork as follows
 
       git checkout master
       git remote add upstream https://github.com/CICE-Consortium/CICE
@@ -538,7 +538,7 @@ You now have a copy of Icepack from your personal fork on a new branch in your C
 
 ## Develop CICE and Icepack Concurrently
 
-There are a number of different ways to handle development of Icepack and CICE concurrently.  What we strongly recommend is that you checkout CICE and Icepack from your fork and develop each within a single sandbox but as independent repositories.  Eventually, you'll do a PR for Icepack.  Once that is accepted, you can [update the submodule in CICE](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#Update-Icepack-in-CICE) and create a CICE PR.  The basic steps are
+There are a number of different ways to handle development of Icepack and CICE concurrently.  What we strongly recommend is that you checkout CICE and Icepack from your fork and develop each within a single sandbox but as independent repositories.  Eventually, you'll do a PR for Icepack.  Once that is accepted, you can [update the submodule in CICE](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Update-Icepack-in-CICE) and create a CICE PR.  The basic steps are
 
 1.  clone CICE from user repository (fork)
 1.  update CICE repository master to Consortium version if needed
@@ -585,7 +585,7 @@ Basically, you are treating CICE and Icepack as separate repositories until the 
 
 Two things define a specific version of a submodule, the repository of the submodule and the version (hash).  These two parameters are defined separately, and it's quite possible to end up with a repository and hash that are inconsistent.  In that case, the Icepack submodule won't be valid.  
 
-The Icepack submodule in CICE is generally going to point to the CICE-Consortium Repository.  The [update Icepack in CICE section](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#Update-Icepack-in-CICE) documents how to update the Icepack submodule version (hash) in CICE.  This section will document how to change the submodule repository.  If you follow the recommended workflow, **you should NEVER do this**.  But for completeness, we include it in the documentation.  To update the submodule repository, you will execute some git config commands,
+The Icepack submodule in CICE is generally going to point to the CICE-Consortium Repository.  The [update Icepack in CICE section](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Update-Icepack-in-CICE) documents how to update the Icepack submodule version (hash) in CICE.  This section will document how to change the submodule repository.  If you follow the recommended workflow, **you should NEVER do this**.  But for completeness, we include it in the documentation.  To update the submodule repository, you will execute some git config commands,
 
       git clone https://github.com/username/CICE cice.mybranch --recursive
       cd cice.mybranch
@@ -606,7 +606,7 @@ The Icepack submodule in CICE is generally going to point to the CICE-Consortium
       git commit -m "switch icepack to different repository and hash"
       git push origin mybranch
 
-Again, this should be avoided in most cases.  We recommend [developing CICE and Icepack concurrently](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#Develop-CICE-and-Icepack-concurrently) and treating the two repositories independently until the Icepack submodule in CICE can be easily updated from a version on the Consortium master.
+Again, this should be avoided in most cases.  We recommend [developing CICE and Icepack concurrently](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Develop-CICE-and-Icepack-concurrently) and treating the two repositories independently until the Icepack submodule in CICE can be easily updated from a version on the Consortium master.
 
 ## Remove and Replace the Icepack Submodule
 
@@ -665,17 +665,17 @@ Collaboration on model development features is encouraged.  When collaborating, 
 
 ## Submodule Problems
 
-It's easy to accidently update the Icepack submodule in CICE when you don't mean to.  If Icepack has been modified, updated, or switched in a CICE sandbox, that will show up as an Icepack difference in `git status`.  If you do `git commit -a` you will automatically change the Icepack submodule hash in CICE.  To undo that, the recommended procedure would be to formally [update Icepack in CICE](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#Update-Icepack-in-CICE) to the correct version and then continue working.  That might involve moving your working Icepack directory, checking out a version of Icepack from the Consortium, switching to the correct version (hash), and then committing Icepack to CICE.  You can then move your working version of Icepack back into your sandbox.
+It's easy to accidently update the Icepack submodule in CICE when you don't mean to.  If Icepack has been modified, updated, or switched in a CICE sandbox, that will show up as an Icepack difference in `git status`.  If you do `git commit -a` you will automatically change the Icepack submodule hash in CICE.  To undo that, the recommended procedure would be to formally [update Icepack in CICE](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Update-Icepack-in-CICE) to the correct version and then continue working.  That might involve moving your working Icepack directory, checking out a version of Icepack from the Consortium, switching to the correct version (hash), and then committing Icepack to CICE.  You can then move your working version of Icepack back into your sandbox.
 
 We suggest avoiding `git commit -a` if there are Icepack changes.  Use `git add` and `git commit` to explicitly add the set of changes that are desired.  You can use `git add` on a directory to add everything under that directory to speed up the process.
 
-If the submodule is problematic, just checkout a new copy of Icepack, continue to work, and avoid submodule commands.  The CICE submodule setting can be fixed as a separate step.  If you really get stuck, create a new sandbox and start again.  Do not delete the old sandbox in case you need to recover anything.  You should be able to create a useful sandbox and then carefully step forward using the appropriate process.   Finally, feel free to contact folks in the Consortium thru the community form for help.  The community forum is linked on the [resource page](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
+If the submodule is problematic, just checkout a new copy of Icepack, continue to work, and avoid submodule commands.  The CICE submodule setting can be fixed as a separate step.  If you really get stuck, create a new sandbox and start again.  Do not delete the old sandbox in case you need to recover anything.  You should be able to create a useful sandbox and then carefully step forward using the appropriate process.   Finally, feel free to contact folks in the Consortium thru the community form for help.  The community forum is linked on the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) page.
 
 ## Problems with Pull Requests
 
-Sometimes a pull request will have conflicts with the current master.  Those conflicts will need to be resolved before the pull request can be executed.  In those cases, the development branch should be updated to any changes from the Consortium Master.  That process is documented in the section related to [updating a branch from the Consortium master](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance#update-a-branch-from-consortium-master)
+Sometimes a pull request will have conflicts with the current master.  Those conflicts will need to be resolved before the pull request can be executed.  In those cases, the development branch should be updated to any changes from the Consortium Master.  That process is documented in the section related to [updating a branch from the Consortium master](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#update-a-branch-from-consortium-master)
 
-Sometimes a pull request will reflect more than just the changes you've committed.  That can occur when the history of the branch and the history of the master become intertwined.  Git creates differences by looking at the git history, not at the code differences.  There are a few ways to correct this.  The method we recommend is to create a new branch off the current master, pull the changes from the prior branch to the new branch, then issue a new PR.  These steps are documented in the section on how to [refresh your PR](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance#refreshing-your-pr)
+Sometimes a pull request will reflect more than just the changes you've committed.  That can occur when the history of the branch and the history of the master become intertwined.  Git creates differences by looking at the git history, not at the code differences.  There are a few ways to correct this.  The method we recommend is to create a new branch off the current master, pull the changes from the prior branch to the new branch, then issue a new PR.  These steps are documented in the section on how to [refresh your PR](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#refreshing-your-pr)
 
 Finally, if there are problems or questions with a PR, a discussion will probably occur thru the conversation and review features in the PR and help can be provided thru that feature.
 
