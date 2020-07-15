@@ -3,7 +3,7 @@
 First, thanks a lot for considering a contribution to CICE or Icepack!
 
 ## Getting help
-The central index for CICE repository information is the [Resources][resources] page, which contains links to code, extensive documentation, testing information and procedures, helpful guidelines, and more.  CICE and Icepack each have their own set of documentation.
+The central index for CICE repository information is the [Resource Index][resources] page, which contains links to code, extensive documentation, testing information and procedures, helpful guidelines, and more.  CICE and Icepack each have their own set of documentation.
 
 If you still need help getting started using the model after reviewing the model documentation, the first point of contact with the CICE Consortium is the Consortium Community [Forum][forum]. This forum is monitored by Consortium members and is also open to the whole community for input.
 **Please do not use our issue tracker for general support questions.**
@@ -24,7 +24,7 @@ In your thread, be sure to:
 For feature/enhancement proposals, we suggest first opening a new thread on the [Forum][forum] for discussion with Consortium team members.  We want the transition of your new features into our main repositories to be as smooth as possible.
 
 Please review and follow our Code of Conduct and Software Development Practices when contributing code. 
-To get started coding, take a look at the Developer Guide section of the model documentation and other information for developers linked from the [Resources][resources-contr] index.
+To get started coding, take a look at the Developer Guide section of the model documentation and other information for developers linked from the [Resource Index][resources-contr].
 
 [resources-contr]: https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index#information-for-developers
 
@@ -41,7 +41,7 @@ A detailed overview of our [Git Workflow][git-workflow] includes a Git primer fo
 [git-workflow]: https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance
 
 ### Testing
-Any contribution to CICE must be properly tested to ensure that code modifications do not unexpectedly change the model output.  This is a prerequisite for a PR to be reviewed.  The required level of testing is described briefly in our Software Development Practices, and both CICE and Icepack have thorough testing documentation linked from the [Resources][resources] index. For example, a detailed walk-through is available in the End-To-End Testing Procedure section of the User Guide in the CICE documentation.  
+Any contribution to CICE must be properly tested to ensure that code modifications do not unexpectedly change the model output.  This is a prerequisite for a PR to be reviewed.  The required level of testing is described briefly in our Software Development Practices, and both CICE and Icepack have thorough testing documentation linked from the [Resource Index][resources]. For example, a detailed walk-through is available in the End-To-End Testing Procedure section of the User Guide in the CICE documentation.  
 
 PRs introducing new features should have corresponding tests added to the base_suite test suite.
 
