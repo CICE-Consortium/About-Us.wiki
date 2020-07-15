@@ -40,7 +40,7 @@
   * git push origin $branchname  (CICE6.0 or CICE6.1 in this example)
   * git push origin $tagname (CICE6.0.2 or CICE6.1.0 in this example)
 - [ ] Update release table
-  * edit [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
+  * edit [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * add new line for new tag, update all links, set zenodo to TBD
 - [ ] Update release notes.
   * Pushing the tag should create a draft release, click on the release link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
@@ -73,7 +73,7 @@
   * Create the zenodo page at zenodo
   * Edit the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * Update the zenodo link
-- [ ] Update the [News](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-News-and-Highlights) page
+- [ ] Update the [News and Highlights](https://github.com/CICE-Consortium/About-Us/wiki/News-and-Highlights) page
 - [ ] Send out release email s if needed
 
 -----------------------------------------
