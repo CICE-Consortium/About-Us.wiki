@@ -36,9 +36,9 @@ If you are proposing new CICE or Icepack code development as part of a proposal 
 ### Version control workflow
 CICE uses a forking and Pull Request (PR) workflow, so start by forking the repository to your GitHub account. We use feature branches for development, so please keep your pull requests self-contained, i.e. your pull request branch should be separate from `master` and should not contain unrelated changes.  
 
-A detailed overview of our [Git Workflow][git-workflow] includes a Git primer for less experienced users and guidance for working with the column portion of the model, Icepack, which is included in CICE as a Git submodule. We strongly recommend you review the Git Workflow page.  
+A detailed overview of the workflow can be found in the [Git Workflow Guide][git-workflow] which includes a Git primer for less experienced users and guidance for working with the column portion of the model, Icepack, which is included in CICE as a Git submodule. We strongly recommend you review the Git Workflow Guide.  
 
-[git-workflow]: https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance
+[git-workflow]: https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide
 
 ### Testing
 Any contribution to CICE must be properly tested to ensure that code modifications do not unexpectedly change the model output.  This is a prerequisite for a PR to be reviewed.  The required level of testing is described briefly in our Software Development Practices, and both CICE and Icepack have thorough testing documentation linked from the [Resource Index][resources]. For example, a detailed walk-through is available in the End-To-End Testing Procedure section of the User Guide in the CICE documentation.  
