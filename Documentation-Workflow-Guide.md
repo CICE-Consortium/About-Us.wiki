@@ -128,7 +128,7 @@ has found the following settings to be important for proper building.
 Under 'Settings' modify and save the following:
 
    - Name: USERNAME CICE    (this is the local name of the repository on readthedocs.org)
-   - Repository URL: https://github.com/USERNAME/CICE.git
+   - Repository URL: `https://github.com/USERNAME/CICE.git`
    - Repository type: Git
    - Description: (Add anything that would be useful to you to describe your fork.)
    - Documentation type: Sphinx html
