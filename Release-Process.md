@@ -132,7 +132,7 @@ Template:
 
    This file contains the _DATA NAME_ forcing data for CICE. 
 
-   The latest information about CICE forcing data and files can be found at the [GitHub Resource 
+   The latest information about CICE forcing data and files can be found at the [Resource 
    Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) under the "Input Data" link.
 
    These data are provided by the CICE Consortium (https://github.com/CICE-Consortium).
