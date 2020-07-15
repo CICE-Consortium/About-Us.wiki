@@ -40,15 +40,15 @@
   * git push origin $branchname  (CICE6.0 or CICE6.1 in this example)
   * git push origin $tagname (CICE6.0.2 or CICE6.1.0 in this example)
 - [ ] Update release table
-  * edit [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
+  * edit [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * add new line for new tag, update all links, set zenodo to TBD
 - [ ] Update release notes.
-  * Pushing the tag should create a draft release, click on the release link in the [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
+  * Pushing the tag should create a draft release, click on the release link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * Edit the release information
   * Copy the text from [Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-changes) and publish
   * Update [Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-changes) page, clear out all changes and reset the last release information
-- [ ] Verify the repo link in the [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
-- [ ] Verify the html and pdf links in the [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
+- [ ] Verify the repo link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
+- [ ] Verify the html and pdf links in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * If they don't exist, trigger readthedocs manually
     * login to readthedocs.org
     * got to "My Projects"
@@ -56,8 +56,8 @@
     * click on "Versions"
     * click "Activate" on the new tag at the bottom of the page
     * click on "Active" and "Save"
-  * Wait a few minutes and verify the html and pdf links in [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
-- [ ] Update the tests link in the [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
+  * Wait a few minutes and verify the html and pdf links in [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
+- [ ] Update the tests link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * Go to [Test Results](https://github.com/CICE-Consortium/Test-Results/wiki) wiki page
   * Edit the main page and add a link to the new tag and save
   * Edit the sidebar and add a link to the new tag and save
@@ -68,10 +68,10 @@
   * Click on the new tag link to create a new page
   * Paste the results into this page and save
   * Continue to update the tag page as new test results for the release tag are produced
-- [ ] Verify the output link in the [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) is working and pointing to reasonable data
+- [ ] Verify the output link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) is working and pointing to reasonable data
 - [ ] Add the zenodo link
   * Create the zenodo page at zenodo
-  * Edit the [Version index](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index)
+  * Edit the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * Update the zenodo link
 - [ ] Update the [News](https://github.com/CICE-Consortium/About-Us/wiki/Consortium-News-and-Highlights) page
 - [ ] Send out release email s if needed
