@@ -17,7 +17,7 @@
 * [Contacting the Consortium](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)
 * [Contributing](https://github.com/CICE-Consortium/About-Us/wiki/Contributing) to model development
 * [Software Development Practices](https://github.com/CICE-Consortium/About-Us/wiki/Software-Development-Practices) 
-* [Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) has information about how we recommend Github and Git be used for Consortium development
+* [Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide) has information about how we recommend Github and Git be used for Consortium development
 * [Documentation Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guide) has information on how to document CICE or Icepack model development in the user guides.
 
 ***
