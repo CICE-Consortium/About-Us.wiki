@@ -48,7 +48,7 @@ PRs introducing new features should have corresponding tests added to the base_s
 ### Documentation
 We often hear from users that the CICE code is great but the documentation is *awesome*.  Please help us keep it that way by letting us know about weaknesses or errors (through the [Forum][forum]) and by providing complete documentation for any new code features. 
 
-The CICE and Icepack model documentation source is in the `doc/source` folder of each repository. To make documentation updates easier, opening a pull request automatically triggers a build of the documentation, so the updated docs can be reviewed as part of the PR.  When the PR is merged, the online documentation is also automatically updated. We even have documentation about the documentation: the [Documentation Workflow Document][wiki-doc] has information about syntax, building the documentation locally, and Frequently Asked Questions.
+The CICE and Icepack model documentation source is in the `doc/source` folder of each repository. To make documentation updates easier, opening a pull request automatically triggers a build of the documentation, so the updated docs can be reviewed as part of the PR.  When the PR is merged, the online documentation is also automatically updated. We even have documentation about the documentation: the [Documentation Workflow Guide][wiki-doc] has information about syntax, building the documentation locally, and Frequently Asked Questions.
 
 [wiki-doc]: https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guide
 
