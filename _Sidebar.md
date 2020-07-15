@@ -2,9 +2,9 @@
 ### [**Resource Index**](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index)    
 
 ***
+### [**Contacting the Consortium**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
 ### [**Contributing**](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
 ### [**Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
-### [**Contacting the Consortium**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
 
 ***
 ### [**CICE Release Table**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Release-Table)
