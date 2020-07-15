@@ -7,7 +7,7 @@
 ### [**Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
 
 ***
-### [**CICE Release Table**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Release-Table)
+### [**CICE Release Table**](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
 ### [**Icepack Release Table**](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table) 
 
 <!---
