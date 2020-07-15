@@ -3,7 +3,7 @@
 
 ***
 ### [**Contributing**](https://github.com/CICE-Consortium/About-Us/wiki/Contributing)
-### [**Community Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
+### **Community [Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/)    
 ### [**Contacting the Consortium**](https://github.com/CICE-Consortium/About-Us/wiki/Contacting-the-Consortium)    
 
 ***
