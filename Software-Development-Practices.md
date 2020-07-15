@@ -53,6 +53,7 @@ CICE Consortium Member representatives and community developers should strive to
   * Adhere to the icepack interface standards including no use statements of icepack columnphysics data outside icepack columnphysics, all icepack columnphysics public data and interfaces are defined in icepack_intfc.F90, and icepack interfaces should be backwards compatible as much as possible.
 * Maintain bit-for-bit output from the default configuration (to the extent possible) via namelist flags
 * Maintain global conservation of heat, water, salt
+* C preprocessor (CPP) directives should be used primarily for build dependent modifications such as use of netcdf (or other "optional" libraries) or for various Fortran features that may not be supported by some compilers.  Use namelist to support run-time code options.  CPPs should be all caps.
 
 # **File Naming Convention**
 |CICE and Icepack file naming convention| |
