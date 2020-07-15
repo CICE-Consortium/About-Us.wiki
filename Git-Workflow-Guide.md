@@ -1,22 +1,22 @@
 # Table of Contents
-[**Introduction**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#introduction) 
+[**Introduction**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#introduction) 
 * General Recommendations
 * Git Overview
 
-[**Getting Started with Git**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#getting-started-with-git) 
+[**Getting Started with Git**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#getting-started-with-git) 
 * Setup a Github Account
 * Local Git Initialization
 * Setting up Github Forks
 * Updating your Github Fork Master
 * Git Collaborators
 
-[**Clone, Commit, Branch**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#clone-commit-branch)   
+[**Clone, Commit, Branch**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#clone-commit-branch)   
 * Clone
 * Branch
 * Commit
  
 
-[**Pushing and Pulling**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#pushing-and-pulling)   
+[**Pushing and Pulling**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#pushing-and-pulling)   
 * Remotes
 * Push
 * Pull, Rebase
@@ -26,11 +26,11 @@
   * Rejected pushes
   * Push to a different repository
 
-[**Pull Request (PR)**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#pull-request)
+[**Pull Request (PR)**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#pull-request)
 * PR Overview
 * Refreshing your PR
 
-[**Submodules**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#submodules)   
+[**Submodules**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#submodules)   
 * Submodule Overview
 * Update Icepack in CICE
 * Resync Icepack in CICE
@@ -39,23 +39,23 @@
 * Switch the Icepack Submodule Repository
 * Remove and Replace the Icepack Submodule
 
-[**Final Notes**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#final-notes)
+[**Final Notes**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#final-notes)
 * Overall Workflow
 * Collaborating on Development
 * Submodule Problems
 * Problems with Pull Requests
 
 
-[**Appendix A:** Table of useful git commands](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#appendix-a-table-of-useful-git-commands)   
-[**Appendix B:** Best Practices](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#appendix-b-best-practices)   
-[**Appendix C:** Terms](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance/#appendix-c-terms)   
+[**Appendix A:** Table of useful git commands](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#appendix-a-table-of-useful-git-commands)   
+[**Appendix B:** Best Practices](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#appendix-b-best-practices)   
+[**Appendix C:** Terms](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#appendix-c-terms)   
 
 ***
 
 # Introduction
 This document provides a simplified overview of git and how to use it within CICE-Consortium development.  In most cases, it does not fully represent the details and complexity associated with git.  It should provide a starting point for working in the CICE-Consortium, and it will hopefully encourage users to look for more detailed documentation on the web.  This document is not a substitute for a proper and detailed git user guide.  
 
-If any information is confusing or missing, please provide feedback thru the community forum which can be found on the [resource page](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
+If any information is confusing or missing, please provide feedback thru the community forum which can be found on the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) Page.
 
 ## General Recommendations
 * _Create your own forks for each repository._
@@ -68,9 +68,9 @@ Always branch from master unless you specifically want changes from another bran
 Use different sandboxes for different branches.
 _Never push changes to your fork master, only to branches._
 
-* _Before a Pull Request, [update your branch](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance#update-a-branch-from-consortium-master) using the Consortium master as your upstream source._
+* _Before a Pull Request, [update your branch](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#update-a-branch-from-consortium-master) using the Consortium master as your upstream source._
 
-* _Before a Pull Request run the appropriate tests (see [Resource Guide](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index#model-testing) for details) and include test information in the PR template._
+* _Before a Pull Request run the appropriate tests (see [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) for details) and include test information in the PR template._
 
 * _Separate updates into multiple Pull Requests (one "fix" at a time)._ Fill in the Pull Request template with details specific to each particular "fix". This is especially important if some changes are bit-for-bit and others are not. 
 
