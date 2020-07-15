@@ -32,7 +32,7 @@ to create online HTML and PDF documentation.
 
 3) Where are the documentation files kept?
 
-   The RST source files for generating HTML and PDF are stored in the master branch of the repository under [`/doc/source/`](https://github.com/CICE-Consortium/CICE/tree/master/doc/source). 
+   The RST source files for generating HTML and PDF are stored in the repository under `/doc/source/`. 
 
    Links to the "master" and static versions of CICE and Icepack documentation can be found in the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).   
 
@@ -44,11 +44,11 @@ The CICE-Consortium uses [readthedocs.org](https://readthedocs.org) to generate 
 
 However, as contributions to the model code and documentation are being developed it may be helpful to test the documentation before a Pull Request. We recommend that developers use [readthedocs.org](https://readthedocs.org)
 to test their contributions to the CICE documentation. This tool does not require external libraries to be built
-on each developer's personal computer and is free and easy to use. You can follow the steps [below](https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guidance#setting-up-readthedocsorg) and also reference the [Getting Started](https://docs.readthedocs.io/en/latest/getting_started.html) guide available from [readthedocs.org](https://readthedocs.org). 
+on each developer's personal computer and is free and easy to use. You can follow the steps [below](https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guide#setting-up-readthedocsorg) and also reference the [readthedocs Getting Started](https://docs.readthedocs.io/en/latest/getting_started.html) guide available from [readthedocs.org](https://readthedocs.org). 
 
 ## Model sandbox and documentation
 
-Follow the general [CICE-Consortium Git Workflow and Developer's guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance)
+Follow the general CICE-Consortium [Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide)
 to clone the repository and create your personal fork for model modifications. Whenever you modify the model 
 you should update documentation. We recommend you update the documentation on the same branch of your fork on which you are developing and testing code.
 
@@ -76,7 +76,7 @@ Here are some resources for using RST files:
 ## Push changes back to the repository
 
 When you're happy with the documentation you've generated, follow the standard Consortium 
-[CICE-Consortium Git Workflow and Developer's guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guidance) to do a Pull Request and make sure to note in the Pull Request Template that documentation has also been updated. The Read the Docs Github hook will automatically generate the HTML and PDF documentation once the Pull Request is opened. It can be particularly helpful if you include link(s) to the modified part(s) of the built documentation in the Pull Request Template. You can find the URL for your generated documentation at the bottom of the Pull Request page, by clicking on "Show all checks" and then "Details" next to the read-the-docs item.
+[Git Workflow Guide](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide) to do a Pull Request and make sure to note in the Pull Request Template that documentation has also been updated. The Read the Docs Github hook will automatically generate the HTML and PDF documentation once the Pull Request is opened. It can be particularly helpful if you include link(s) to the modified part(s) of the built documentation in the Pull Request Template. You can find the URL for your generated documentation at the bottom of the Pull Request page, by clicking on "Show all checks" and then "Details" next to the read-the-docs item.
 
 # Other Tips and Tricks
 
