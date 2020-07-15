@@ -6,7 +6,7 @@ Updated code releases can be found at the [CICE Release Table](https://github.co
 ***
 
 ### **CICE version 6.1.1 and Icepack version 1.2.1 released**   -   *March 2020*   
-Updated code releases can be found through our release pages for [CICE](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) and [Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
 ***
 
@@ -19,12 +19,12 @@ A one-page summary of the event is available at the link above or in the [Consor
 ***
 
 ### **CICE version 6.1.0 and Icepack version 1.2.0 released**   -   *December 2019*   
-Updated code releases can be found through our release pages for [CICE](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) and [Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
 ***
 
 ### **CICE version 6.0.2 and Icepack version 1.1.2 released**   -   *October 2019*   
-Updated code releases can be found through our release pages for [CICE](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) and [Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
 ***
 
@@ -36,7 +36,7 @@ The U.S. Global Change Research Program included a short article about the CICE 
 ***
 
 ### **CICE version 6.0.1 and Icepack version 1.1.1 released**   -   *July 2019*   
-Updated code releases can be found through our release pages for [CICE](https://github.com/CICE-Consortium/CICE/wiki/CICE-Version-Index) and [Icepack](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Version-Index), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
 ***
 
