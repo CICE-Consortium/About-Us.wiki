@@ -50,7 +50,7 @@ We often hear from users that the CICE code is great but the documentation is *a
 
 The CICE and Icepack model documentation source is in the `doc/source` folder of each repository. To make documentation updates easier, opening a pull request automatically triggers a build of the documentation, so the updated docs can be reviewed as part of the PR.  When the PR is merged, the online documentation is also automatically updated. We even have documentation about the documentation: the [Documentation Workflow Document][wiki-doc] has information about syntax, building the documentation locally, and Frequently Asked Questions.
 
-[wiki-doc]: https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guidance
+[wiki-doc]: https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guide
 
 ### Code review and merging process
 Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `master` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be merged into the `master` branch. Any forward development at this point should happen in a new branch.
