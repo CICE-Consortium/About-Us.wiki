@@ -49,8 +49,8 @@ CICE version 6.0.0 is publicly released along with Icepack version 1.1.0. Icepac
 
 Press coverage: [phys.org](https://phys.org/news/2018-12-arctic-ice-benefit-polar-industry.html) and [Santa Fe New Mexican](http://www.santafenewmexican.com/news/health_and_science/sea-ice-more-than-just-frozen-water/article_3c3eaab2-6574-5500-9ac7-3a7659d5c574.html) and [AGU The Field](https://blogs.agu.org/thefield/2018/12/24/modeling-sea-ice-has-impact-far-beyond-the-poles/). 
 
-[More CICE info ...](https://github.com/CICE-Consortium/CICE/releases/tag/CICE6.0.0). 
-[More Icepack info ...](https://github.com/CICE-Consortium/Icepack/releases/tag/Icepack1.1.0). 
+[More CICE info ...](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table). 
+[More Icepack info ...](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table). 
 
 ***
 
@@ -80,4 +80,4 @@ Dr. Elizabeth Hunke, the Consortium lead, discusses challenges of modeling sea i
 ### **Icepack version 1.0 released**   -   *February 13, 2018*
 ![](https://avatars2.githubusercontent.com/u/28584507?s=280&v=4)
 
-We have publicly released Icepack v1.0, the CICE Consortium’s new sea ice column physics code.  It includes all physical parameterizations from the CICE sea ice model that are limited to single grid-cell columns or Lagrangian elements, independent of the grid and other sea ice model infrastructure.  Many aspects of the physics and biogeochemistry that were previously embedded in CICE version 5 now reside within Icepack, and new features have also been added.  In addition to the column physics modules from CICE, this software package includes a stand-alone driver and automated testing using a comprehensive test suite. [More info ...](https://github.com/CICE-Consortium/Icepack) 
+We have publicly released Icepack v1.0, the CICE Consortium’s new sea ice column physics code.  It includes all physical parameterizations from the CICE sea ice model that are limited to single grid-cell columns or Lagrangian elements, independent of the grid and other sea ice model infrastructure.  Many aspects of the physics and biogeochemistry that were previously embedded in CICE version 5 now reside within Icepack, and new features have also been added.  In addition to the column physics modules from CICE, this software package includes a stand-alone driver and automated testing using a comprehensive test suite. [More info ...](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table) 
