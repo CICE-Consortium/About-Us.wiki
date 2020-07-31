@@ -272,6 +272,8 @@ In this case, add specifies both new AND modified files that need to be committe
 
 When you `git add` or `git rm` files, `git status` will no longer show them as being different, but they are NOT yet committed to your local repository.  You must do `git commit` to commit the actual code changes.
 
+When committing, please try to provide comprehensive documentation.  If you use the `-m` option, you can specify the commit message on the command line.  If you don't use `-m`, an editor will open for you to add a commit message which provides some extra flexibility in creating an extended commit message.
+
 # Pushing and Pulling
 
 Pushing and Pulling are operations associated with migrating changes between repositories.  You push something if you are acting on the “sending” side and you pull something if you are on the “receiving” side.  To push or pull, you should specify both the repository and what is being migrated explicitly, and you will need write access to that repository.  The git remote command is extremely useful in push and pull operations.
