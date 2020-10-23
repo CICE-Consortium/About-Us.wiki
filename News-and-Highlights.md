@@ -1,5 +1,10 @@
 ***
 
+### **CICE Consortium Progress and Plans**   -   *October 2020*   
+[Narrated slides](https://zenodo.org/record/4122287#.X5MiTC9h1-U) outlining the Consortium's efforts and successes for FY20, as well as upcoming plans. 
+
+***
+
 ### **CICE version 6.1.3 and Icepack version 1.2.3 released**   -   *August 2020*   
 Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
