@@ -1,3 +1,12 @@
+### **The pros and cons of using modeling research tools for operational forecasting**   -   *October 2020*   
+
+Consortium members published an invited, peer-reviewed journal paper in collaboration with colleagues from many modeling centers around the world, entitled 
+
+[Should Sea-Ice Modeling Tools Designed for Climate Research Be Used for Short-Term Forecasting?](https://doi.org/10.1007/s40641-020-00162-y)
+
+A brief overview of the same topic appears in the news magazine for the Society for Industrial and Applied Mathematics,
+[SIAM News](https://sinews.siam.org/Details-Page/the-challenges-and-opportunities-of-one-size-fits-all-sea-ice-models).
+
 ***
 
 ### **CICE Consortium Progress and Plans**   -   *October 2020*   
