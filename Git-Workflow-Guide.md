@@ -272,7 +272,7 @@ In this case, add specifies both new AND modified files that need to be committe
 
 When you `git add` or `git rm` files, `git status` will no longer show them as being different, but they are NOT yet committed to your local repository.  You must do `git commit` to commit the actual code changes.
 
-When committing, please try to provide comprehensive documentation.  If you use the `-m` option, you can specify the commit message on the command line.  If you don't use `-m`, an editor will open for you to add a commit message which provides some extra flexibility in creating an extended commit message.
+When committing, please try to provide comprehensive documentation.  If you use the `-m` option, you can specify a single line commit message on the command line.  If you don't use `-m`, an editor will open for you to add a commit message which provides some extra flexibility in creating an extended commit message.  We encourage use of the interactive editor for commit messages.  The initial line short be a short 40-60 character line summary, followed by a line break and a more detailed message summarizing changes.  This helps document model history within the repository.
 
 # Pushing and Pulling
 
