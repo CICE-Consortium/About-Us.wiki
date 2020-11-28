@@ -9,13 +9,13 @@ _**To include or update your project, please provide only the pertinent informat
 
 
 Project Dates | Activity | Contact | Resource links | Funding | Comments | 
-:---:|:---:|:---:|---|---|---|
-_**year(s)**_ | _**concise descriptor**_ | _**name, institution**_ | _**design documents <br> major CICE/Icepack PRs <br> public repositories <br> publications**_ | _**project name <br> funding source**_ | |
+:---:|:---:|---|---|---|---|
+_**year(s)**_ | _**concise descriptor**_ | _**name <br> institution**_ | _**- design documents <br> - major CICE/Icepack PRs <br> - public repositories <br> - publications**_ | _**project name <br> funding source**_ | |
 2017 | Landfast ice | JF Lemieux, ECCC | [CICE #52](https://github.com/CICE-Consortium/CICE/pull/52) | | | 
 2018-2019 | EVP vectorization | Till Rasmussen, DMI | [CICE #278](https://github.com/CICE-Consortium/CICE/pull/278) | | |
 2019 | Floe size distribution | Lettie Roach, NIWA | [Icepack #281](https://github.com/CICE-Consortium/Icepack/pull/281), [CICE #382](https://github.com/CICE-Consortium/CICE/pull/382) | | |
 2020 | Icepack validation in FESOM | Lorenzo Zampieri, AWI | | | |
-2020 | snow model upgrades | Elizabeth Hunke, LANL | | E3SM <br> DOE/BER/EESM | wind redistribution, <br> snow metamorphosis/aging |
+2020 | snow model upgrades | Elizabeth Hunke, LANL | | E3SM <br> DOE/BER/EESM | wind redistribution <br> snow metamorphosis/aging |
 2020 | icebergs pin fast ice | Till Rasmussen, DMI | | | |
 2021 | C-grid implementation | Dave Bailey, NCAR | | | |
-2021 | radiation upgrades | Andrew Roberts, LANL | | E3SM <br> DOE/BER/EESM | multi-band; MOSAiC validation |
+2021 | radiation upgrades | Andrew Roberts, LANL | | E3SM <br> DOE/BER/EESM | multi-band <br> MOSAiC validation |
