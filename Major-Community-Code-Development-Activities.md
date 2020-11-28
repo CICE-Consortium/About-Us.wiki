@@ -15,7 +15,7 @@ _**year(s)**_ | _**concise descriptor**_ | _**name <br> institution**_ | _**- de
 2018-2019 | EVP vectorization | Till Rasmussen, DMI | [CICE #278](https://github.com/CICE-Consortium/CICE/pull/278) | | |
 2019 | Floe size distribution | Lettie Roach, NIWA | [Icepack #281](https://github.com/CICE-Consortium/Icepack/pull/281), [CICE #382](https://github.com/CICE-Consortium/CICE/pull/382) | | |
 2020 | Viscous-plastic solver | JF Lemieux, Philippe Blain, ECCC | [CICE #491](https://github.com/CICE-Consortium/CICE/pull/491) | | | 
-2020 | Icepack and CICE validation for SHEBA | Marte Hofsteenge, Wageningen Univ., The Netherlands | https://doi.org/10.5281/zenodo.4058188 | | Msc Thesis Meteorology and Air Quality |
+2020 | Icepack and CICE validation for SHEBA | Marte Hofsteenge, Wageningen Univ., The Netherlands | [10.5281/zenodo.4058188](https://doi.org/10.5281/zenodo.4058188) | | Msc Thesis Meteorology and Air Quality |
 2020 | Icepack validation in FESOM | Lorenzo Zampieri, AWI | | | |
 2020 | snow model upgrades | Elizabeth Hunke, LANL | | E3SM <br> DOE/BER/EESM | wind redistribution <br> snow metamorphosis/aging |
 2020 | icebergs pin fast ice | Till Rasmussen, DMI | | | |
