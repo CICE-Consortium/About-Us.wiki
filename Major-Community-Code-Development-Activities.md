@@ -1,5 +1,5 @@
 
-# **Large or lengthy efforts to develop and validate CICE and/or Icepack**
+## **Large or lengthy efforts to develop and validate CICE and/or Icepack**
 
 _**To include or update your project, please provide only the pertinent information in the (WHICH) thread at the [CICE Community Forum](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/).**_
 
@@ -21,3 +21,6 @@ _**year(s)**_ | _**concise descriptor**_ | _**name <br> institution**_ | _**- de
 2020 | icebergs pin fast ice | Till Rasmussen, DMI | | | |
 2021 | C-grid implementation | Dave Bailey, NCAR | | | |
 2021 | radiation upgrades | Andrew Roberts, LANL | | E3SM <br> DOE/BER/EESM | multi-band <br> MOSAiC validation |
+2021 | tune delta-Eddington | Martin Vancoppenolle | | | |
+2021 | Ising model melt ponds | Ken Golden, U. Utah | | | |
+2021 | mushy MetOffice coupling | Bin Zhao | | | |
