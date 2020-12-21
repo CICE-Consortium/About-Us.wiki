@@ -9,7 +9,7 @@ A brief overview of the same topic appears in the news magazine for the Society 
 
 ***
 
-### **CICE version 6.1.4 and Icepack version 1.2.3 released**   -   *December 2020*   
+### **CICE version 6.1.4 and Icepack version 1.2.4 released**   -   *December 2020*   
 Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
 ***
