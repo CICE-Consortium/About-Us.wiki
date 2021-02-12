@@ -40,7 +40,7 @@ _Please help!_  The reference list is incomplete.  We request citations for peer
 * J. G. Kim, E. C. Hunke, and W. H. Lipscomb. A sensitivity analysis and parameter tuning scheme for global sea-ice modeling. Ocean Mod., 14:61-80, 2006. 
 
  ### Colorado State University ### 
-* W. R. Cotton, R. A. Pielke Sr., R. L. Walko, G. E. Liston, C. J. Tremback, H. Jiang, R. L. !McAnelly, J. Y. Harrington, M. E. Nicholls, G. G. Carrio, and J. P. !McFadden.  RAMS 2001: Current status and future directions.  Meteorol. Atmos. Phys. 82: 5-29, 2003. 
+* W. R. Cotton, R. A. Pielke Sr., R. L. Walko, G. E. Liston, C. J. Tremback, H. Jiang, R. L. McAnelly, J. Y. Harrington, M. E. Nicholls, G. G. Carrio, and J. P. McFadden.  RAMS 2001: Current status and future directions.  Meteorol. Atmos. Phys. 82: 5-29, 2003. 
 * G. G. Carrio, H. Jiang, W. R. Cotton. Impact of aerosol intrusions on Arctic boundary layer clouds. I. 4 May 1998 case.  J. Atmos. Sci.  62, no.9, p.3082-93, 2005.
 * G. G. Carrio, H. Jiang, W. R. Cotton. Impact of aerosol intrusions on Arctic boundary layer clouds. II. Sea ice melting rates.  J. Atmos. Sci.  62, no.9, p.3094-105, 2005.
 
@@ -84,7 +84,7 @@ GDeBoer@lbl.gov
  ### Lawrence Livermore National Laboratory ### 
 * P. B. Duffy, M. Eby, and A. J. Weaver. Effects of sinking of salt rejected during formation of sea ice on results of an ocean-atmosphere-sea ice climate model. Geophys. Res. Lett. 26, no.12, p.1739-42, 1999.
 * P. B. Duffy, M. Eby, and A. J. Weaver. Climate Model Simulations of Effects of Increased Atmospheric CO 2 and Loss of Sea Ice on Ocean Salinity and Tracer Uptake  J. Clim. 14, 520-532, 2001.
-* D. Ivanova, J. !McClean and E. Hunke. Interaction of ocean temperature advection, surface heat fluxes and sea ice in the marginal ice zone during the North Atlantic Oscillation in the 1990s: A modeling study. J. Geophys. Res., 117, C02031, doi:10.1029/2011JC007532, 2012.
+* D. Ivanova, J. McClean and E. Hunke. Interaction of ocean temperature advection, surface heat fluxes and sea ice in the marginal ice zone during the North Atlantic Oscillation in the 1990s: A modeling study. J. Geophys. Res., 117, C02031, doi:10.1029/2011JC007532, 2012.
 <!---
 ''other user: moody20''
 {{{#!comment
@@ -114,7 +114,7 @@ moody20@llnl.gov
 * N. Jeffery and E. C. Hunke (2014). Modeling the winter-spring transition of first-year ice in the western Weddell Sea. J. Geophys. Res., 119, 5891–5920, DOI: 10.1002/2013JC009634.
 * A. P. Craig, S. A. Mickelson, E. C. Hunke and D. A. Bailey. Improved Parallel Performance of the CICE Model in CESM1 (2014). International Journal of High Performance Computing, published online 3 September 2014. DOI: 10.1177/1094342014548771. LA-UR-13-29511
 * E. C. Hunke (2014). Sea ice volume and age: Sensitivity to physical parameterizations and thickness resolution in the CICE sea ice model. Ocean Modelling, 82: 45–59, doi: 10.1016/j.ocemod.2014.08.001. LA-UR-14-21531
-* U. C. Herzfeld, E. C. Hunke, B. W. !McDonald and B. F. Wallin (2015). Sea ice deformation in Fram Strait—Comparison of CICE simulations with analysis and classification of airborne remote-sensing data. Cold Regions Science and Technology, 117: 19–33, doi:10.1016/j.coldregions.2015.05.001. LA-UR-14-21838
+* U. C. Herzfeld, E. C. Hunke, B. W. McDonald and B. F. Wallin (2015). Sea ice deformation in Fram Strait—Comparison of CICE simulations with analysis and classification of airborne remote-sensing data. Cold Regions Science and Technology, 117: 19–33, doi:10.1016/j.coldregions.2015.05.001. LA-UR-14-21838
 * A. K. Turner and E. C. Hunke (2015). Impacts of a mushy-layer thermodynamic approach in global sea-ice simulations using the CICE sea-ice model. J. Geophys. Res. Oceans, 120: 1253–1275. DOI: 10.1002/2014JC010358. LA-UR-14-25975
 
  ### Massachusetts Institute of Technology ### 
@@ -159,17 +159,17 @@ See also [http://www2.cesm.ucar.edu/publications/journal the NCAR bibliography].
 * M. M. Holland and C. M. Bitz. Polar ampliﬁcation of climate change in coupled models Climate Dynamics 21: 221–232, 2003. 
 * M. M. Holland, C. M. Bitz, and E. C. Hunke. Mechanisms forcing an antarctic dipole in simulated sea ice and surface ocean conditions. J. Clim., 18:2052–2066, 2005. 
 * C. M. Bitz, M. M. Holland, E. C. Hunke, and R. E. Moritz. Maintenance of the sea-ice edge. J. Clim., 18:2903–2921, 2005. 
-* W. D. Collins, C. M. Bitz, M. L. Blackmon, G. B. Bonan, C. S. Bretherton, J. A. Carton, P. Chang, S. C. Doney, J. J. Hack, T. B. Henderson, J. T. Kiehl, W. G. Large, D. S. !McKenna, B. D. Santer, and R. D. Smith. The Community Climate System Model Version 3 (CCSM3). J. Clim., 19:2122–2143, 2006. 
-* E. !DeWeaver,  and C. M. Bitz. Atmospheric circulation and Arctic sea ice in CCSM3 at medium and high resolution, J. Climate. Vol. 19, No. 11, pages 2415--2436, 2006. 
+* W. D. Collins, C. M. Bitz, M. L. Blackmon, G. B. Bonan, C. S. Bretherton, J. A. Carton, P. Chang, S. C. Doney, J. J. Hack, T. B. Henderson, J. T. Kiehl, W. G. Large, D. S. McKenna, B. D. Santer, and R. D. Smith. The Community Climate System Model Version 3 (CCSM3). J. Clim., 19:2122–2143, 2006. 
+* E. DeWeaver,  and C. M. Bitz. Atmospheric circulation and Arctic sea ice in CCSM3 at medium and high resolution, J. Climate. Vol. 19, No. 11, pages 2415--2436, 2006. 
 * M. M. Holland, C. M. Bitz, E. C. Hunke, W. H. Lipscomb, and J. L. Schramm. Inﬂuence of the sea ice thickness distribution on polar climate in CCSM3. J. Clim., 19:2398–2414, 2006. 
 * H. Y. Teng, W. M. Washington, G. A. Meehl, L. E. Buja, G. W. Strand, et al. Twenty-first century Arctic climate change in the CCSM3 IPCC scenario simulations. Clim. Dyn. 26, iss.6, p.601-616, 2006.
 * M. M. Holland, C. M. Bitz, and B. Tremblay.  Future abrupt reductions in the Summer Arctic sea ice, Geophys. Res. Lett., 33, L23503, doi:10.1029/2006GL028024, 2006.
 * M. M. Holland, J. Finnis, and M. C. Serreze.  Simulated Arctic Ocean freshwater budgets in the 20th and 21st centuries, J. Clim., 19, 6221-6242, 2006.
-* M. M. Holland, C. M. Bitz, B. Tremblay, and D. Bailey. The role of natural versus forced change in future rapid summer arctic ice loss. In ''Arctic Sea Ice Decline: observations, projections, mechanisms, and implications'', Eric !DeWeaver, C. M. Bitz, and B. Tremblay, editors, p. 133–150. AGU, 2008. 
+* M. M. Holland, C. M. Bitz, B. Tremblay, and D. Bailey. The role of natural versus forced change in future rapid summer arctic ice loss. In ''Arctic Sea Ice Decline: observations, projections, mechanisms, and implications'', Eric DeWeaver, C. M. Bitz, and B. Tremblay, editors, p. 133–150. AGU, 2008. 
 * J. M. Dennis and H. M. Tufo. Scaling climate simulation applications on IBM blue gene. IBM J. Res. & Dev., 52(1/2):117–126, 2008. 
-* G. M. Durner, D. C. Douglas, R. M. Nielsen, S. C. Amstrup, T. L. McDonald, I. Stirling, M. Mauritzen, E. W. Born, Ø. Wiig, E. !DeWeaver, M. C. Serreze, S. E. Belikov, M. M. Holland, J. Maslanik, J. Aars, D. A. Bailey, and A. E. Derocher. Predicting 21st century polar bear habitat distribution from global climate models. Ecological Monographs, 79(1), p. 25-58, doi:10.1890/07-2089.1, 2009.
+* G. M. Durner, D. C. Douglas, R. M. Nielsen, S. C. Amstrup, T. L. McDonald, I. Stirling, M. Mauritzen, E. W. Born, Ø. Wiig, E. DeWeaver, M. C. Serreze, S. E. Belikov, M. M. Holland, J. Maslanik, J. Aars, D. A. Bailey, and A. E. Derocher. Predicting 21st century polar bear habitat distribution from global climate models. Ecological Monographs, 79(1), p. 25-58, doi:10.1890/07-2089.1, 2009.
 * R. Kerr, I. Wainer, M. M. Mata.  Representation of the Weddell Sea deep water masses in the ocean component of the NCAR-CCSM model.  Antarctic Sci. 21, iss.3, p.301-312, 2009.
-* S. C. Amstrup, E. T. !DeWeaver, D. C. Douglas, B. G. Marcot, G. M. Durner, C. M. Bitz, and D. A. Bailey. Greenhouse gas mitigation scenarios improve forecasts for polar bears and their sea-ice habitats. Nature, 468, 955-958. doi:10.1038/nature09653, 2010.
+* S. C. Amstrup, E. T. DeWeaver, D. C. Douglas, B. G. Marcot, G. M. Durner, C. M. Bitz, and D. A. Bailey. Greenhouse gas mitigation scenarios improve forecasts for polar bears and their sea-ice habitats. Nature, 468, 955-958. doi:10.1038/nature09653, 2010.
 * M. M. Holland, D. A. Bailey, and S. Vavrus. Inherent sea ice predictability in the rapidly changing Arctic environment of the Community Climate System Model, version 3, Clim. Dyn., 36, 1239-1253, doi:10.1007/s00382-010-0792-4, 2011.
 * S. Vavrus, M. M. Holland, and D. A. Bailey.  The role of Arctic clouds during intervals of rapid sea ice loss, Clim. Dyn., 36, 1475-1489, 2011.
 * Y. Zhong, G. H. Miller, B. L. Otto-Bliesner, M. M. Holland, D. A. Bailey, D. P. Schneider, and A. Geirsdottir. Centennial-scale climate change from decadally paced explosive volcanism: a coupled sea ice-ocean mechanism. Clim. Dyn., doi:10.1007/s00382-010-0967-z, 2010.
@@ -203,24 +203,24 @@ mingdai@nsidc.org
 * Y. Zhang and E. C. Hunke. Recent Arctic change simulated with a coupled ice-ocean model. J. Geophys. Res., 106:4369–4390, 2001.
 * Y. X. Zhang and A. J. Semtner. The Antarctic Circumpolar Wave in a global, high-resolution, coupled ice-ocean model.  Ann. Glaciol. 33, p.539-544, 2001. 
 * W. Maslowski and W. H. Lipscomb. High resolution simulations of Arctic sea ice, 1979–1993. Polar Res., 22:67–74, 2003.
-* T. G. Prasad, J. L. !McLean, E. C. Hunke, A. J. Semtner, and D. Ivanova. A numerical study of the western cosmonaut polynya in a coupled ocean-sea ice model. J. Geophys. Res., 110:C10008, doi:10.1029/2004JC002858, 2005.
+* T. G. Prasad, J. L. McLean, E. C. Hunke, A. J. Semtner, and D. Ivanova. A numerical study of the western cosmonaut polynya in a coupled ocean-sea ice model. J. Geophys. Res., 110:C10008, doi:10.1029/2004JC002858, 2005.
 * W. Maslowski, J. C. Kinney, M. Higgins, and A. Roberts. The Future of Arctic Sea Ice.  Annual Review of Earth and Planetary Sciences, 40, 625-654, 2012.
 
  ### Naval Research Lab, Stennis Space Center ### 
 
 * P. G. Posey, E. J. Metzger, A. J. Wallcraft, O. M. Smedstad, and M. W. Phelps. Real-time data assimilation of ice concentration into a coupled ice/ocean forecast system. Oceans p. 4, 2009.
-* P. G. Posey, E. J. Metzger, A. J. Wallcraft, R. H. Preller, O. M. Smedstad, and M. W. Phelps.    Validation of the 1/12^o^ Arctic Cap !Nowcast/Forecast System (ACNFS), NRL Stennis Space Center, August 2010.
+* P. G. Posey, E. J. Metzger, A. J. Wallcraft, R. H. Preller, O. M. Smedstad, and M. W. Phelps.    Validation of the 1/12^o^ Arctic Cap Nowcast/Forecast System (ACNFS), NRL Stennis Space Center, August 2010.
 * P. G. Posey, D. A. Hebert, E. J. Metzger, A. J. Wallcraft, J. A. Cummings, R. H. Preller, O. M. Smedstad, and M. W. Phelps.  Real-time data assimilation of satellite derived ice concentration into a coupled ice/ocean forecast system. Oceans p. 1-4, 2011.
 * E. J. Metzger, P. G. Posey, P. G. Thoppil, T. L. Townsend and A. J. Wallcraft, 2015: Validation Test Report for the Global Ocean Forecast System 3.1 - 1/12° HYCOM/NCODA/CICE/ISOP. NRL Report NRL/MR/7320--15-9579
 * G. Panteleev, M. Yaremchuk, J. Stroh, P. Posey, D. Hebert and D. Nechaev, 2015: Optimization of the High-Frequency Radar Sites in the Bering Strait Region. Journal of Atmosheric and Oceanic Technology vol 32 doi:10.1175/JTECH-D-14-00071.1
-* J. W. Crout and P. G. Posey, 2015: Validation Test Report for the Arctic Cap !Nowcast/Forecast System as a !Fractures/Leads and Polynyas Product. NRL Report NRL/MR/7320--15-9590
+* J. W. Crout and P. G. Posey, 2015: Validation Test Report for the Arctic Cap Nowcast/Forecast System as a Fractures/Leads and Polynyas Product. NRL Report NRL/MR/7320--15-9590
 * P. G. Posey, E. J. Metzger, A. J. Wallcraft, D. A. Hebert, R. A. Allard, O. M. Smedstad, M. W. Phelps, F. Fetter, J. S. Stewart, W. N. Meier, and S. R. Helfrich, 2015: Improving Arctic sea ice edge forecasts by assimilating high horizontal resolution sea ice concentration data into the US Navy's ice forecast systems. The Cryosphere vol 9 1735-1745
 * E. J. Metzger, O. M. Smedstad, P. G. Thoppil, H. E. Hurlburt, J. A. Cummings, A. J. Wallcraft, L. Zamudio, D. S. Franklin, P. G. Posey, M. W. Phelps, P. J. Hogan, F. L. Bub and C. J. Dehaan, 2014: US Navy Operational Global Ocean and Arctic Ice Prediction Systems. Oceanography vol 27 3, http://dx.doi.org/10.5670/oceanog.2014.66
 * F. L. Bub, A. C. Mask, K. R. Wood, D. G. Krynen, B. N. Lunde, C. J. Dehaan, E. J. Metzger, P. G. Posey and J. A. Wallmark, 2014: The Navy's Application of Ocean Forecasting to Decision Support. Oceanography vol 27 3, doi:10.5670/oceanog.2014.74
 * E. J. Metzger, A. J. Wallcraft, P. G. Posey, O. M. Smedstad and D. S. Franklin, 2013: The Switchover from NOGAPS to NAVGEM 1.1 Atmospheric Forcing in GOFS and ACNFS. NRL Report NRL/MR/7320--13-9486
 * P. Posey, R. Allard, E. J. Metzger, A. Wallcraft, R. Preller, D. Hebert, M. Phelps and O. M. Smedstad, 2012: NRL-SSC Transitions New Ice Model to Navy. NRL News Release
-* P. G. Posey, D. A. Hebert, E. J. Metzger, A. J. Wallcraft, J. A. Cummings, R. H. Preller, O. M. Smedstad and M. W. Phelps, 2011: Real-time Data Assimilation of Satellite Derived Ice Concentration into the Arctic Cap !Nowcast/Forecast System (ACNFS). MTS/IEEE Conference Oceans '11
-* P. G. Posey, E. J. Metzger, A. J. Wallcraft, R. H. Preller, O. M. Smedstad and M. W. Phelps, 2010: Validation of the 1/12 Arctic Cap !Nowcast/Forecast System (ACNFS). NRL Report NRL/MR/7320--10-9287
+* P. G. Posey, D. A. Hebert, E. J. Metzger, A. J. Wallcraft, J. A. Cummings, R. H. Preller, O. M. Smedstad and M. W. Phelps, 2011: Real-time Data Assimilation of Satellite Derived Ice Concentration into the Arctic Cap Nowcast/Forecast System (ACNFS). MTS/IEEE Conference Oceans '11
+* P. G. Posey, E. J. Metzger, A. J. Wallcraft, R. H. Preller, O. M. Smedstad and M. W. Phelps, 2010: Validation of the 1/12 Arctic Cap Nowcast/Forecast System (ACNFS). NRL Report NRL/MR/7320--10-9287
 
 
  ### New York University ### 
@@ -299,7 +299,7 @@ worleyph@ornl.gov
 * D. W. Pierce, T. P. Barnett, R. Tokmakian, A. Semtner, M. Maltrud, J. Lysne, A. Craig. The ACPI project, element 1: Initializing a coupled climate model from observed conditions. Clim. Change 62, p.13-28, 2004. 
 * D. W. Pierce. Future changes in biological activity in the North Pacific due to anthropogenic forcing of the physical environment. Clim. Change 62, 389-418, 2004.
 <!---
-''other user: !McClean''
+''other user: McClean''
 --->
  ### Stanford University ### 
 <!---
@@ -419,13 +419,13 @@ court.strong@utah.edu
 
 * C. M. Bitz, M. M. Holland, E. Hunke, and R. E. Moritz. Maintenance of the sea-ice edge, J. Climate,  18, 2903-2921, 2005. 
 * C. M. Bitz,  P. R. Gent, R. A. Woodgate, M. M. Holland, and R. Lindsay. The influence of sea ice on ocean heat uptake in response to increasing CO2, J. Climate, Vol. 19, No. 11, pages 2437-2450, 2006.  
-* C. M. Bitz. Some aspects of uncertainty in predicting sea ice retreat, in Arctic Sea Ice Decline: observations, projections, mechanisms, and implications, AGU Geophysical Monograph Series, edited by E. !DeWeaver, C. M. Bitz, and B. Tremblay, p. 63-76, American Geophysical Union, 2008.
+* C. M. Bitz. Some aspects of uncertainty in predicting sea ice retreat, in Arctic Sea Ice Decline: observations, projections, mechanisms, and implications, AGU Geophysical Monograph Series, edited by E. DeWeaver, C. M. Bitz, and B. Tremblay, p. 63-76, American Geophysical Union, 2008.
 * C. Kirkman and C.M. Bitz. The effect of the sea ice freshwater flux on Southern Ocean temperatures in CCSM3: Deep ocean warming and delayed surface warming, J. Climate, 24, p. 2224-2237 doi:10.1175/2010JCLI3625, 2011. 
-* E. Blanchard-Wrigglesworth, K. Armour, C. M. Bitz, and E. !DeWeaver. Persistence and inherent predictability of Arctic sea ice in a GCM ensemble and observations, J. Climate, doi:10.1175/2010JCLI3775.1, 2011. 
+* E. Blanchard-Wrigglesworth, K. Armour, C. M. Bitz, and E. DeWeaver. Persistence and inherent predictability of Arctic sea ice in a GCM ensemble and observations, J. Climate, doi:10.1175/2010JCLI3775.1, 2011. 
 * K. Armour, C. M. Bitz, L. Thompson and E. C. Hunke. Controls on Arctic sea ice from first-year and multi-year ice survivability,  24, p. 2378-2390, doi:10.1175/2010JCLI3823.1, 2011.
 * E. Blanchard-Wrigglesworth,  C. M. Bitz, and M. M. Holland. Influence of Initial Conditions and Climate Forcing on Predicting Arctic Sea Ice, Geophys. Res. Lett. 38, L18503, doi:10.1029/2011GL048807, 2011. 
-* K. C. Armour,  I. Eisenman, E. Blanchard-Wrigglesworth, K. E. !McCusker, and C. M. Bitz. The reversibility of sea ice loss in a state-of-the-art climate model, 38, L16705, doi:10.1029/2011GL048739, 2011. 
-* K. E !McCusker, D. S. Battisti, and C. M. Bitz. The Climate Response to Stratospheric Sulfate Injections and Implications for Addressing Climate Emergencies. J. Climate,  25, 3096–3116, 2012.
+* K. C. Armour,  I. Eisenman, E. Blanchard-Wrigglesworth, K. E. McCusker, and C. M. Bitz. The reversibility of sea ice loss in a state-of-the-art climate model, 38, L16705, doi:10.1029/2011GL048739, 2011. 
+* K. E McCusker, D. S. Battisti, and C. M. Bitz. The Climate Response to Stratospheric Sulfate Injections and Implications for Addressing Climate Emergencies. J. Climate,  25, 3096–3116, 2012.
 * B. Kirtman, C. M. Bitz, F. Bryan, W. Collins, J. Dennis, N. Hearn, J. L. Kinter III, R. Loft, C. Rousset, L. Siqueira, Cr. Stan, R. Tomas, and M. Vertenstein. Impact of Ocean Model Resolution on CCSM Climate Simulations, Climate Dynamics, in press, 2012. 
 * C. M. Bitz,  K. M. Shell, P. R. Gent, D. A. Bailey, G. Danabasoglu, K. C. Armour, M. M. Holland, and J. T. Kiehl,  2012: Climate Sensitivity of the Community Climate System Model Version 4, J. Climate, 25, 3053–3070, doi:10.1175/JCLI-D-11-00290.1, 2012 
 
@@ -779,7 +779,7 @@ yhbyun@kma.go.kr
 * H. R. Langehaug, F. Geyer, L. H. Smedsrud, and Y. Gao.  Arctic sea ice decline and ice export in the CMIP5 historical simulations, Ocean Modelling,Volume 71, 114–126, doi: 10.1016/j.ocemod.2012.12.006, 2013
 
 
- ''Institutions participating in !EarthClim's NorESM:''
+ ''Institutions participating in EarthClim's NorESM:''
  ### Uni Research AS ###
  ### Bjerknes Centre for Climate Research ### 
  ### Norwegian Meteorological Institute ### 
@@ -850,8 +850,8 @@ jjakacki@iopan.gda.pl
 
  ### British Antarctic Survey ### 
 
-* W. M. Connolley, J. M. Gregory, E. C. Hunke, and A. J. !McLaren. On the consistent scaling of terms in the sea ice dynamics equation. J. Phys. Oceanogr., 34:1776–1780, 2004.
-* W. M. Connolley, A. B. Keen and A. J. !McLaren. Results from the implementation of the Elastic Viscous Plastic sea ice rheology in HadCM3. Ocean Sci., 2: 201–211, 2006. (evp)
+* W. M. Connolley, J. M. Gregory, E. C. Hunke, and A. J. McLaren. On the consistent scaling of terms in the sea ice dynamics equation. J. Phys. Oceanogr., 34:1776–1780, 2004.
+* W. M. Connolley, A. B. Keen and A. J. McLaren. Results from the implementation of the Elastic Viscous Plastic sea ice rheology in HadCM3. Ocean Sci., 2: 201–211, 2006. (evp)
 * P. R. Holland, A. Jenkins, and D. M. Holland. Ice and ocean processes in the Bellingshausen Sea, Antarctica. Journal of Geophysical Research, 115: C05020. doi:10.1029/2008JC005219, 2010. 
 * J. C. King, M. J. Doble, and P. R. Holland. Analysis of a rapid sea ice retreat event in the Bellingshausen Sea. Journal of Geophysical Research, 115: C12030. doi:10.1029/2010JC006101, 2010. 
 * Kjellsson, J., Holland, P.R., Marshall, G.J., Mathiot, P., Aksenov, Y., Coward, A.C., Bacon, S., Megann, A. P., Ridley, J. (2015) Model sensitivity of the Weddell and Ross seas, Antarctica, to vertical mixing and freshwater forcing, Ocean Modelling 94, 141-152, doi: 10.1016/j.ocemod.2015.08.003 http://www.sciencedirect.com/science/article/pii/S1463500315001560
@@ -859,13 +859,13 @@ jjakacki@iopan.gda.pl
 
  ### UK Met Office ### 
 
-* A. J. !McLaren, H. T. Banks, C. F. Durman, J. M. Gregory, T. C. Johns, A. B. Keen, J. K. Ridley, M. J. Roberts, W. H. Lipscomb, W. M. Connolley, and S. W. Laxon.    Evaluation of the sea ice simulation in a new coupled atmosphere-ocean climate model (HadGEM1). J. Geophys. Res. 111, C12014, doi:10.1029/2005JC003033, 2006. 
-* H. T. Hewitt, D. Copsey, I. D. Culverwell, C. M. Harris, R. S. R. Hill, A. B. Keen, A. J. !McLaren, and E. C. Hunke. Design and implementation of the infrastructure of HadGEM3: the next-generation Met Office climate modelling system. Geoscientic Model Development, doi:10.5194/gmd–4–223–2011, 2011. 
+* A. J. McLaren, H. T. Banks, C. F. Durman, J. M. Gregory, T. C. Johns, A. B. Keen, J. K. Ridley, M. J. Roberts, W. H. Lipscomb, W. M. Connolley, and S. W. Laxon.    Evaluation of the sea ice simulation in a new coupled atmosphere-ocean climate model (HadGEM1). J. Geophys. Res. 111, C12014, doi:10.1029/2005JC003033, 2006. 
+* H. T. Hewitt, D. Copsey, I. D. Culverwell, C. M. Harris, R. S. R. Hill, A. B. Keen, A. J. McLaren, and E. C. Hunke. Design and implementation of the infrastructure of HadGEM3: the next-generation Met Office climate modelling system. Geoscientic Model Development, doi:10.5194/gmd–4–223–2011, 2011. 
 * The HadGEM2 Development Team: Martin, G. M. et al. The HadGEM2 family of Met Office Unified Model Climate configurations. Submitted to Geoscientific Model Development, 2011.   (EVP, ITD).
-* Arribas , A.,  Glover, M., Maidens, A., Peterson, K., Gordon, M., !MacLachlan, C., Graham, R., Fereday, D.,  Camp, J., Scaife, A.A., Xavier, P., !McLean, P., Colman, A., and  Cusack, S. The !GloSea4 ensemble prediction system for seasonal forecasting, Mon. Wea. Rev., 139(6), 1891-1910, doi:10.1175/2011MWR3615.1, 2011. 
+* Arribas , A.,  Glover, M., Maidens, A., Peterson, K., Gordon, M., !MacLachlan, C., Graham, R., Fereday, D.,  Camp, J., Scaife, A.A., Xavier, P., McLean, P., Colman, A., and  Cusack, S. The GloSea4 ensemble prediction system for seasonal forecasting, Mon. Wea. Rev., 139(6), 1891-1910, doi:10.1175/2011MWR3615.1, 2011. 
 * Rae J.G.L., Hewitt H.T., Keen A.B., Ridley J.K., Edwards J.M., and Harris, C.M. (2014), A sensitivity study of the sea ice simulation in the global coupled climate model, HadGEM3, Ocean Modelling, 74, 60-76, doi:10.1016/j.ocemod.2013.12.003.
 * Rae J.G.L, Hewitt H.T., Keen A.B., Ridley J.K., West A.E., Harris C.M., Hunke, E.C., and Walters D.N. (2015), Development of the Global Sea Ice 6.0 CICE configuration for the Met Office Global Coupled Mode, Geosci. Model Dev., 8, 2221-2230, doi: 10.5194/gmd-8-2221-2015
-* Blockley, E. W., Martin, M. J., !McLaren, A. J., Ryan, A. G., Waters, J., Lea, D. J., Mirouze, I., Peterson, K. A., Sellar, A., and Storkey, D.: Recent development of the Met Office operational ocean forecasting system: an overview and assessment of the new Global FOAM forecasts, Geosci. Model Dev., 7, 2613-2638, doi:10.5194/gmd-7-2613-2014, 2014.
+* Blockley, E. W., Martin, M. J., McLaren, A. J., Ryan, A. G., Waters, J., Lea, D. J., Mirouze, I., Peterson, K. A., Sellar, A., and Storkey, D.: Recent development of the Met Office operational ocean forecasting system: an overview and assessment of the new Global FOAM forecasts, Geosci. Model Dev., 7, 2613-2638, doi:10.5194/gmd-7-2613-2014, 2014.
 
  ### Proudman Oceanographic Laboratory /  National Oceanography Centre ### 
 
