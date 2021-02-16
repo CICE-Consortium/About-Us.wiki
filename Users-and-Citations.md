@@ -149,8 +149,10 @@ yi.chao@jpl.nasa.gov
 }}}
 --->
  ### National Center for Atmospheric Research ### 
-See also [http://www2.cesm.ucar.edu/publications/journal the NCAR bibliography].  CICE is included in PCM, CCSM3, CCSM4, and CESM.
+See also [http://www2.cesm.ucar.edu/publications/journal the NCAR bibliography].  CICE is included in PCM, CCSM3, CCSM4, CESM1, and CESM2.
 
+* Bailey, D. A., Holland, M. M., DuVivier, A. K., Hunke, E. C., Turner, A. K. Impact of a new sea ice thermodynamic formulation in the CESM2 sea ice component. Journal of Advances in Modeling Earth Systems, 12, e2020MS002154. https://doi.org/10.1029/2020MS002154, 2020.
+* E. Brady, S. Stevenson, D. Bailey, Z. Liu, D. Noone, J. Nusbaumer, B. L. Otto-Bliesner, C. Tabor, R. Tomas, T. Wong, J. Zhang, and J. Zhu. The connected isotopic water cycle in the community earth system model version 1. J. Adv. Modeling Earth Sys., 11(8):2547–2566, 2019.
 * W. M. Washington, J. W. Weatherly, G. A. Meehl, A. J. Semtner, T. W. Bettge, A. P. Craig, W. G. Strand, J. Arblaster, V. B. Wayland, R. James, et. al. Parallel Climate Model (PCM) control and transient simulations. Clim. Dyn.16, no.10-11, p.755-74, 2000.
 * M. Blackmon (26 authors). The Community Climate System Model. Bull. Amer. Met. Soc., 82:2357-2376, 2001. 
 * P. R. Gent, A. P. Craig, C. M. Bitz and J. W. Weatherly. Parameterization improvements in an eddy-permitting ocean model for climate.  J. Clim. 15, 1447-1459, 2002.
@@ -199,6 +201,7 @@ mingdai@nsidc.org
 --->
  ### Naval Postgraduate School ### 
 
+* Clement Kinney, J., Maslowski, W., Osinski, R., Jin, M., Frants, M., Jeffery, N., & Lee, Y. J. Hidden Production: On the Importance of Pelagic Phytoplankton Blooms Beneath Arctic Sea Ice. Journal of Geophysical Research: Oceans, 125(9). doi:10.1029/2020jc016211, 2020.
 * Y. Zhang, W. Maslowski, and A. J. Semtner.    Impact of mesoscale ocean currents on sea ice in high-resolution Arctic ice and ocean simulations.   J. Geophys. Res. 104, NO. C8, 18,409-18,429,  1999. 
 * Y. Zhang and E. C. Hunke. Recent Arctic change simulated with a coupled ice-ocean model. J. Geophys. Res., 106:4369–4390, 2001.
 * Y. X. Zhang and A. J. Semtner. The Antarctic Circumpolar Wave in a global, high-resolution, coupled ice-ocean model.  Ann. Glaciol. 33, p.539-544, 2001. 
@@ -208,6 +211,13 @@ mingdai@nsidc.org
 
  ### Naval Research Lab, Stennis Space Center ### 
 
+* R. A. Allard, S. Farrell, D. Hebert, W. Johnston, L. Li, N. Kurtz, M. W. Phelps, P. G. Posey, R. Tilling, A. Ridout, and A. J. Wallcraft. Utilizing CyroSat-2 Sea Ice Thickness to Initialize a Coupled Ice-Ocean Modeling System. Adv. Space Res. 62(6), 1265-1280, https://doi.org/10.1016/j.asr.2017.12.030, 2018.
+* R. A. Allard,  N. Barton, N. Kurtz, L. Li, E.J. Metzger, M. Phelps, O.M. Smedstad, and J. Crout “Impact of CryoSat-2 Ice Thickness Initialization on Seasonal Arctic Prediction”, Annals of Glaciology, Volume 61, Issue 82, pp. 78 – 85, DOI: https://doi.org/10.1017/aog.2020.15., 2020.
+* Barton, N. Janiga, J. McLay, J, C. Reynolds, C. Rowley, P.  Hogan, and P. Thoppil. Earth system prediction capability (ESPC) initial operational capability (IOC) ensemble system (Tech. Rep. NRL/MR/7532‐19‐9928). Washington, D.C: Naval Research Laboratory, 2019.
+* D. A. Hebert, R. A. Allard, E. J. Metzger, P. G. Posey, R. H. Preller, A. J. Wallcraft, M. W. Phelps, and O. M. Smedstad. Short-term sea ice forecasting: An assessment of ice concentration and ice drift forecasts using the U.S. Navy’s Arctic Cap Nowcast/Forecast System, J. Geophys. Res. Oceans, 120, 8327–8345, doi:10.1002/2015JC011283, 2015.
+* E. J. Metzger, P. J. Hogan, J. F. Shriver, P. G. Thoppil, E. Douglass, Z. Yu, R. A. Allard, C. D. Rowley, O. M. Smedstad, D. S. Franklin, M. W. Phelps, L. Zamudio, A. J. Wallcraft, and J. R. Richman. Validation Test Report for the Global Ocean Forecast System 3.5 1/25 HYCOM/CICE with Tides”, NRL-MR-7323-2019-9975, 2019.
+* P. G. Posey, E. J. Metzger, A .J. Wallcraft, D. Hebert, R. A. Allard, O. M. Smedstad, M. W. Phelps, F. Fetterer, S.J. Stewart, W. Meier and S.R. Helfrich. Improving Arctic sea ice edge forecasts by assimilating high horizontal resolution sea ice concentration data into the US Navy’s ice forecast systems., The Cryosphere, Vol. 9, pp 1735-1745, http://www.the-cryosphere.net/9/1735/2015/tc-9-1735-2015.html, 2015.
+* N. Barton, E. J. Metzger, C. A. Reynolds, B. Ruston, C. Rowley, O. M.  Smedstad, J. A. Ridout, A. Wallcraft, S. Frolov, P. Hogan, M. A. Janiga, J. Shriver, J. McLay, P. Thoppil,   A. Huang, W. Crawford, T. Whitcomb,   C. Bishop, L.  Zamudio, and M.  Phelps.  The Navy’s Earth System Prediction Capability: a new global coupled atmosphere-ocean-sea ice prediction system designed for daily to subseasonal forecasting. Earth and Space Science, https://doi.org/10.1029/2020EA001199, 2020. 
 * P. G. Posey, E. J. Metzger, A. J. Wallcraft, O. M. Smedstad, and M. W. Phelps. Real-time data assimilation of ice concentration into a coupled ice/ocean forecast system. Oceans p. 4, 2009.
 * P. G. Posey, E. J. Metzger, A. J. Wallcraft, R. H. Preller, O. M. Smedstad, and M. W. Phelps.    Validation of the 1/12^o^ Arctic Cap Nowcast/Forecast System (ACNFS), NRL Stennis Space Center, August 2010.
 * P. G. Posey, D. A. Hebert, E. J. Metzger, A. J. Wallcraft, J. A. Cummings, R. H. Preller, O. M. Smedstad, and M. W. Phelps.  Real-time data assimilation of satellite derived ice concentration into a coupled ice/ocean forecast system. Oceans p. 1-4, 2011.
@@ -322,6 +332,11 @@ chris.petrich@gi.alaska.edu
 kate@arsc.edu
 }}}
 --->
+
+ ### Alaska Department of Fish and Game ### 
+
+* Citta, J. J., Okkonen, S. R., Quakenbush, L. T., Maslowski, W., Osinski, R., George, J. C., . . . Harwood, L. A. Oceanographic characteristics associated with autumn movements of bowhead whales in the Chukchi Sea. Deep Sea Research Part II: Topical Studies in Oceanography. 152, 121-131, 2018. 
+
  ### University of California, Irvine ### 
 
 * C. Strong, G. Magnusdottir. Modeled boreal winter sea ice variability and the North Atlantic Oscillation: a multi-century perspective. Climate Dynamics, 34, 515-525, 2010.
@@ -342,6 +357,8 @@ kdmankof@ucsc.edu
 --->
  ### University of Colorado, Boulder ### 
 
+* DuVivier, A. K., Cassano, J. J., Craig, A., Hamman, J., Maslowski, W., Nijssen, B., . . . , R. Osinski, Roberts, A. Winter Atmospheric Buoyancy Forcing and Oceanic Response during Strong Wind Events around Southeastern Greenland in the Regional Arctic System Model (RASM) for 1990–2010*. Journal of Climate, 29(3), 975-994. doi:10.1175/jcli-d-15-0592.1, 2016.
+* Cassano, J. J., DuVivier, A., Roberts, A., Hughes, M., Seefeldt, M., Brunke, M., . . . R.Osinski, Zeng, X. Development of the Regional Arctic System Model (RASM): Near-Surface Atmospheric Climate Sensitivity. Journal of Climate, 30(15), 5729-5753. doi:10.1175/jcli-d-15-0775.1, 2017.
 * T. E. Arbetter, J. A. Curry, and J. A. Maslanik. Eﬀects of rheology and ice thickness distribution in a dynamic-thermodynamic sea ice model. J. Phys. Oceanogr., 29:2656–2670, 1999. (evp)
 * D. A. Bailey, A. H. Lynch. Antarctic regional modelling of atmospheric, sea-ice and oceanic processes and validation with observations. Ann. of Glaciol. 31, p.348-52, 2000. 
 * A. H. Lynch, J. A. Maslanik and W. Wu.   Mechanisms in the development of anomalous sea ice extent in the western Arctic: A case study. J. Geophys. Res. 106, No. D22, p. 28,097–28,105, 2001. 
@@ -525,6 +542,7 @@ Nathalie Boiaski  <nathantar@gmail.com>
 
  ### Environment Canada ### 
 
+* K. Chikhar, J.F. Lemieux, F. Dupont, F. Roy, G.C. Smith, M. Brady, S.E.L. Howell and R. Béaini. Sensitivity of Ice Drift to Form Drag and Ice Strength Parameterization in a Coupled Ice–Ocean Model. Atmosphere-Ocean, 57(5), doi:10.1080/07055900.2019.1694859, 2019.
 * Roy, F., M. Chevallier, G.C. Smith, F. Dupont, G. Garric, J.F. Lemieux, Y. Lu and F. Davidson (2015), Arctic sea ice and freshwater sensitivity to the treatment of the atmosphere-ice-ocean surface layer. J. Geophys. Res. 120.
 * Dupont, F., S. Higginson, R. Bourdallé-Badie, Y. Lu, F. Roy, G.C. Smith, J.F. Lemieux, G. Garric and F. Davidson (2015), A high-resolution ocean and sea-ice modelling system for the Arctic and North Atlantic Oceans. Geosci. Model Dev.
 * Smith, G.C., F. Roy, M. Reszka, D. Surcel Colan, Z. He, D. Deacu, J.M. Bélanger, S. Skachko, Y. Lu, F. Dupont, J.F. Lemieux, C. Beaudoin, B. Tranchant, M. Drévillon, G. Garric, C.E. Testut, J.M. Lellouche, P. Pellerin, H. Ritchie, Y. Lu, F. Davidson, M. Buehner and M. Lajoie, Sea ice forecast verification in the canadian Global Ice Ocean Prediction System. Q. J. R. Meteorol. Soc, in press.
@@ -789,6 +807,7 @@ yhbyun@kma.go.kr
  ### Norwegian Institute for Air Research ###
  ### Norwegian Polar Institute ###
 
+* Duarte, P., Meyer, A., Olsen, L.M., Kauko, H., Assmy, P., R ̈osel, A., Itkin, P., Hudson, S.R., Granskog, M.A., Gerland, S., Sundfjord, A., Steen, H., Haakon H., Jeffery, N., Elliott, S. M., Hunke, E. C., Turner, A. K. Sea ice thermohaline-dynamics and biogeochemistry in the Arctic Ocean: empirical and model results, J. Geophys. Res. Biogeosciences, DOI 10.1002/2016JG003660, 2017.
 * Z. S. Zhang, K. Nisancioglu, M. Bentsen, J. Tjiputra, I. Bethke, Q. Yan, B. Risebrobakken, C. Andersson, and E. Jansen. Pre-industrial and mid-Pliocene simulations with NorESM-L.  Geosci. Model Dev. Discuss., 5, 119-148, 2012
 * Z. Zhang and Q. Yan. Pre-industrial and mid-Pliocene simulations with NorESM-L – AGCM simulations.  Geosci. Model Dev. Discuss., 5, 1203-1227, 2012.
 * A. Kirkevåg, T. Iversen, Ø. Seland, C. Hoose, J. E. Kristjánsson, H. Struthers, A. M. L. Ekman, S. Ghan, J. Griesfeller, E. D. Nilsson, and M. Schulz. Aerosol-climate interactions in the Norwegian Earth System Model – NorESM. Geosci. Model Dev. Discuss., 5, 2599-2685, 2012
@@ -886,6 +905,7 @@ jjakacki@iopan.gda.pl
 
  ### University of Reading ### 
 
+* Bateson, A. W., Feltham, D. L., Schroeder, D., Hosekova, L., Ridley, J. K. and Aksenov, Y. Impact of sea ice floe size distribution on seasonal fragmentation and melt of Arctic sea ice. The Cryosphere, 14 (2). pp. 403-428. ISSN 1994-0424 doi: https://doi.org/10.5194/tc-14-403-2020, 2020.
 * D. Flocco, D. Schroeder, D. L. Feltham, and E. C. Hunke. Impact of melt ponds on Arctic sea ice simulations from 1990 to 2007. J. Geophys. Res., 117, C09032,  doi:10.1029/2012JC008195, 2012.
 * M. Tsamados, D. L. Feltham A. V. and Wilchinsky, Impact of a new anisotropic rheology on simulations of Arctic sea ice, J. Geophys. Res. Oceans, 118: 91-107, http://dx.doi.org/10.1029/2012JC007990, 2012.
 * M. Tsamados, D. L. Feltham, D. Schroeder, D. Flocco, S. L. Farrell, N. T. Kurtz, S. W. Laxon and S. Bacon, Impact of variable atmospheric and oceanic form drag on simulations of Arctic sea ice, J. Geophys. Res. Oceans, in review.
