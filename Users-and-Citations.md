@@ -25,6 +25,7 @@ _Please help!_  The reference list is incomplete.  We request citations for peer
 [Italy](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#italy)\
 [Japan](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#japan)\
 [Korea](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#korea)\
+[New Zealand](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#new-zealand)\
 [Norway](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#norway)\
 [Poland](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#poland)\
 [Russia](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#russia)\
@@ -35,6 +36,9 @@ _Please help!_  The reference list is incomplete.  We request citations for peer
 ---------
 
 ## United States ## 
+
+ ### Alaska Department of Fish and Game ### 
+* Citta, J. J., Okkonen, S. R., Quakenbush, L. T., Maslowski, W., Osinski, R., George, J. C., . . . Harwood, L. A. Oceanographic characteristics associated with autumn movements of bowhead whales in the Chukchi Sea. Deep Sea Research Part II: Topical Studies in Oceanography. 152, 121-131, 2018.
 
  ### Argonne National Laboratory ### 
 * J. G. Kim, E. C. Hunke, and W. H. Lipscomb. A sensitivity analysis and parameter tuning scheme for global sea-ice modeling. Ocean Mod., 14:61-80, 2006. 
@@ -92,6 +96,14 @@ moody20@llnl.gov
 }}}
 --->
  ### Los Alamos National Laboratory ### 
+* J. Urrego-Blanco, N. Urban, E. Hunke , A. Turner, N. Jeffery. Uncertainty Quantification and Global Sensitivity Analysis of the Los Alamos Sea Ice Model Journal of Geophysical Research - Oceans, 121, DOI:10.1002/2015JC011558, 2016.
+* Urrego-Blanco, J. R., E. C. Hunke, N. M. Urban, N. Jeffery, A. K. Turner, J. R. Langenbrunner, and J. M. Booker. Validation of sea ice models using an uncertainty-based distance metric for multiple model variables, J. Geophys. Res. Oceans, 122, doi:10.1002/2016JC012602, 2017.
+* J. Urrego Blanco, E. Hunke, N. Urban. Emergent relationships among sea ice, longwave radiation and the Beaufort High circulation exposed through parameter uncertainty analysis. Journal of Geophysical Research - Oceans, https://doi.org/10.1029/2019JC014979, 2019.
+* A. K. Turner and E. C. Hunke. Impacts of a mushy-layer thermodynamic approach in global sea-ice simulations using the CICE sea-ice model. J. Geophys. Res. Oceans, 120: 1253–1275. DOI: 10.1002/2014JC010358. LA-UR-14-25975, 2015.
+* A. Roberts, E. Hunke, R. Allard, D. Bailey, A. Craig, J.-F. Lemieux, M. Turner. Quality Control for Community Based Sea Ice Model Development. Phil. Trans. Royal Soc. A, 376: 2017.0344, DOI 10.1098/rsta.2017.0344, 2018.
+* J. G. L. Rae, H. T. Hewitt, A. B. Keen, J. K. Ridley, A. E. West, C. M. Harris, E. C. Hunke, and D. N. Walters. Development of the Global Sea Ice 6.0 CICE configuration for the Met Office Global Coupled Model, Geosci. Model Dev., 8, 2221–2230, doi:10.5194/gmd-8-2221-2015. LA-UR-15-21224, 2015.
+* Jeffery, N., Maltrud, M. E., Hunke, E. C., Wang, S., Wolfe, J., Turner, A. K., et al. Investigating controls on sea ice algal production using E3SMv1.1-BGC. Annals of Glaciology, 1–22, 2020. https://doi.org/10.1017/aog.2020.7, 2020.
+* M. Hecht, M. Veneziani, W. Weijer, B. Kravitz, S. Burrows, D. Comeau, E. Hunke, N. Jeffery, J. Urrego-Blanco, H. Wang, S. Wang, J. Zhang, D. Bailey, C. Mills, P. Rasch, N. Urban. E3SMv0-HiLAT: A Modified Climate System Model Targeted for the Study of High Latitude Processes, JAMES, DOI:10.1029/2018MS001524, 2019.
 * E. C. Hunke and J. K. Dukowicz. An elastic-viscous-plastic model for sea ice dynamics. J. Phys. Oceanogr., 27:1849-1867, 1997.
 * E. C. Hunke and Y. Zhang. A comparison of sea ice dynamics models at high resolution. Mon. Wea. Rev., 127:396-408, 1999.
 * E. C. Hunke. Viscous-plastic sea ice dynamics with the EVP model: Linearization issues. J. Comput. Phys., 170:18-38, 2001. 
@@ -211,6 +223,7 @@ mingdai@nsidc.org
 
  ### Naval Research Lab, Stennis Space Center ### 
 
+* M. Yaremchuk., T. Townsend, G. Panteleev, D. Hebert, and R. Allard. Advancing short-term forecast of ice conditions in the Beaufort Sea. Journal of Geophysical Research: Oceans, 124, 807-820. https:// doi.org/10.1029/ 2018JC014581, 2019.
 * R. A. Allard, S. Farrell, D. Hebert, W. Johnston, L. Li, N. Kurtz, M. W. Phelps, P. G. Posey, R. Tilling, A. Ridout, and A. J. Wallcraft. Utilizing CyroSat-2 Sea Ice Thickness to Initialize a Coupled Ice-Ocean Modeling System. Adv. Space Res. 62(6), 1265-1280, https://doi.org/10.1016/j.asr.2017.12.030, 2018.
 * R. A. Allard,  N. Barton, N. Kurtz, L. Li, E.J. Metzger, M. Phelps, O.M. Smedstad, and J. Crout “Impact of CryoSat-2 Ice Thickness Initialization on Seasonal Arctic Prediction”, Annals of Glaciology, Volume 61, Issue 82, pp. 78 – 85, DOI: https://doi.org/10.1017/aog.2020.15., 2020.
 * Barton, N. Janiga, J. McLay, J, C. Reynolds, C. Rowley, P.  Hogan, and P. Thoppil. Earth system prediction capability (ESPC) initial operational capability (IOC) ensemble system (Tech. Rep. NRL/MR/7532‐19‐9928). Washington, D.C: Naval Research Laboratory, 2019.
@@ -292,6 +305,12 @@ sinan@ccpo.odu.edu
 worleyph@ornl.gov
 }}}
 --->
+
+ ### Pacific Northwest National Laboratory ### 
+* S. Burrows, and co-authors (30 authors). The DOE E3SM v1.1 biogeochemistry configuration: Description and simulated ecosystem-climate responses to historical changes in forcing. Journal of Advances in Modeling Earth Systems, 12, e2019MS001766. https://doi.org/10.1029/2019MS001766, 2020.
+* O. A. Garuba, H. A. Singh, E. Hunke, P. Rasch. Disentangling the coupled atmosphere-ocean-ice interactions driving Arctic sea ice response to CO2 increases. JAMES, DOI: 10.1029/2019MS001902, 2020.
+
+
  ### Rutgers University ### 
 
 * D. B. Haidvogel, H. Arango, W. P. Budgell, B. D. Cornuelle, E. Curchitser, et al.  Ocean forecasting in terrain-following coordinates: Formulation and skill assessment of the Regional Ocean Modeling System.  J. Comp. Phys.227, iss.7, p.3595-3624, 2008. (ROMS - EVP)
@@ -320,6 +339,7 @@ blsaenz@stanford.edu
 --->
  ### University of Alaska, Fairbanks ### 
 
+* M. Jin, C. Deal, W. Maslowski, P. Matrai, A. Roberts, R. Osinski, Y. J. Lee, M. Frants, S. Elliott, N. Jeffery, E. Hunke, S. Wang. Effects of model resolution and ocean mixing on forced ice-ocean physical and biogeochemical simulations using global and regional system models. J. Geophys. Res. Oceans, DOI: 10.1002/2017JC013365, 2018.
 * C. Deal, M. Jin, S. Elliott, E. Hunke, M. Maltrud, and N. Jeﬀery. Large-scale modeling of primary production and ice algal biomass within arctic sea ice in 1992. J. Geophys. Res., 116, C07004, doi:10.1029/2010JC006409, 2011. 
 * M. Jin, C. Deal, S. H. Lee, S. Elliott, E. Hunke, M. Maltrud, and N. Jeﬀery. Investigation of arctic sea ice and ocean primary production in a global ice-ocean ecosystem model. Deep Sea Res. II, 81-84: 28-35, doi: 10.1016/j.dsr2.2011.06.003, 2012. 
 <!---
@@ -331,11 +351,7 @@ jwang@iarc.uaf.edu
 chris.petrich@gi.alaska.edu
 kate@arsc.edu
 }}}
---->
-
- ### Alaska Department of Fish and Game ### 
-
-* Citta, J. J., Okkonen, S. R., Quakenbush, L. T., Maslowski, W., Osinski, R., George, J. C., . . . Harwood, L. A. Oceanographic characteristics associated with autumn movements of bowhead whales in the Chukchi Sea. Deep Sea Research Part II: Topical Studies in Oceanography. 152, 121-131, 2018. 
+---> 
 
  ### University of California, Irvine ### 
 
@@ -357,6 +373,7 @@ kdmankof@ucsc.edu
 --->
  ### University of Colorado, Boulder ### 
 
+* U. C. Herzfeld, E. C. Hunke, B. W. McDonald and B. F. Wallin. Sea ice deformation in Fram Strait—Comparison of CICE simulations with analysis and classification of airborne remote-sensing data. Cold Regions Science and Technology, 117: 19–33, doi:10.1016/j.coldregions.2015.05.001. LA-UR-14-21838, 2015.
 * DuVivier, A. K., Cassano, J. J., Craig, A., Hamman, J., Maslowski, W., Nijssen, B., . . . , R. Osinski, Roberts, A. Winter Atmospheric Buoyancy Forcing and Oceanic Response during Strong Wind Events around Southeastern Greenland in the Regional Arctic System Model (RASM) for 1990–2010*. Journal of Climate, 29(3), 975-994. doi:10.1175/jcli-d-15-0592.1, 2016.
 * Cassano, J. J., DuVivier, A., Roberts, A., Hughes, M., Seefeldt, M., Brunke, M., . . . R.Osinski, Zeng, X. Development of the Regional Arctic System Model (RASM): Near-Surface Atmospheric Climate Sensitivity. Journal of Climate, 30(15), 5729-5753. doi:10.1175/jcli-d-15-0775.1, 2017.
 * T. E. Arbetter, J. A. Curry, and J. A. Maslanik. Eﬀects of rheology and ice thickness distribution in a dynamic-thermodynamic sea ice model. J. Phys. Oceanogr., 29:2656–2670, 1999. (evp)
@@ -434,6 +451,8 @@ court.strong@utah.edu
 --->
  ### University of Washington ### 
 
+* Hamman, J., Nijssen, B., Brunke, M., Cassano, J., Craig, A., DuVivier, A., . . .Roberts, A., Osinski, R., Zeng, X. Land Surface Climate in the Regional Arctic System Model. Journal of Climate, 29(18), 6543-6562. doi:10.1175/jcli-d-15-0415.1, 2016.
+* Hamman, J., Nijssen, B., Roberts, A., Craig, A., Maslowski, W., & Osinski, R. The coastal streamflow flux in the Regional Arctic System Model. Journal of Geophysical Research: Oceans, 122(3), 1683-1701. doi:10.1002/2016jc012323, 2017.
 * C. M. Bitz, M. M. Holland, E. Hunke, and R. E. Moritz. Maintenance of the sea-ice edge, J. Climate,  18, 2903-2921, 2005. 
 * C. M. Bitz,  P. R. Gent, R. A. Woodgate, M. M. Holland, and R. Lindsay. The influence of sea ice on ocean heat uptake in response to increasing CO2, J. Climate, Vol. 19, No. 11, pages 2437-2450, 2006.  
 * C. M. Bitz. Some aspects of uncertainty in predicting sea ice retreat, in Arctic Sea Ice Decline: observations, projections, mechanisms, and implications, AGU Geophysical Monograph Series, edited by E. DeWeaver, C. M. Bitz, and B. Tremblay, p. 63-76, American Geophysical Union, 2008.
@@ -540,8 +559,13 @@ Nathalie Boiaski  <nathantar@gmail.com>
 
  ### Dalhousie University ### 
 
- ### Environment Canada ### 
-
+ ### Environment Canada ###
+* A. Shlyaeva, M. Buehner, A. Caya, J.F. Lemieux, G.C. Smith, F. Dupont and T. Carrieres. Towards ensemble data assimilation for the Environment Canada Regional Ice Prediction System. Quarterly Journal of the Royal Meteorological Society, 142: 1090-1099, DOI:10.1002/qj.2712, 2015.
+* H. Lin, W.J. Merryfield, R. Muncaster, G.C. Smith, M. Markovic, F. Dupont, F.Roy, J.F. Lemieux, A. Dirkson, V.V. Kharin, W.S. Lee, M. Charron and A. Erfani. The Canadian Seasonal to Interannual Prediction System Version 2 (CanSIPSv2), Weather and Forecasting, 35 (4), 1317-1343.DOI: https://doi.org/10.1175/WAF-D-19-0259.1, 2020.
+* J.F. Lemieux, J. Lei, F. Dupont, F. Roy, M. Losch, C. Lique and F. Laliberté. The impact of tides on simulated landfast ice in a Pan-Arctic ice-ocean model. J. Geophys. Res. Oceans, 123, https://doi.org/10.1029/2018JC014080, 2018. 
+* J.F. Lemieux, F. Dupont, P. Blain, F. Roy, G.C. Smith, and G.M. Flato. Improving the simulation of landfast ice by combining tensile strength and a parameterization for grounded ridges. J. Geophys. Res. Oceans, 121:7354–7368, http://dx.doi.org/10.1002/2016JC012006, 2016.
+* J.F. Lemieux, C. Beaudoin, F. Dupont, F. Roy, G.C. Smith, A. Shlyaeva, M. Buehner, A. Caya,, J. Chen, T. Carrieres, L. Pogson, P. DeRepentigny, A. Plante, P. Pestieau, P. Pellerin, H. Ritchie, G. Garric and N. Ferry. The Regional Ice Prediction System (RIPS): verification of forecast sea ice concentration. Quarterly Journal of the Royal Meteorological Society, 142: 632-643, DOI:10.1002/qj.2526, 2015.
+* F. Laliberté, S.E.L. Howell, J.F. Lemieux, F. Dupont and J. Lei. What historical landfast ice observations tell us about projected ice conditions in Arctic archipelagoes and marginal seas under anthropogenic forcing. The Cryosphere, 12 (11):3577-3588, https://doi.org/10.5194/tc-12-3577-2018, 2018.
 * K. Chikhar, J.F. Lemieux, F. Dupont, F. Roy, G.C. Smith, M. Brady, S.E.L. Howell and R. Béaini. Sensitivity of Ice Drift to Form Drag and Ice Strength Parameterization in a Coupled Ice–Ocean Model. Atmosphere-Ocean, 57(5), doi:10.1080/07055900.2019.1694859, 2019.
 * Roy, F., M. Chevallier, G.C. Smith, F. Dupont, G. Garric, J.F. Lemieux, Y. Lu and F. Davidson (2015), Arctic sea ice and freshwater sensitivity to the treatment of the atmosphere-ice-ocean surface layer. J. Geophys. Res. 120.
 * Dupont, F., S. Higginson, R. Bourdallé-Badie, Y. Lu, F. Roy, G.C. Smith, J.F. Lemieux, G. Garric and F. Davidson (2015), A high-resolution ocean and sea-ice modelling system for the Arctic and North Atlantic Oceans. Geosci. Model Dev.
@@ -690,14 +714,18 @@ Rasmus Tage Tonboe <rtt@dmi.dk>
 
  ### Alfred Wegener Institute (various locations) ### 
 
+* M. Kimmritz, S. Danilov, and M. Losch. On the convergence of the modified elastic-viscous-plastic method for solving the sea ice momentum equation. J. Comp. Phys., 296:90–100, http://dx.doi.org/10.1016/j.jcp.2015.04.051, 2015.
 * A. Rinke, R. Gerdes, K. Dethloff, T. Kandlbinder, M. Karcher, F. Kauker, S. Frickenhaus, C. Koberle, and W. Hiller.  A case study of the anomalous Arctic sea ice conditions during 1990: Insights from coupled and uncoupled regional climate model simulations.  J. Geophys. Res. 108: 4275, doi:10.1029/2002JD003146, 2003. (evp)
 * M. Losch, D. Menemenlis, J.-M. Campin, P. Heimbach, and C. Hill. On the formulation of sea-ice models. Part 1: Eﬀects of diﬀerent solver implementations and parameterizations. Ocean Mod., 2010. in press. 
+
+ ### GEOMAR Helmholtz Centre for Ocean Research ###
+* Martin, T., Tsamados, M., Schroeder, D. and Feltham, D. The impact of variable sea ice roughness on changes in Arctic Ocean surface stress: a model study. Journal of Geophysical Research: Oceans, 121 (3). pp. 1931-1952. ISSN 2169-9291 doi: https://doi.org/10.1002/2015JC011186, 2016.
 
  ### Helmholtz-Zentrum Geesthacht ###
 
 * Ho-Hagemann, H.T.M., Rockel, B., Kapitza, H., Geyer, B., and Meyer, E. (2013) COSTRICE – an atmosphere – ocean – sea ice model coupled system using OASIS3. Technical Report  No. 2013-5//ISSN 2191-7833. Helmholtz-Zentrum Geesthacht, Germany.
 
-* Ho-Hagemann, H.T.M., Hagemann, S., Rockel, B. (2015) On the role of soil moisture in the generation of heavy rainfall during the Oder flood event in July 1997. Tellus A. Accepted.
+* Ho-Hagemann, H.T.M., Hagemann, S., Rockel, B. (2015) On the role of soil moisture in the generation of heavy rainfall during the Oder flood event in July 1997. Tellus A. 
 <!---
 ''other user: rahmstorf''
 {{{#!comment
@@ -781,8 +809,19 @@ yhbyun@kma.go.kr
 --->
 ---------
 
+ ## New Zealand ## 
+
+
+
  ## Norway ## 
 
+ ### National Institute of Water and Atmospheric Research ### 
+* L.A. Roach, C. M. Bitz, C. Horvat, and S. M. Dean. Advances in modelling interactions between sea ice and ocean surface waves. J. Adv. Modeling Earth Sys., 11(12):4167–4181, http://doi.wiley.com/10.1029/2019MS001836, 2019.
+* L. A. Roach, C. Horvat, S. M. Dean, and C. M. Bitz. An emergent sea ice floe size distribution in a global coupled ocean-sea ice model. J. Geophys. Res. Oceans, 123(6):4322–4337, http://dx.doi.org/10.1029/2017JC013692, 2018.
+* L. A. Roach, M. M. Smith, and S. M. Dean. Quantifying growth of pancake sea ice floes using images from drifting buoys. J. Geophys. Res. Oceans, 123(4):2851–2866, http://doi.wiley.com/10.1002/2017JC013693, 2018. 
+
+ ### University of Otago ### 
+* Mackie, S., Langhorne, P. J., Heorton, H. D. B. S., Smith, I. J., Feltham, D. L. and Schroeder, D. Sea ice formation in a coupled climate model including grease ice. Journal of Advances in Modeling Earth Systems, 12 (8). e2020MS002103. ISSN 1942-2466 doi: https://doi.org/10.1029/2020MS002103, 2020.
 
  ### NERSC ### 
 
@@ -904,7 +943,9 @@ jjakacki@iopan.gda.pl
 * Tsamados, Michel, et al. "Processes controlling surface, bottom and lateral melt of Arctic sea ice in a state of the art sea ice model." Phil. Trans. R. Soc. A 373.2052 (2015): 20140167.
 
  ### University of Reading ### 
-
+* Wilchinsky, A. V., Heorton, H. D. B. S., Feltham, D. and Holland, P. R. Study of the impact of ice formation in leads upon the sea ice pack mass balance using a new frazil and grease ice parameterization. Journal of Physical Oceanography, 45 (8). pp. 2025-2047. ISSN 0022-3670 doi: https://doi.org/10.1175/JPO-D-14-0184.1, 2015.
+* Schröder, D., Feltham, D. L., Tsamados, M., Ridout, A. and Tilling, R. New insight from CryoSat-2 sea ice thickness for sea ice modelling. The Cryosphere, 13. pp. 125-139. ISSN 1994-0424 doi: https://doi.org/10.5194/tc-13-125-2019, 2019.
+* Heorton, H. D. B. S., Feltham, D. L. and Tsamados, M. Stress and deformation characteristics of sea ice in a high-resolution, anisotropic sea ice model. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences, 376 (2129). 20170349. ISSN 1364-503X doi: https://doi.org/10.1098/rsta.2017.0349, 2018.
 * Bateson, A. W., Feltham, D. L., Schroeder, D., Hosekova, L., Ridley, J. K. and Aksenov, Y. Impact of sea ice floe size distribution on seasonal fragmentation and melt of Arctic sea ice. The Cryosphere, 14 (2). pp. 403-428. ISSN 1994-0424 doi: https://doi.org/10.5194/tc-14-403-2020, 2020.
 * D. Flocco, D. Schroeder, D. L. Feltham, and E. C. Hunke. Impact of melt ponds on Arctic sea ice simulations from 1990 to 2007. J. Geophys. Res., 117, C09032,  doi:10.1029/2012JC008195, 2012.
 * M. Tsamados, D. L. Feltham A. V. and Wilchinsky, Impact of a new anisotropic rheology on simulations of Arctic sea ice, J. Geophys. Res. Oceans, 118: 91-107, http://dx.doi.org/10.1029/2012JC007990, 2012.
