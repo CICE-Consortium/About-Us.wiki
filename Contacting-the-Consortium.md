@@ -5,5 +5,4 @@ The Community [Forum](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.1
 The cice-users mailing list will be used to communicate with the larger CICE community. To subscribe, send an e-mail to listmanager at maillist.lanl.gov with the message "subscribe cice-users". We will need to confirm your request before you are officially added. 
 
 ## Contact information  
-**Community Liaison**: Alice DuVivier, National Center for Atmospheric Research, duvivier at ucar.edu  
-**Lead Coordinator**: Elizabeth Hunke, Los Alamos National Laboratory, eclare at lanl.gov
+To contact the consortium directly via email, please use cice-consortium at lanl.gov
