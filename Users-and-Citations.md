@@ -4,7 +4,7 @@ This is a list of institutions that use CICE or parts of it (e.g., EVP, Icepack)
 
 _Please help!_  The reference list is incomplete.  We request citations for peer-reviewed journal articles and PhD theses describing results obtained using the model, along with technical reports that include model development or implementation of CICE (or any part of it).  For large efforts such as NCAR's CCSM, we list only those papers that have a polar focus or discuss the sea ice component.   Generally speaking, the papers are listed according to the first author's institution, but this is negotiable.
 
-*Please send references to your publications using the CICE model to Elizabeth Hunke, eclare at lanl.gov.*  
+*Please send references to your publications using the CICE model to cice-consortium at lanl.gov.*  
 
 ---------
 
