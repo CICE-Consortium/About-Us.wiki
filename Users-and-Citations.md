@@ -220,6 +220,7 @@ mingdai@nsidc.org
 * W. Maslowski and W. H. Lipscomb. High resolution simulations of Arctic sea ice, 1979–1993. Polar Res., 22:67–74, 2003.
 * T. G. Prasad, J. L. McLean, E. C. Hunke, A. J. Semtner, and D. Ivanova. A numerical study of the western cosmonaut polynya in a coupled ocean-sea ice model. J. Geophys. Res., 110:C10008, doi:10.1029/2004JC002858, 2005.
 * W. Maslowski, J. C. Kinney, M. Higgins, and A. Roberts. The Future of Arctic Sea Ice.  Annual Review of Earth and Planetary Sciences, 40, 625-654, 2012.
+* Roberts, A. F., Craig, A., Maslowski, W., Osinski, R., Duvivier, A., Hughes, M., et al. (2015). Simulating transient ice-ocean Ekman transport in the Regional Arctic System Model and Community Earth System Model. Annals of Glaciology, 56(69), 211–228. https://doi.org/10.3189/2015AoG69A760  
 
  ### Naval Research Lab, Stennis Space Center ### 
 
