@@ -60,6 +60,8 @@ naomi@ldeo.columbia.edu
 --->
 
  ### Earth and Space Research ### 
+
+* Padman, Laurie; Kottmeier, Christoph; 2000. High-frequency ice motion and divergence in the Weddell Sea. Journal of Geophysical Research: Oceans, 105, 3379–3400. 10.1029/1999JC900267. http://doi.wiley.com/10.1029/1999JC900267
 <!---
 ''users: padman, springer''
 {{{#!comment
@@ -68,6 +70,8 @@ Scott Springer <springer@esr.org>
 }}}
 --->
  ### Florida State University ### 
+
+* Chassignet, E. P., Yeager, S. G., Fox-Kemper, B., Bozec, A., Castruccio, F., Danabasoglu, G., Horvat, C., Kim, W. M., Koldunov, N., Li, Y., Lin, P., Liu, H., Sein, D. V., Sidorenko, D., Wang, Q., and Xu, X. (2020): Impact of horizontal resolution on global ocean–sea ice model simulations based on the experimental protocols of the Ocean Model Intercomparison Project phase 2 (OMIP-2), Geosci. Model Dev., 13, 4595–4637, https://doi.org/10.5194/gmd-13-4595-2020.
 <!---
 ''user: ddukhovskoy''
 {{{#!comment
@@ -89,6 +93,7 @@ GDeBoer@lbl.gov
 * P. B. Duffy, M. Eby, and A. J. Weaver. Effects of sinking of salt rejected during formation of sea ice on results of an ocean-atmosphere-sea ice climate model. Geophys. Res. Lett. 26, no.12, p.1739-42, 1999.
 * P. B. Duffy, M. Eby, and A. J. Weaver. Climate Model Simulations of Effects of Increased Atmospheric CO 2 and Loss of Sea Ice on Ocean Salinity and Tracer Uptake  J. Clim. 14, 520-532, 2001.
 * D. Ivanova, J. McClean and E. Hunke. Interaction of ocean temperature advection, surface heat fluxes and sea ice in the marginal ice zone during the North Atlantic Oscillation in the 1990s: A modeling study. J. Geophys. Res., 117, C02031, doi:10.1029/2011JC007532, 2012.
+* Cvijanovic, I., Santer, B.D., Bonfils, C. et al. Future loss of Arctic sea-ice cover could drive a substantial decrease in California’s rainfall. Nat Commun 8, 1947 (2017). https://doi.org/10.1038/s41467-017-01907-4
 <!---
 ''other user: moody20''
 {{{#!comment
@@ -136,6 +141,10 @@ moody20@llnl.gov
 Stephanie Dutkiewicz stephd@plume.mit.edu
 }}}
 --->
+
+ ### NASA ###
+See https://www.ecco-group.org/publications.htm
+
  ### NASA Goddard Institute for Space Studies ### 
 <!---
 ''user: sun''
@@ -153,6 +162,8 @@ max.suarez@nasa.gov
 }}}
 --->
  ### NASA Jet Propulsion Laboratory ### 
+
+* R. Kwok, E. C. Hunke, W. Maslowski, D. Menemenlis, and J. Zhang. Variability of sea ice simulations assessed with RGPS kinematics. J. Geophys. Res., 113:C11012, doi:10.1029/2008JC004783, 2008.
 <!---
 ''users: menemenlis, yi.chao''
 {{{#!comment
@@ -163,8 +174,6 @@ yi.chao@jpl.nasa.gov
  ### National Center for Atmospheric Research ### 
 See also [http://www2.cesm.ucar.edu/publications/journal the NCAR bibliography].  CICE is included in PCM, CCSM3, CCSM4, CESM1, and CESM2.
 
-* Bailey, D. A., Holland, M. M., DuVivier, A. K., Hunke, E. C., Turner, A. K. Impact of a new sea ice thermodynamic formulation in the CESM2 sea ice component. Journal of Advances in Modeling Earth Systems, 12, e2020MS002154. https://doi.org/10.1029/2020MS002154, 2020.
-* E. Brady, S. Stevenson, D. Bailey, Z. Liu, D. Noone, J. Nusbaumer, B. L. Otto-Bliesner, C. Tabor, R. Tomas, T. Wong, J. Zhang, and J. Zhu. The connected isotopic water cycle in the community earth system model version 1. J. Adv. Modeling Earth Sys., 11(8):2547–2566, 2019.
 * W. M. Washington, J. W. Weatherly, G. A. Meehl, A. J. Semtner, T. W. Bettge, A. P. Craig, W. G. Strand, J. Arblaster, V. B. Wayland, R. James, et. al. Parallel Climate Model (PCM) control and transient simulations. Clim. Dyn.16, no.10-11, p.755-74, 2000.
 * M. Blackmon (26 authors). The Community Climate System Model. Bull. Amer. Met. Soc., 82:2357-2376, 2001. 
 * P. R. Gent, A. P. Craig, C. M. Bitz and J. W. Weatherly. Parameterization improvements in an eddy-permitting ocean model for climate.  J. Clim. 15, 1447-1459, 2002.
@@ -194,6 +203,11 @@ See also [http://www2.cesm.ucar.edu/publications/journal the NCAR bibliography].
 * M. Jochum, A. Jahn, S. Peacock, D. A. Bailey, J. T. Fasullo, J. E. Kay, S. Levis, and B. Otto-Bliesner. True to Milankovitch: Glacial Inception in the new Community Climate System Model. J. Clim., submitted, 2011.
 * C. A. Shields, D. A. Bailey, G. Danabasoglu, M. Jochum, J. T. Kiehl, S. Levis, and S. Park. The Low Resolution CCSM4. J. Clim., submitted, 2011.
 * S. J. Vavrus, M. M. Holland, A. Jahn, D. A. Bailey, and B. A. Blazey. 21st-Century Arctic climate change in CCSM4. J. Clim., submitted, 2011. 
+* Long, M. C., Lindsay, K., and Holland, M. M. (2015), Modeling photosynthesis in sea ice‐covered waters, J. Adv. Model. Earth Syst., 7, 1189– 1206, doi:10.1002/2015MS000436.
+* Bailey, D. A., Holland, M. M., DuVivier, A. K., Hunke, E. C., Turner, A. K. Impact of a new sea ice thermodynamic formulation in the CESM2 sea ice component. Journal of Advances in Modeling Earth Systems, 12, e2020MS002154. https://doi.org/10.1029/2020MS002154, 2020.
+* E. Brady, S. Stevenson, D. Bailey, Z. Liu, D. Noone, J. Nusbaumer, B. L. Otto-Bliesner, C. Tabor, R. Tomas, T. Wong, J. Zhang, and J. Zhu. The connected isotopic water cycle in the community earth system model version 1. J. Adv. Modeling Earth Sys., 11(8):2547–2566, 2019.
+* DuVivier, A. K., Holland, M. M., Kay, J. E., Tilmes, S., Gettelman, A., & Bailey, D. A. (2020). Arctic and Antarctic sea ice mean state in the Community Earth System Model Version 2 and the influence of atmospheric chemistry. Journal of Geophysical Research: Oceans, 125, e2019JC015934. https://doi.org/10.1029/2019JC015934
+* Singh, H. K. A., Landrum, L., Holland, M. M., Bailey, D. A., & DuVivier, A. K. (2021). An overview of Antarctic sea ice in the Community Earth System Model version 2, part I: Analysis of the seasonal cycle in the context of sea ice thermodynamics and coupled atmosphere‐ocean‐ice processes. Journal of Advances in Modeling Earth Systems, 12, e2020MS002143. https://doi.org/10.1029/2020MS002143.   https://doi.org/10.1029/2020MS002143
 
  ### National Ice Center ### 
 <!---
@@ -286,6 +300,9 @@ LASG, IAP, Chinese Academy of Sciences,
 and Graduate University of the Chinese Academy of Sciences, Beijing, China
 }}}
 --->
+
+### North Carolina State University ###
+* G. Peng, J. L. Matthews, M. Wang, R. Vose and L. Sun.  What Do Global Climate Models Tell Us about Future Arctic Sea Ice Coverage Changes?  Climate 2020, 8(1), 15; https://doi.org/10.3390/cli8010015.
  ### Old Dominion University ### 
 
 * Husrevoglu, Y. Sinan.  Modelling the Seasonal Sea Ice Cycle in the Ross Sea, Antarctica. Ph.D. thesis, Old Dominion University, Department of Ocean, Earth and Atmospheric Sciences, 156 pp., 2008.
@@ -343,6 +360,8 @@ blsaenz@stanford.edu
 * M. Jin, C. Deal, W. Maslowski, P. Matrai, A. Roberts, R. Osinski, Y. J. Lee, M. Frants, S. Elliott, N. Jeffery, E. Hunke, S. Wang. Effects of model resolution and ocean mixing on forced ice-ocean physical and biogeochemical simulations using global and regional system models. J. Geophys. Res. Oceans, DOI: 10.1002/2017JC013365, 2018.
 * C. Deal, M. Jin, S. Elliott, E. Hunke, M. Maltrud, and N. Jeﬀery. Large-scale modeling of primary production and ice algal biomass within arctic sea ice in 1992. J. Geophys. Res., 116, C07004, doi:10.1029/2010JC006409, 2011. 
 * M. Jin, C. Deal, S. H. Lee, S. Elliott, E. Hunke, M. Maltrud, and N. Jeﬀery. Investigation of arctic sea ice and ocean primary production in a global ice-ocean ecosystem model. Deep Sea Res. II, 81-84: 28-35, doi: 10.1016/j.dsr2.2011.06.003, 2012. 
+* Webster, M. A., DuVivier, A. K., Holland, M. M., & Bailey, D. A. (2021). Snow on arctic sea ice in a warming climate as simulated in CESM. Journal of Geophysical Research: Oceans, 126, e2020JC016308. https://doi.org/10.1029/2020JC016308. 
+* Oggier, Marc; Eicken, Hajo; Jin, Meibing; Høyland, Knut; 2020. Seasonal and interannual variability of sea-ice state variables: Observations and predictions for landfast ice in northern Alaska and Svalbard. The Cryosphere. https://www.the-cryosphere-discuss.net/tc-2020-52/
 <!---
 ''other users: hhu, jenny, jwang, chris.petrich, kate''
 {{{#!comment
@@ -357,6 +376,7 @@ kate@arsc.edu
  ### University of California, Irvine ### 
 
 * C. Strong, G. Magnusdottir. Modeled boreal winter sea ice variability and the North Atlantic Oscillation: a multi-century perspective. Climate Dynamics, 34, 515-525, 2010.
+* Dang, Cheng; Zender, Charles S.; Flanner, Mark G.; 2019. Intercomparison and improvement of two-stream shortwave radiative transfer schemes in Earth system models for a unified treatment of cryospheric surfaces. The Cryosphere, 13, 2325–2343. 10.5194/tc-13-2325-2019. 	https://www.the-cryosphere.net/13/2325/2019/. 	https://www.the-cryosphere-discuss.net/tc-2019-22/tc-2019-22.pdf
 
 
  ### University of California, Los Angeles ### 
@@ -381,6 +401,7 @@ kdmankof@ucsc.edu
 * D. A. Bailey, A. H. Lynch. Antarctic regional modelling of atmospheric, sea-ice and oceanic processes and validation with observations. Ann. of Glaciol. 31, p.348-52, 2000. 
 * A. H. Lynch, J. A. Maslanik and W. Wu.   Mechanisms in the development of anomalous sea ice extent in the western Arctic: A case study. J. Geophys. Res. 106, No. D22, p. 28,097–28,105, 2001. 
 * B. Blazey and M. M. Holland and E. C. Hunke. Arctic Ocean Sea Ice Snow Depth Evaluation and Bias Sensitivity in CCSM. The Cryosphere, accepted.
+* Kelly Kochanski, Ivana Cvijanovic, Donald Lucas, 2020. Surrogate sea ice model enables efficient tuning.  https://arxiv.org/abs/2006.12977
 <!---
 ''other user: Katherine.Schneider''
 {{{#!comment
@@ -452,8 +473,6 @@ court.strong@utah.edu
 --->
  ### University of Washington ### 
 
-* Hamman, J., Nijssen, B., Brunke, M., Cassano, J., Craig, A., DuVivier, A., . . .Roberts, A., Osinski, R., Zeng, X. Land Surface Climate in the Regional Arctic System Model. Journal of Climate, 29(18), 6543-6562. doi:10.1175/jcli-d-15-0415.1, 2016.
-* Hamman, J., Nijssen, B., Roberts, A., Craig, A., Maslowski, W., & Osinski, R. The coastal streamflow flux in the Regional Arctic System Model. Journal of Geophysical Research: Oceans, 122(3), 1683-1701. doi:10.1002/2016jc012323, 2017.
 * C. M. Bitz, M. M. Holland, E. Hunke, and R. E. Moritz. Maintenance of the sea-ice edge, J. Climate,  18, 2903-2921, 2005. 
 * C. M. Bitz,  P. R. Gent, R. A. Woodgate, M. M. Holland, and R. Lindsay. The influence of sea ice on ocean heat uptake in response to increasing CO2, J. Climate, Vol. 19, No. 11, pages 2437-2450, 2006.  
 * C. M. Bitz. Some aspects of uncertainty in predicting sea ice retreat, in Arctic Sea Ice Decline: observations, projections, mechanisms, and implications, AGU Geophysical Monograph Series, edited by E. DeWeaver, C. M. Bitz, and B. Tremblay, p. 63-76, American Geophysical Union, 2008.
@@ -465,6 +484,10 @@ court.strong@utah.edu
 * K. E McCusker, D. S. Battisti, and C. M. Bitz. The Climate Response to Stratospheric Sulfate Injections and Implications for Addressing Climate Emergencies. J. Climate,  25, 3096–3116, 2012.
 * B. Kirtman, C. M. Bitz, F. Bryan, W. Collins, J. Dennis, N. Hearn, J. L. Kinter III, R. Loft, C. Rousset, L. Siqueira, Cr. Stan, R. Tomas, and M. Vertenstein. Impact of Ocean Model Resolution on CCSM Climate Simulations, Climate Dynamics, in press, 2012. 
 * C. M. Bitz,  K. M. Shell, P. R. Gent, D. A. Bailey, G. Danabasoglu, K. C. Armour, M. M. Holland, and J. T. Kiehl,  2012: Climate Sensitivity of the Community Climate System Model Version 4, J. Climate, 25, 3053–3070, doi:10.1175/JCLI-D-11-00290.1, 2012 
+* Hamman, J., Nijssen, B., Brunke, M., Cassano, J., Craig, A., DuVivier, A., . . .Roberts, A., Osinski, R., Zeng, X. Land Surface Climate in the Regional Arctic System Model. Journal of Climate, 29(18), 6543-6562. doi:10.1175/jcli-d-15-0415.1, 2016.
+* Hamman, J., Nijssen, B., Roberts, A., Craig, A., Maslowski, W., & Osinski, R. The coastal streamflow flux in the Regional Arctic System Model. Journal of Geophysical Research: Oceans, 122(3), 1683-1701. doi:10.1002/2016jc012323, 2017.
+* Zhang, Yong-Fei; Bitz, Cecilia M.; Anderson, Jeffrey L.; Collins, Nancy S.; Hoar, Timothy J.; Raeder, Kevin D.; Blanchard-Wrigglesworth, Edward; 2020. Estimating Parameters in a Sea Ice Model using an Ensemble Kalman Filter.  	https://www.the-cryosphere-discuss.net/tc-2020-96/
+* Jun Zhai, Cecilia Bitz, A machine learning model of Arctic sea ice motions, 2020. Earth and Space Science Open Archive 10.1002/essoar.10504769.1 https://doi.org/10.1002/essoar.10504769.1
 
  ### U.S. Army Cold Reg. Res. and Engineer. Lab. ### 
 
@@ -582,6 +605,9 @@ Nathalie Boiaski  <nathantar@gmail.com>
 
  ### Universite´ Laval ###  
 
+ ### Memorial University of Newfoundland ###
+* Prasad, Siva; Haynes, Ronald D.; Zakharov, Igor; Puestow, Thomas; 2021. Estimation of sea ice parameters using an assimilated sea ice model with a variable drag formulation. Ocean Modelling, 158, 101739. 10.1016/j.ocemod.2020.101739. https://linkinghub.elsevier.com/retrieve/pii/S1463500320302419
+
  ### University of Victoria ### 
 
 * C. M. Bitz, M. M. Holland, A. J. Weaver, and M. Eby. Simulating the ice-thickness distribution in a coupled climate model. J. Geophys. Res.–Oceans, 106:2441–2463, 2001. 
@@ -634,6 +660,9 @@ Mirong Song <songmirong@163.com>
 }}}
 --->
  ### Nanjing University ###
+
+* Huazhao WANG, Lujun ZHANG, Min CHU & Siyu HU (2020) Advantages of the latest Los Alamos Sea-Ice Model (CICE): evaluation of the simulated spatiotemporal variation of Arctic sea ice, Atmospheric and Oceanic Science Letters, 13:2, 113-120, DOI: 10.1080/16742834.2020.1712186. 
+* Long, M., Zhang, L., Hu, S., & Qian, S. (2021). Multi-Aspect Assessment of CMIP6 Models for Arctic Sea Ice Simulation, Journal of Climate, 34(4), 1515-1529. https://journals.ametsoc.org/view/journals/clim/34/4/JCLI-D-20-0522.1.xml.
 <!---
 ''user: ljzhang''
 {{{#!comment
@@ -641,12 +670,13 @@ Lujun <ljzhang@nju.edu.cn>
 }}}
 --->
  ### National Climate Center ###
-<!---
-''user: chumin''
-{{{#!comment
-Chumin <chumin@cma.gov.cn> 
-}}}
---->
+
+ * Chu, Min; Shi, Xueli; Fang, Yongjie; Zhang, Lujun; Wu, Tongwen; Zhou, Bing; 2019. Impacts of SIS and CICE as Sea Ice Components in BCC_CSM on the Simulation of the Arctic Climate. Journal of Ocean University of China, 18, 553–562. 10.1007/s11802-019-3862-1. http://link.springer.com/10.1007/s11802-019-3862-1
+
+ ### Ocean University of China ###
+* Yang Qinghua, Liu Jiping, Zhang Zhanhai, Sui Cuijuan, Xing Jianyong, Li Ming, Li Chunhua, Zhao Jiechen, Zhang Lin.
+2014. Sensitivity of the Arctic sea ice concentration forecasts to nica, 33(12): 15–23, doi: 10.1007/s13131-014-0566-7
+
  ### Polar Research Institute of China ### 
 * Z. Zhang and J. Liu.  Variation of Sea Ice Temperature from CHINARE 2003 and Its Application on Sea Ice Model Evaluation. Atmos. Ocean. Sci. Lett.  2, No. 1, 57−61, 2009.
 <!---
@@ -655,6 +685,15 @@ Chumin <chumin@cma.gov.cn>
 <shuqiemail@163.com>
 }}}
 --->
+
+### Sun Yat‐sen University ###
+* Yang, C.‐Y., Liu, J., & Xu, S. (2020). Seasonal Arctic sea ice prediction using a newly developed fully coupled regional model with the assimilation of satellite sea ice observations. Journal of Advances in Modeling Earth Systems, 12, e2019MS001938. https://doi.org/10.1029/2019MS001938
+### Tsinghua University ###
+
+ * Shiming Xu et al.  Comparison of sea ice kinematics at different resolutions modeled with a grid hierarchy in the Community Earth System Model (version 1.2.1).
+Geosci. Model Dev., 14, 603–628, 2021
+https://doi.org/10.5194/gmd-14-603-2021.  https://gmd.copernicus.org/articles/14/603/2021/.
+
 ---------
 
  ## Denmark ##
@@ -705,6 +744,9 @@ Rasmus Tage Tonboe <rtt@dmi.dk>
 * Chevallier, M. and D. Salas y Mélia. The role of sea-ice thickness distribution in the Arctic sea-ice potential predictability: A diagnostic approach with a coupled GCM, submitted to J. Climate, 2011.
 * A. Voldoire, E. Sanchez-Gomez, D. Salas y Mélia, B. Decharme, C. Cassou, S.Sénési, S. Valcke, I. Beau, A. Alias, M. Chevallier, M. Déqué, J. Deshayes, H. Douville, E. Fernandez, G. Madec, E. Maisonnave , M.-P. Moine, S. Planton, D. Saint-Martin, S. Szopa, S. Tyteca, R. Alkama, S. Belamari, A. Braun, L. Coquart, F. Chauvin. The CNRM-CM5.1 global climate model: description and basic evaluation , Clim. Dyn., DOI:10.1007/s00382-011-1259-y, 2012.
 
+ ### Sorbonne Universités, UPMC Univ. ###
+* Pellichero, V., Sallée, J.-B., Schmidtko, S., Roquet, F., and Charrassin, J.-B. (2017), The ocean mixed layer under Southern Ocean sea‐ice: Seasonal cycle and forcing, J. Geophys. Res. Oceans, 122, 1608– 1633, doi:10.1002/2016JC011970.
+
  ### Universite´ Joseph Fourier ### 
 
 * L. Girard, J. Weiss, J. M. Molines, B. Barnier, and S. Bouillon. Evaluation of high-resolution sea ice models on the basis of statistical and scaling properties of Arctic sea ice drift and deformation, J. Geophys. Res., 114, C08015, doi:10.1029/2008JC005182, 2009. 
@@ -717,7 +759,11 @@ Rasmus Tage Tonboe <rtt@dmi.dk>
 
 * M. Kimmritz, S. Danilov, and M. Losch. On the convergence of the modified elastic-viscous-plastic method for solving the sea ice momentum equation. J. Comp. Phys., 296:90–100, http://dx.doi.org/10.1016/j.jcp.2015.04.051, 2015.
 * A. Rinke, R. Gerdes, K. Dethloff, T. Kandlbinder, M. Karcher, F. Kauker, S. Frickenhaus, C. Koberle, and W. Hiller.  A case study of the anomalous Arctic sea ice conditions during 1990: Insights from coupled and uncoupled regional climate model simulations.  J. Geophys. Res. 108: 4275, doi:10.1029/2002JD003146, 2003. (evp)
+* Giulia Castellani, Martin Losch, Mischa Ungermann, Rüdiger Gerdes,
+Sea-ice drag as a function of deformation and ice cover: Effects on simulated sea ice and ocean circulation in the Arctic,
+Ocean Modelling, Volume 128, 2018, Pages 48-66, ISSN 1463-5003, https://doi.org/10.1016/j.ocemod.2018.06.002.
 * M. Losch, D. Menemenlis, J.-M. Campin, P. Heimbach, and C. Hill. On the formulation of sea-ice models. Part 1: Eﬀects of diﬀerent solver implementations and parameterizations. Ocean Mod., 2010. in press. 
+* Shi, Xiaoxu; Notz, Dirk; Liu, Jiping; Yang, Hu; Lohmann, Gerrit; 2020. Sensitivity of Northern Hemisphere climate to ice-ocean interface heat flux parameterizations.  https://gmd.copernicus.org/preprints/gmd-2020-287/
 
  ### GEOMAR Helmholtz Centre for Ocean Research ###
 * Martin, T., Tsamados, M., Schroeder, D. and Feltham, D. The impact of variable sea ice roughness on changes in Arctic Ocean surface stress: a model study. Journal of Geophysical Research: Oceans, 121 (3). pp. 1931-1952. ISSN 2169-9291 doi: https://doi.org/10.1002/2015JC011186, 2016.
@@ -748,6 +794,7 @@ rashukla2002@yahoo.com
 }}}
 --->
  ### Indian Institute of Technology ### 
+* Mathur, R., AchutaRao, K. A modelling exploration of the sensitivity of the India’s climate to irrigation. Clim Dyn 54, 1851–1872 (2020). https://doi.org/10.1007/s00382-019-05090-8
 <!---
 ''user: ddprasad''
 {{{#!comment
@@ -786,6 +833,7 @@ piergiuseppe.fogli@cmcc.it
  ### Meteorological Research Institute ### 
 
 * K. Sakamoto, T. Hiroyuki, S. Nishikawa, H. Nakano, T. Motoi. Dynamics of the Coastal Oyashio and Its Seasonal Variation in a High-Resolution Western North Pacific Ocean Model. J. Phys. Oceanogr., 40, 1283–1301. doi: 10.1175/2010JPO4307.1, 2010. (evp)
+* Tsujino, H., Urakawa, L. S., Griffies, S. M., Danabasoglu, G., Adcroft, A. J., Amaral, A. E., Arsouze, T., Bentsen, M., Bernardello, R., Böning, C. W., Bozec, A., Chassignet, E. P., Danilov, S., Dussin, R., Exarchou, E., Fogli, P. G., Fox-Kemper, B., Guo, C., Ilicak, M., Iovino, D., Kim, W. M., Koldunov, N., Lapin, V., Li, Y., Lin, P., Lindsay, K., Liu, H., Long, M. C., Komuro, Y., Marsland, S. J., Masina, S., Nummelin, A., Rieck, J. K., Ruprich-Robert, Y., Scheinert, M., Sicardi, V., Sidorenko, D., Suzuki, T., Tatebe, H., Wang, Q., Yeager, S. G., and Yu, Z.: Evaluation of global ocean–sea-ice model simulations based on the experimental protocols of the Ocean Model Intercomparison Project phase 2 (OMIP-2), Geosci. Model Dev., 13, 3643–3708, https://doi.org/10.5194/gmd-13-3643-2020, 2020.
 
  ### University of Tokyo ### 
 
@@ -812,10 +860,6 @@ yhbyun@kma.go.kr
 
  ## New Zealand ## 
 
-
-
- ## Norway ## 
-
  ### National Institute of Water and Atmospheric Research ### 
 * L.A. Roach, C. M. Bitz, C. Horvat, and S. M. Dean. Advances in modelling interactions between sea ice and ocean surface waves. J. Adv. Modeling Earth Sys., 11(12):4167–4181, http://doi.wiley.com/10.1029/2019MS001836, 2019.
 * L. A. Roach, C. Horvat, S. M. Dean, and C. M. Bitz. An emergent sea ice floe size distribution in a global coupled ocean-sea ice model. J. Geophys. Res. Oceans, 123(6):4322–4337, http://dx.doi.org/10.1029/2017JC013692, 2018.
@@ -823,6 +867,11 @@ yhbyun@kma.go.kr
 
  ### University of Otago ### 
 * Mackie, S., Langhorne, P. J., Heorton, H. D. B. S., Smith, I. J., Feltham, D. L. and Schroeder, D. Sea ice formation in a coupled climate model including grease ice. Journal of Advances in Modeling Earth Systems, 12 (8). e2020MS002103. ISSN 1942-2466 doi: https://doi.org/10.1029/2020MS002103, 2020.
+
+ ## Norway ## 
+
+ ### The Arctic University of Norway ###
+* Fritzner, S., Graversen, R., Christensen, K. H., Rostosky, P., and Wang, K.: Impact of assimilating sea ice concentration, sea ice thickness and snow depth in a coupled ocean–sea ice modelling system, The Cryosphere, 13, 491–509, https://doi.org/10.5194/tc-13-491-2019, 2019.
 
  ### NERSC ### 
 
@@ -847,7 +896,6 @@ yhbyun@kma.go.kr
  ### Norwegian Institute for Air Research ###
  ### Norwegian Polar Institute ###
 
-* Duarte, P., Meyer, A., Olsen, L.M., Kauko, H., Assmy, P., R ̈osel, A., Itkin, P., Hudson, S.R., Granskog, M.A., Gerland, S., Sundfjord, A., Steen, H., Haakon H., Jeffery, N., Elliott, S. M., Hunke, E. C., Turner, A. K. Sea ice thermohaline-dynamics and biogeochemistry in the Arctic Ocean: empirical and model results, J. Geophys. Res. Biogeosciences, DOI 10.1002/2016JG003660, 2017.
 * Z. S. Zhang, K. Nisancioglu, M. Bentsen, J. Tjiputra, I. Bethke, Q. Yan, B. Risebrobakken, C. Andersson, and E. Jansen. Pre-industrial and mid-Pliocene simulations with NorESM-L.  Geosci. Model Dev. Discuss., 5, 119-148, 2012
 * Z. Zhang and Q. Yan. Pre-industrial and mid-Pliocene simulations with NorESM-L – AGCM simulations.  Geosci. Model Dev. Discuss., 5, 1203-1227, 2012.
 * A. Kirkevåg, T. Iversen, Ø. Seland, C. Hoose, J. E. Kristjánsson, H. Struthers, A. M. L. Ekman, S. Ghan, J. Griesfeller, E. D. Nilsson, and M. Schulz. Aerosol-climate interactions in the Norwegian Earth System Model – NorESM. Geosci. Model Dev. Discuss., 5, 2599-2685, 2012
@@ -856,6 +904,8 @@ yhbyun@kma.go.kr
 * J. F. Tjiputra, C. Roelandt, M. Bentsen, D. M. Lawrence, T. Lorentzen, J. Schwinger, Ø. Seland, and C. Heinze.  Evaluation of the carbon cycle components in the Norwegian Earth System Model (NorESM). Geosci. Model Dev. Discuss., 5, 3035-3087, 2012.
 * E. M. Knudsen and J. E. Walsh. Northern Hemisphere storminess in the Norwegian Earth System Model (NorESM1-M). 
 Geosci. Model Dev. Discuss., 7, 8975-9015, 2014.   Manuscript under review for GMD.
+* Duarte, P., Meyer, A., Olsen, L.M., Kauko, H., Assmy, P., R ̈osel, A., Itkin, P., Hudson, S.R., Granskog, M.A., Gerland, S., Sundfjord, A., Steen, H., Haakon H., Jeffery, N., Elliott, S. M., Hunke, E. C., Turner, A. K. Sea ice thermohaline-dynamics and biogeochemistry in the Arctic Ocean: empirical and model results, J. Geophys. Res. Biogeosciences, DOI 10.1002/2016JG003660, 2017.
+* Duarte, Pedro; Sundfjord, Arild; Meyer, Amelie; Hudson, Stephen R.; Spreen, Gunnar; Smedsrud, Lars H.; 2020. Warm Atlantic Water Explains Observed Sea Ice Melt Rates North of Svalbard. Journal of Geophysical Research: Oceans, 125,  10.1029/2019JC015662 	https://onlinelibrary.wiley.com/doi/10.1029/2019JC015662
 <!---
 ''other users: knut.liseter, mats.bentsen, dany.dumont, jens.debernard, keguangw''
 {{{#!comment
@@ -883,6 +933,15 @@ jjakacki@iopan.gda.pl
 ---------
 
  ## Russia ## 
+
+ ### Far-Eastern Regional Hydrometeorological Research Institute, Russian Federation ###
+* Vrazhkin, A.N.; 2020. MID-TERM FORECAST FOR THE ICE CONDITIONS IN THE BERING SEA. Izvestiya TINRO, 200, 131–140. 10.26428/1606-9919-2020-200-131-140.  
+
+ ### Lomonosov Moscow State University ###
+* Diansky, N. A.; Stepanov, D. V.; Fomin, V. V.; Chumakov, M. M.; 2020. Water Circulation Off the Northeastern Coast of Sakhalin during the Passage of Three Types of Deep Cyclones over the Sea of Okhotsk. Russian Meteorology and Hydrology, 45, 29–38. 10.3103/S1068373920010045. https://doi.org/10.3103/S1068373920010045
+
+ ### Russian Academy of Sciences ###
+* Voevodin, Vladimir; Sobolev, Sergey; Fadeev, Rostislav; Ushakov, Konstantin; Tolstykh, Mikhail; Ibrayev, Rashit; Shashkin, Vladimir; Goyman, Gordey; 2019. Supercomputing the Seasonal Weather Prediction. In: (eds.)Supercomputing.. 415–426.  	http://link.springer.com/10.1007/978-3-030-36592-9_34
 
  ### Institute of Computational Mathematics and Mathematical Geophysics ### 
 
