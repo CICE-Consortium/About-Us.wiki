@@ -659,6 +659,11 @@ Francisco Suarez Poch <fsuarez@ing.puc.cl>
 Mirong Song <songmirong@163.com>
 }}}
 --->
+
+ ### Ministry of Natural Resources ###
+
+*Bao, Y., Song, Z., & Qiao, F. (2020). FIO‐ESM version 2.0: Model description and evaluation. Journal of Geophysical Research: Oceans, 125, e2019JC016036. https://doi.org/10.1029/2019JC016036
+
  ### Nanjing University ###
 
 * Huazhao WANG, Lujun ZHANG, Min CHU & Siyu HU (2020) Advantages of the latest Los Alamos Sea-Ice Model (CICE): evaluation of the simulated spatiotemporal variation of Arctic sea ice, Atmospheric and Oceanic Science Letters, 13:2, 113-120, DOI: 10.1080/16742834.2020.1712186. 
