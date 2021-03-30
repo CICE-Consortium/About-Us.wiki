@@ -10,10 +10,8 @@ _Please help!_  The reference list is incomplete.  We request citations for peer
 
  ### List of Countries ###
 
-[Argentina](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#argentina)\
 [Australia](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#australia)\
 [Belgium](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#belgium)\
-[Brazil](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#brazil)\
 [Canada](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#canada)\
 [Chile](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#chile)\
 [China](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#china)\
@@ -639,6 +637,7 @@ Alawneh, Shadi [shadi.alawneh@c-core.ca]
  ## Chile ##
 
  ### Pontificia Universidad Católica de Chile ###
+* Echeverría, S., Hausner, M., Bambach, N., Vicuña, S., & Suárez, F. (2020). Modeling present and future ice covers in two Antarctic lakes. Journal of Glaciology, 66(255), 11-24. doi:10.1017/jog.2019.78
 <!---
 ''user: fsuarez''
 {{{#!comment
