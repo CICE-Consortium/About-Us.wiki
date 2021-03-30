@@ -18,7 +18,6 @@ _Please help!_  The reference list is incomplete.  We request citations for peer
 [Chile](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#chile)\
 [China](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#china)\
 [Denmark](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#denmark)\
-[Finland](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#finland)\
 [France](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#france)\
 [Germany](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#germany)\
 [India](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations#india)\
@@ -921,11 +920,14 @@ jens.debernard@met.no
 Keguang Wang <keguangw@met.no>
 }}}
 
+ ### University of Bremen ###
+* Melsheimer, Christian & Mäkynen, Marko & Rasmussen, Till & Rudjord, Øystein & Simila, Markku & Sohlberg, Rune & Walker, Nick. (2016). Comparison and validation of four Arctic sea ice thickness products of the EC POLAR ICE project. 
 ---------
 
  ## Poland ## 
 
  ### Inst. of Ocean., Polish Academy of Sciences ### 
+* Jakacki, J., Meler, S. An evaluation and implementation of the regional coupled ice-ocean model of the Baltic Sea. Ocean Dynamics 69, 1–19 (2019). https://doi.org/10.1007/s10236-018-1219-8
 
  ### University of Gdansk ### 
 * Herman, A., Jedrasik, J., and Kowalewski, M.: Numerical modelling of thermodynamics and dynamics of sea ice in the Baltic Sea, Ocean Sci., 7, 257-276, doi:10.5194/os-7-257-2011, 2011. (EVP)
