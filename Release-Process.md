@@ -32,11 +32,11 @@
 - [ ] In github, copy the release candidate to release branch and tag the release. Naming convention is CICEm.n.p.  (This is done directly in the Consortium repo so be a little careful)
   * git clone https://github.com/cice-consortium/cice cice.602
   * cd cice.602
+  * git tag CICE6.0.2 (or git tag CICE6.1.0)  (tag before pulling onto the release branch)
   * git branch --list --all
   * checkout old branch and update OR create new branch
     * git checkout CICE6.0; git log (make sure you're pointing at the prior release); git pull origin master; git log OR
     * git branch CICE6.1; git checkout CICE6.1; git log
-  * git tag CICE6.0.2 (or git tag CICE6.1.0)
   * git status (should show nothing)
   * git push origin $branchname  (CICE6.0 or CICE6.1 in this example)
   * git push origin $tagname (CICE6.0.2 or CICE6.1.0 in this example)
