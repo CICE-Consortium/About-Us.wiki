@@ -1,3 +1,10 @@
+***
+
+### **CICE version 6.2.0 and Icepack version 1.2.5 released**   -   *April 2021*   
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+
+***
+
 ### **The pros and cons of using modeling research tools for operational forecasting**   -   *October 2020*   
 
 Consortium members published an invited, peer-reviewed journal paper in collaboration with colleagues from many modeling centers around the world, entitled 
