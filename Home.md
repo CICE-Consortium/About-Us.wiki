@@ -1,7 +1,7 @@
 # **Welcome to the CICE Consortium!**
 The CICE Consortium is a group of stakeholders and primary developers of the Los Alamos sea ice model (CICE), formed to maintain the current CICE model for existing and new users, to incorporate and maintain new research and development, and to accelerate scientific sea ice model development and its transfer into operational use. 
 
-Please see the [About-US README.md](https://github.com/CICE-Consortium/About-Us/blob/master/README.md) for basic information about the Consortium.
+Please see the [About-US README.md](https://github.com/CICE-Consortium/About-Us/blob/main/README.md) for basic information about the Consortium.
 
 ## Code repositories   
 - https://github.com/CICE-Consortium/CICE   

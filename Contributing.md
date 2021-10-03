@@ -34,7 +34,7 @@ If you are proposing new CICE or Icepack code development as part of a proposal 
 > The CICE Consortium's goal is to accelerate scientific sea ice model development and its transfer into operational use. As such, the CICE Consortium is a vehicle for collaboration as the community continues to use and improve the CICE sea ice model and its column physics package, Icepack. Consortium team members are supported through in-kind FTE contributions by their respective agencies, to maintain the current model for existing and new users, and to assist in incorporating and maintaining new research and development. The Consortium’s codes are open-source with a standard 3-clause BSD license, and a Distribution Policy protects intellectual property rights for shared development code before it is released via a public repository. Scientific review is done by the community in publicly accessible code, leading to further development. Community model developers are responsible for following the Consortium’s Software Development Practices, including thoroughly documenting and testing their new and modified code, with guidance from Consortium members. Consortium team member participation in community code development is contingent upon mutually agreed upon terms and conditions.
 
 ### Version control workflow
-CICE uses a forking and Pull Request (PR) workflow, so start by forking the repository to your GitHub account. We use feature branches for development, so please keep your pull requests self-contained, i.e. your pull request branch should be separate from `master` and should not contain unrelated changes.  
+CICE uses a forking and Pull Request (PR) workflow, so start by forking the repository to your GitHub account. We use feature branches for development, so please keep your pull requests self-contained, i.e. your pull request branch should be separate from `main` and should not contain unrelated changes.  
 
 A detailed overview of the workflow can be found in the [Git Workflow Guide][git-workflow] which includes a Git primer for less experienced users and guidance for working with the column portion of the model, Icepack, which is included in CICE as a Git submodule. We strongly recommend you review the Git Workflow Guide.  
 
@@ -53,6 +53,6 @@ The CICE and Icepack model documentation source is in the `doc/source` folder of
 [wiki-doc]: https://github.com/CICE-Consortium/About-Us/wiki/Documentation-Workflow-Guide
 
 ### Code review and merging process
-Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `master` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be merged into the `master` branch. Any forward development at this point should happen in a new branch.
+Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `main` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be merged into the `main` branch. Any forward development at this point should happen in a new branch.
 
 

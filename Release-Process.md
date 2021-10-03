@@ -6,7 +6,7 @@
   * Update documentation including doc/source/intro/major_updates.rst (??)
 * When release is ready
   * Update/Verify version, copyright, documentation
-  * Create pre-release candidate on Consortium Master and test
+  * Create pre-release candidate on Consortium Main and test
   * Copy release to branch and tag
   * Update version index table
     * Update release page based on tag
@@ -25,7 +25,7 @@
   * run "cice.setup --version", then "cice.setup --setvers 6.0.2", then confirm with "cice.setup --version"
   * commit and create a PR
 - [ ] Review Copyright and PR updates if needed
-- [ ] Verify that html and pdf documentation is generated fine on current master, commit/PR any fixes
+- [ ] Verify that html and pdf documentation is generated fine on current main, commit/PR any fixes
 - [ ] Test release candidate on multiple platforms (after all PRs are complete)
 - [ ] Review and Update release notes, 
   * edit [Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-changes)
@@ -35,7 +35,7 @@
   * git tag CICE6.0.2 (or git tag CICE6.1.0)  (tag before pulling onto the release branch)
   * git branch --list --all
   * checkout old branch and update OR create new branch
-    * git checkout CICE6.0; git log (make sure you're pointing at the prior release); git pull origin master; git log OR
+    * git checkout CICE6.0; git log (make sure you're pointing at the prior release); git pull origin main; git log OR
     * git branch CICE6.1; git checkout CICE6.1; git log
   * git status (should show nothing)
   * git push origin $branchname  (CICE6.0 or CICE6.1 in this example)
@@ -63,7 +63,7 @@
   * Edit the main page and add a link to the new tag and save
   * Edit the sidebar and add a link to the new tag and save
   * Copy the current results
-    * Click on "Master by hash", all of the test results for the release candidate should be there
+    * Click on "Main by hash", all of the test results for the release candidate should be there
     * Click on edit and copy the appropriate text, but don't edit the page
   * Go back to the [Test Results](https://github.com/CICE-Consortium/Test-Results/wiki) page
   * Click on the new tag link to create a new page

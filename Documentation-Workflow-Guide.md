@@ -16,15 +16,15 @@ to create online HTML and PDF documentation.
 2) What is expected of *me* when changing the documentation?
 
    Updated static PDF documentation will be generated for each new CICE or Icepack code release. However, 
-   the online "master" version of HTML or PDF documentation is considered a living document and 
-   will be updated regularly with regular code development workflow. Links to the "master" and static versions
+   the online "main" version of HTML or PDF documentation is considered a living document and 
+   will be updated regularly with regular code development workflow. Links to the "main" and static versions
    of CICE and Icepack documentation can be found in the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).
 
    We expect that if you need to add or modify documentation that you will be able to modify the 
    RST source files and generate HTML in order to review the HTML documentation. We 
    will review the RST and HTML during a Pull Request to verify it is working properly and is consistent 
    with the rest of the Consortium documentation format. When the Pull Request is successful, it will
-   trigger a new documentation build for the master branch of the documentation. The new documentation 
+   trigger a new documentation build for the main branch of the documentation. The new documentation 
    build will create the HTML and PDF versions of CICE's documentation along with your updates. 
 
    In particular, it is important that you test out tables, equations, section references, figures, and/or citations
@@ -34,7 +34,7 @@ to create online HTML and PDF documentation.
 
    The RST source files for generating HTML and PDF are stored in the repository under `/doc/source/`. 
 
-   Links to the "master" and static versions of CICE and Icepack documentation can be found in the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).   
+   Links to the "main" and static versions of CICE and Icepack documentation can be found in the [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index).   
 
 # Steps for Modifying Documentation
 
@@ -139,7 +139,7 @@ Under 'Advanced Settings' modify the following:
 
    - Install Project: Unchecked box
    - Requirements file: doc/requirements.txt  (*VERY IMPORTANT, see below*)
-   - Default branch: readthedocs  (whatever branch you are working on for development. If not set, this will default to master. When testing documentation on a development branch, you can set the branch to the name of the development branch and the "latest" version of the documentation will reflect the rst files that are in your development branch.)
+   - Default branch: readthedocs  (whatever branch you are working on for development. If not set, this will default to main. When testing documentation on a development branch, you can set the branch to the name of the development branch and the "latest" version of the documentation will reflect the rst files that are in your development branch.)
    - Default version: latest (what your documentation build will be called)
    - Enable PDF build: Checked box
    - Enable EPUB build: Checked box
@@ -191,7 +191,7 @@ references:
 * sphinxcontrib-websupport (1.0.1)
 
 As mentioned above, you will need the conf.py, zreferences.rst, and master_list.bib files that are part of the 
-master branch and automatically included in your checkout. To use linked references you will need to have the sphinxcontrib-bibtex package as well.
+main branch and automatically included in your checkout. To use linked references you will need to have the sphinxcontrib-bibtex package as well.
 
 ### Building HTML
 

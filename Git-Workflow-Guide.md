@@ -8,7 +8,7 @@
 * Local Git Initialization
 * Git Password Management
 * Setting up Github Forks
-* Updating your Github Fork Master
+* Updating your Github Fork Main
 * Git Collaborators
 
 [**Clone, Commit, Branch**](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#clone-commit-branch)   
@@ -22,8 +22,8 @@
 * Push
 * Pull, Rebase
 * Some examples
-  * Update fork master from Consortium master
-  * Update a branch from Consortium master
+  * Update fork main from Consortium main
+  * Update a branch from Consortium main
   * Rejected pushes
   * Push to a different repository
 
@@ -61,15 +61,15 @@ If any information is confusing or missing, please provide feedback thru the com
 ## General Recommendations
 * _Create your own forks for each repository._
 
-* Keep your fork master consistent with the Consortium master:
-_pull from the Consortium master and push to your fork master_  
+* Keep your fork main consistent with the Consortium main:
+_pull from the Consortium main and push to your fork main_  
 
-* Work on branches in your sandbox, not on master.
-Always branch from master unless you specifically want changes from another branch in the new branch.
+* Work on branches in your sandbox, not on main.
+Always branch from main unless you specifically want changes from another branch in the new branch.
 Use different sandboxes for different branches.
-_Never push changes to your fork master, only to branches._
+_Never push changes to your fork main, only to branches._
 
-* _Before a Pull Request, [update your branch](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#update-a-branch-from-consortium-master) using the Consortium master as your upstream source._
+* _Before a Pull Request, [update your branch](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#update-a-branch-from-consortium-main) using the Consortium main as your upstream source._
 
 * _Before a Pull Request run the appropriate tests (see [Resource Index](https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index) for details) and include test information in the PR template._
 
@@ -89,7 +89,7 @@ Only a limited number of users are able to push to the CICE-Consortium repositor
 
 A good tutorial on the overall git workflow is at [atlassian's comparing-workflows page](https://www.atlassian.com/git/tutorials/comparing-workflows).  We will be following most of the ideas discussed in those workflows.  Details about using git can be found at the git-scm site or use google search.
 
-There are a few basics to understand about git.  It is distributed.  That means there are actually multiple repositories.  For instance, normally there will be the github CICE-Consortium repository, a user’s github forked repository, and a local repository on your local machine associated with your sandbox.  The sandbox just contains a particular version from your repository like the head of a specific branch.  The sandbox is where you work.  To download a copy of the repository to a local file system, you clone it in git, that creates the local repository and sets up the sandbox.  That sandbox will be set to the head of the master branch initially and will contain all branches and tags from the remote repository at the time of the clone.  You can update your local repository from any other repository by using fetch and merge (aka pull).  When you commit, you are migrating changes from your sandbox to your local repository.  Use push to migrate changes in the local repository back to your fork.  Once your fork is ready, those changes will be migrated to the CICE-Consortium repository by executing a pull request.   To update your local sandbox, you execute a pull from a github repository.  More generally, you can pull or push from/to any github repository.
+There are a few basics to understand about git.  It is distributed.  That means there are actually multiple repositories.  For instance, normally there will be the github CICE-Consortium repository, a user’s github forked repository, and a local repository on your local machine associated with your sandbox.  The sandbox just contains a particular version from your repository like the head of a specific branch.  The sandbox is where you work.  To download a copy of the repository to a local file system, you clone it in git, that creates the local repository and sets up the sandbox.  That sandbox will be set to the head of the main branch initially and will contain all branches and tags from the remote repository at the time of the clone.  You can update your local repository from any other repository by using fetch and merge (aka pull).  When you commit, you are migrating changes from your sandbox to your local repository.  Use push to migrate changes in the local repository back to your fork.  Once your fork is ready, those changes will be migrated to the CICE-Consortium repository by executing a pull request.   To update your local sandbox, you execute a pull from a github repository.  More generally, you can pull or push from/to any github repository.
 
 <!---
 ![repodiagram](https://github.com/CICE-Consortium/About-Us/wiki/images/CICE_repo_diagrams1.png)
@@ -143,28 +143,28 @@ Users should create personal github forks of CICE and Icepack to carry out any d
 
 Each repository (CICE and Icepack) have to be forked separately and users are encouraged to fork both repositories.
 
-We encourage development on branches in forks and for the fork master to generally remain up to date with the Consortium version.  This makes it easier to branch in the fork from a Consortium version of master.
+We encourage development on branches in forks and for the fork main to generally remain up to date with the Consortium version.  This makes it easier to branch in the fork from a Consortium version of main.
 
-## Updating Your Github Fork master
+## Updating Your Github Fork main
 
-We’re getting a little ahead with respect to documentation but to keep your fork master up to date with the consortium master, pull from the CICE-Consortium to your local sandbox, commit locally, and then push those changes to your fork.  Typically, this looks like for Icepack
+We’re getting a little ahead with respect to documentation but to keep your fork main up to date with the consortium main, pull from the CICE-Consortium to your local sandbox, commit locally, and then push those changes to your fork.  Typically, this looks like for Icepack
 
       git clone https://github.com/username/Icepack
       cd Icepack
       git remote add upstream https://github.com/CICE-Consortium/Icepack
-      git pull upstream master
-      git push origin master
+      git pull upstream main
+      git push origin main
 
 and for CICE
 
       git clone https://github.com/username/CICE 
       cd CICE
       git remote add upstream https://github.com/CICE-Consortium/CICE
-      git pull upstream master
-      git push origin master
+      git pull upstream main
+      git push origin main
       git submodule update --init
 
-This entire process clones your fork master which creates a local repo and sandbox, pulls changes from the CICE-Consortium (ie. upstream) master into your local sandbox (which commits those changes to your local repository), and pushes those changes to your fork (origin).  Finally, you will probably want to formally update the submodule in case the pull from the upstream is pointing to a different version.  We encourage all users to NOT commit local changes to master (always work on a branch), and to keep the fork master up to date with the consortium master.
+This entire process clones your fork main which creates a local repo and sandbox, pulls changes from the CICE-Consortium (ie. upstream) main into your local sandbox (which commits those changes to your local repository), and pushes those changes to your fork (origin).  Finally, you will probably want to formally update the submodule in case the pull from the upstream is pointing to a different version.  We encourage all users to NOT commit local changes to main (always work on a branch), and to keep the fork main up to date with the consortium main.
 
 ## Git Collaborators
 
@@ -185,15 +185,15 @@ To create the initial sandbox, use git clone.
       cd CICE
       git submodule update --init
 
-When you clone, your sandbox will be set to the head of the master branch.  You can also specify a local directory name with git clone 
+When you clone, your sandbox will be set to the head of the main branch.  You can also specify a local directory name with git clone 
 
       git clone https://github.com/username/CICE --recursive CICE.mysandbox
 
 Verify with git status and git remote -v
 
       git status
-        On branch master
-        Your branch is up-to-date with 'origin/master'.
+        On branch main
+        Your branch is up-to-date with 'origin/main'.
         nothing to commit, working directory clean
 
       git remote -v
@@ -227,20 +227,20 @@ To create a new branch, initialize your sandbox to the version you want to branc
 
       git branch mybranch
 
-You will usually branch from the head of the consortium master, and this is good time to update your fork's master as part of the process,
+You will usually branch from the head of the consortium main, and this is good time to update your fork's main as part of the process,
 
       git clone https://github.com/username/CICE cice.mybranch
       cd cice.mybranch
       git remote add upstream https://github.com/cice-consortium/CICE
-      git pull upstream master
-      git push origin master
+      git pull upstream main
+      git push origin main
       git branch mybranch
       git checkout mybranch
       git submodule update --init
 
-The first 5 lines above just update master in your fork with the consortium version.  Then the branch is created from the head of master, it is checked out, and then the submodule is checked out.  
+The first 5 lines above just update main in your fork with the consortium version.  Then the branch is created from the head of main, it is checked out, and then the submodule is checked out.  
 
-We recommend that you give your branches meaningful names, because you likely will create and use many of them, and this helps identify pull requests.  E.g. for a bug fix, you might use something like “bugfix_thermo_conductivity.”  We recommend you work only on branches in your fork and that master is consistent with the CICE-Consortium repository.  **NOTE: When you execute “git checkout”, you will switch branches and may lose local modifications that have not been committed so BE CAREFUL with checkout.** You can use “git stash” to save local changes and then recover them later.
+We recommend that you give your branches meaningful names, because you likely will create and use many of them, and this helps identify pull requests.  E.g. for a bug fix, you might use something like “bugfix_thermo_conductivity.”  We recommend you work only on branches in your fork and that main is consistent with the CICE-Consortium repository.  **NOTE: When you execute “git checkout”, you will switch branches and may lose local modifications that have not been committed so BE CAREFUL with checkout.** You can use “git stash” to save local changes and then recover them later.
 
 Branches in git are generally not something that should last forever, and they can be used liberally.  As a general rule, pull requests will be done to the Consortium from branches in your fork, and we recommend that each branch be used for a single pull request.  In other words, once a pull request is issued, stop development on that branch and create a new branch.  To branch from a working branch
 
@@ -254,18 +254,18 @@ or even better
       git clone https://github.com/username/CICE cice.mybranch
       cd cice.mybranch
       git remote add upstream https://github.com/cice-consortium/CICE
-      git pull upstream master
-      git push origin master
+      git pull upstream main
+      git push origin main
       git branch newbranch
       git checkout newbranch
       git pull origin oldbranch
       git submodule update --init
 
-This branches off the current Consortium master but then pulls in any changes to the newbranch from the oldbranch.
+This branches off the current Consortium main but then pulls in any changes to the newbranch from the oldbranch.
 
 To delete a branch in your local repository
 
-      git checkout master
+      git checkout main
       git branch -d branchname
 
 To delete a branch in your remote repository
@@ -363,22 +363,22 @@ In all these examples, you may need to update submodules manually after a pull. 
 
 If the submodule has not changed, there is no harm done.  However, if you have manually cloned Icepack in your CICE sandbox, then the submodule update is not appropriate.
 
-### Update fork master from Consortium master
+### Update fork main from Consortium main
 
-As noted [earlier in this document](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#updating-your-github-fork-master), if you want to update your master fork to recent changes in the CICE-Consortium master, you would pull from the consortium and push to your fork as follows
+As noted [earlier in this document](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#updating-your-github-fork-main), if you want to update your main fork to recent changes in the CICE-Consortium main, you would pull from the consortium and push to your fork as follows
 
-      git checkout master
+      git checkout main
       git remote add upstream https://github.com/CICE-Consortium/CICE
-      git pull upstream master      # pulls upstream repo master to local repo and sandbox
-      git push origin master        # pushes your local repo master to your fork
+      git pull upstream main      # pulls upstream repo main to local repo and sandbox
+      git push origin main        # pushes your local repo main to your fork
 
-### Update a branch from Consortium master
+### Update a branch from Consortium main
 
 A similar process can be used to update a branch.  However, on a branch, we recommend using rebase rather than pull.  Pull merges upstream and local changes based on time of commit.  Rebase updates the local repository by first "rebasing" the repository from the upstream source and then "replaying" your local commits on top of the rebase.  That means your local changes are always built on top of the base.  This would look like
 
       git checkout branchname
       git remote add upstream https://github.com/CICE-Consortium/CICE
-      git pull --rebase upstream master
+      git pull --rebase upstream main
       git push origin branchname
 
 The push works fine if it is just a fast-forward (consistent history) push.  If you have pushed the branch to your remote repository before the rebase, it probably won't be a fast-forward as the history of your local repository and the remote repository have diverged.  To overcome this, you'll have to do one of two things.  Either force the push and overwrite the history on your branch in your repo.  This is perfectly fine if nobody else is working in your branch.  That would look like
@@ -387,27 +387,27 @@ The push works fine if it is just a fast-forward (consistent history) push.  If 
 
 The force-with-lease (versus just force) checks whether you might overwrite non-local commits on your branch before forcing.  This prevents remote commits by others from being lost.  The other option is to switch to a new branch and pull changes from the old branch,
 
-      git checkout master
+      git checkout main
       git remote add upstream https://github.com/CICE-Consortium/CICE
-      git pull upstream master 
-      git push origin master 
+      git pull upstream main 
+      git push origin main 
       git branch newbranch
       git checkout newbranch
       git pull origin oldbranch
 
-Now you have a new branch based on the current Consortium master with changes from the old branch.
+Now you have a new branch based on the current Consortium main with changes from the old branch.
 
 Pull and rebase can result in conflicts.  If there are conflicts, they will be reported and you will have to fix them to continue.  With pull, you will have to resolve the conflicts and commit manually.  With rebase, you will have to resolve the conflicts and use git rebase --continue.  See the git documentation for more details about handling conflicts.  In summary, to rebase a branch with conflicts, do the following
 
       git clone https://github.com/username/CICE --recursive
       git checkout branchname
       git remote add upstream https://github.com/CICE-Consortium/CICE
-      git pull --rebase upstream master (or git fetch upstream master; git rebase upstream/master)
+      git pull --rebase upstream main (or git fetch upstream main; git rebase upstream/main)
       > hand edit conflicts
       git rebase --continue
       git push --force-with-least origin branchname
 
-Your branch will now be rebased to the current master and your pull request should update and reflect that.
+Your branch will now be rebased to the current main and your pull request should update and reflect that.
 
 
 ### Rejected pushes
@@ -435,7 +435,7 @@ This is useful in cases where you want to contribute to a remote repository but 
 
 ## PR Overview
 
-All modifications to the CICE-Consortium repositories will have to be done via a Pull Request (PR) from a fork.  These pull requests will be formally reviewed and tested before being accepted and pulled into the Consortium repository.  In general, the recommended process is to create a branch in a fork, develop and test, keep up to date with the CICE-Consortium master, document, and then when ready execute a pull request to the Consortium repository.
+All modifications to the CICE-Consortium repositories will have to be done via a Pull Request (PR) from a fork.  These pull requests will be formally reviewed and tested before being accepted and pulled into the Consortium repository.  In general, the recommended process is to create a branch in a fork, develop and test, keep up to date with the CICE-Consortium main, document, and then when ready execute a pull request to the Consortium repository.
 
 To execute a pull request, 
 * Login to your fork in github (i.e. https:// github.com/username)
@@ -447,21 +447,21 @@ To execute a pull request,
 * Add any relevant documentation in the template box and propose reviewers
 * Click on the “create pull request” box
 
-Once the reviewers are satisfied with the pull request, it will be [squashed-merged][squash] into the master branch.
-Any forward development at this point should happen in a new branch created from from the updated master.
+Once the reviewers are satisfied with the pull request, it will be [squashed-merged][squash] into the main branch.
+Any forward development at this point should happen in a new branch created from from the updated main.
 
 [squash]: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#squash-and-merge-your-pull-request-commits
 
 ## Refreshing your PR
 
-There are times where a PR is conflicting with the destination code, where the PR shows changes related to pulls from master, where the PR isn't running correctly, or where the PR just is not reviewable or readable for various reasons.  One option is to pull (or pull --rebase) the Consortium master to your branch.  Sometimes this creates problems for the PR.  Another option is to create a new branch and reissue the PR.  Lets assume the current branch is called feature.  These steps (or similar) should allow you to continue fairly quickly
+There are times where a PR is conflicting with the destination code, where the PR shows changes related to pulls from main, where the PR isn't running correctly, or where the PR just is not reviewable or readable for various reasons.  One option is to pull (or pull --rebase) the Consortium main to your branch.  Sometimes this creates problems for the PR.  Another option is to create a new branch and reissue the PR.  Lets assume the current branch is called feature.  These steps (or similar) should allow you to continue fairly quickly
 
      (delete pull request for feature branch)
      git clone https://github.com/user/cice cice.feature2
      cd cice.feature2
      git remote add upstream https://github.com/cice-consortium/cice
-     git pull upstream master
-     git push origin master
+     git pull upstream main
+     git push origin main
      git branch feature2
      git checkout feature2
      git pull origin feature
@@ -524,7 +524,7 @@ If all you want to do is change the Icepack version in CICE in the Consortium re
 
       git clone https://github.com/username/CICE cice.mybranch 
       cd cice.mybranch
-      (update to Consortium CICE master if needed)
+      (update to Consortium CICE main if needed)
       git branch mybranch
       git checkout mybranch
       git submodule update --init
@@ -561,11 +561,11 @@ You now have a copy of Icepack from your personal fork on a new branch in your C
 There are a number of different ways to handle development of Icepack and CICE concurrently.  What we strongly recommend is that you checkout CICE and Icepack from your fork and develop each within a single sandbox but as independent repositories.  Eventually, you'll do a PR for Icepack.  Once that is accepted, you can [update the submodule in CICE](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Update-Icepack-in-CICE) and create a CICE PR.  The basic steps are
 
 1.  clone CICE from user repository (fork)
-1.  update CICE repository master to Consortium version if needed
+1.  update CICE repository main to Consortium version if needed
 1.  create and checkout a CICE branch
 1.  remove/move Icepack
 1.  clone Icepack from user repository (fork)
-1.  update Icepack repository master to Consortium version if needed
+1.  update Icepack repository main to Consortium version if needed
 1.  create and checkout an Icepack branch
 1.  develop/commit/push Icepack changes to the Icepack remote repository on the Icepack branch.  Develop/commit/push CICE changes to CICE remote repository on the CICE branch.  **Do not update the Icepack submodule in CICE**
 1.  execute a PR for the Icepack branch to merge changes to the Consortium repository
@@ -576,13 +576,13 @@ By using this approach, the Icepack submodule in CICE is updated only as final s
 
       git clone https://github.com/username/CICE cice.mybranch --recursive
       cd cice.mybranch
-      (update to Consortium CICE master if needed)
+      (update to Consortium CICE main if needed)
       git branch mybranch
       git checkout mybranch
       mv icepack icepack.orig                              # put aside the original version of icepack
       git clone https://github.com/username/Icepack        # check out a new version of icepack from your fork and drop it into your icepack directory in your sandbox
       cd Icepack
-      (update to Consortium Icepack master if needed)
+      (update to Consortium Icepack main if needed)
       git branch icebranch
       git checkout icebranch
       (modify icepack and cice, test icepack and cice, add/commit/push icepack and cice, as separate repositories)
@@ -591,7 +591,7 @@ By using this approach, the Icepack submodule in CICE is updated only as final s
 
       cd cice.mybranch
       mv icepack icepack.new                               # put aside your working copy of icepack
-      git clone https://github.com/cice-consortium/icepack icepack      # check out the consortium icepack master
+      git clone https://github.com/cice-consortium/icepack icepack      # check out the consortium icepack main
       diff -r icepack icepack.new                          # just make sure it looks OK
       (test CICE)
       git add icepack
@@ -609,12 +609,12 @@ The Icepack submodule in CICE is generally going to point to the CICE-Consortium
 
       git clone https://github.com/username/CICE cice.mybranch --recursive
       cd cice.mybranch
-      (update to Consortium CICE master if needed)
+      (update to Consortium CICE main if needed)
       git branch mybranch
       git checkout mybranch   # work on CICE branch
       git config --file=.gitmodules -l
       git config --file=.gitmodules submodule.icepack.url https://github.com/username/Icepack.git  # change the repository
-      git config --file=.gitmodules submodule.icepack.branch master
+      git config --file=.gitmodules submodule.icepack.branch main
       git config --file=.gitmodules -l
       git submodule sync                          # this syncs to the new submodule.icepack.url repo
       git submodule update --init                 # this checks out the new repo
@@ -626,7 +626,7 @@ The Icepack submodule in CICE is generally going to point to the CICE-Consortium
       git commit -m "switch icepack to different repository and hash"
       git push origin mybranch
 
-Again, this should be avoided in most cases.  We recommend [developing CICE and Icepack concurrently](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Develop-CICE-and-Icepack-concurrently) and treating the two repositories independently until the Icepack submodule in CICE can be easily updated from a version on the Consortium master.
+Again, this should be avoided in most cases.  We recommend [developing CICE and Icepack concurrently](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Develop-CICE-and-Icepack-concurrently) and treating the two repositories independently until the Icepack submodule in CICE can be easily updated from a version on the Consortium main.
 
 ## Remove and Replace the Icepack Submodule
 
@@ -653,8 +653,8 @@ To summarize, a typical workflow for development on a branch would be
       git clone https://github.com/username/CICE cice.mybranch --recursive
       cd cice.mybranch
       git remote add upstream https://github.com/cice-consortium/CICE
-      git pull upstream master
-      git push origin master
+      git pull upstream main
+      git push origin main
       git submodule update
       git branch mybranch
       git checkout mybranch
@@ -666,9 +666,9 @@ To summarize, a typical workflow for development on a branch would be
          (develop and test)
       git add file4
       git commit -m "updated something again"
-      git pull --rebase upstream master
+      git pull --rebase upstream main
          (test)
-      git commit -m "rebase to master"
+      git commit -m "rebase to main"
       git push origin mybranch
       (create the Pull Request)
 
@@ -693,9 +693,9 @@ If the submodule is problematic, just checkout a new copy of Icepack, continue t
 
 ## Problems with Pull Requests
 
-Sometimes a pull request will have conflicts with the current master.  Those conflicts will need to be resolved before the pull request can be executed.  In those cases, the development branch should be updated to any changes from the Consortium Master.  That process is documented in the section related to [updating a branch from the Consortium master](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#update-a-branch-from-consortium-master)
+Sometimes a pull request will have conflicts with the current main.  Those conflicts will need to be resolved before the pull request can be executed.  In those cases, the development branch should be updated to any changes from the Consortium Main.  That process is documented in the section related to [updating a branch from the Consortium main](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#update-a-branch-from-consortium-main)
 
-Sometimes a pull request will reflect more than just the changes you've committed.  That can occur when the history of the branch and the history of the master become intertwined.  Git creates differences by looking at the git history, not at the code differences.  There are a few ways to correct this.  The method we recommend is to create a new branch off the current master, pull the changes from the prior branch to the new branch, then issue a new PR.  These steps are documented in the section on how to [refresh your PR](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#refreshing-your-pr)
+Sometimes a pull request will reflect more than just the changes you've committed.  That can occur when the history of the branch and the history of the main become intertwined.  Git creates differences by looking at the git history, not at the code differences.  There are a few ways to correct this.  The method we recommend is to create a new branch off the current main, pull the changes from the prior branch to the new branch, then issue a new PR.  These steps are documented in the section on how to [refresh your PR](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide#refreshing-your-pr)
 
 Finally, if there are problems or questions with a PR, a discussion will probably occur thru the conversation and review features in the PR and help can be provided thru that feature.
 
@@ -768,8 +768,8 @@ Remote summarizes the remote repositories setup locally.
 
 # Appendix B: Best Practices
 * Create a fresh clone and branch for each batch of changes that will be submitted in separate PRs, if a previous PR might not be executed before work begins on the next one.
-* Keep your fork master up to date with the Consortium, don't commit local changes to your fork master, and rebase your branches from the main Consortium repositories periodically. 
-* Always develop on a branch, then create a PR to merge to the consortium master.
+* Keep your fork main up to date with the Consortium, don't commit local changes to your fork main, and rebase your branches from the main Consortium repositories periodically. 
+* Always develop on a branch, then create a PR to merge to the consortium main.
 * Use “git status” often.
 * Use “git remote -v” often.
 * Always commit with a reasonably detailed and clear commit message.
@@ -784,7 +784,7 @@ _Clone_ - When you copy a github repository into a local sandbox
 _Fetch_ - When you update your local repository from an external repository    
 _Fork_ - When you copy a repository within github from one github project to another    
 _Hash_ - Particular version in git defined by a string of random characters generated by git    
-_Master_ - The main or trunk branch in a github repository    
+_Main_ - The base trunk branch in a github repository    
 _Merge_ - Merging changes from your local repository to your sandbox    
 _Pull_ - When you copy changes out of an external repository to your local repository and merge those changes into your local sandbox.  This is a combination of fetch and merge    
 _Pull Request_ - A github operation to request an update to an upstream repository (aka PR)    

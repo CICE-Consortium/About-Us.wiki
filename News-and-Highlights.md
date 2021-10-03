@@ -55,7 +55,7 @@ Updated code releases can be found at the [CICE Release Table](https://github.co
 *Update*
 A one-day user's workshop and 2-day tutorial was held at NCAR's Mesa Lab in Boulder, Colorado. Workshop presentations and tutorial materials have been posted on the [event website](http://www.cesm.ucar.edu/events/2020/cice-icepack/).
 
-A one-page summary of the event is available at the link above or in the [Consortium reports](https://github.com/CICE-Consortium/About-Us/tree/master/reports).
+A one-page summary of the event is available at the link above or in the [Consortium reports](https://github.com/CICE-Consortium/About-Us/tree/main/reports).
 
 ***
 

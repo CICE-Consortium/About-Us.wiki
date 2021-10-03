@@ -2,7 +2,7 @@
 ***
 
 ### About the Consortium
-* [Overview](https://github.com/CICE-Consortium/About-Us/blob/master/README.md)
+* [Overview](https://github.com/CICE-Consortium/About-Us/blob/main/README.md)
 * [History](https://github.com/CICE-Consortium/About-Us/wiki/History)
 * [Organization and Governance](https://github.com/CICE-Consortium/About-Us/wiki/Organization-and-Governance)  
 * [News and Highlights](https://github.com/CICE-Consortium/About-Us/wiki/News-and-Highlights)
@@ -27,7 +27,7 @@
 * [CICE Input Data](https://github.com/CICE-Consortium/CICE/wiki/CICE-Input-Data)   
 * [CICE Github Repository](https://github.com/CICE-Consortium/CICE)
 * [CICE Recent Changes](https://github.com/CICE-Consortium/CICE/wiki/CICE-Recent-Changes) since the last release
-* CICE Latest Documentation [(html)](http://cice-consortium-cice.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-cice/master/cice-consortium-cice.pdf) including quick start, science guide, user guide, developer guide, porting information, and more.
+* CICE Latest Documentation [(html)](http://cice-consortium-cice.readthedocs.io/en/main/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-cice/main/cice-consortium-cice.pdf) including quick start, science guide, user guide, developer guide, porting information, and more.
 * [CICE Version 5 and Prior](https://github.com/CICE-Consortium/CICE-svn-trunk)
 * [**CICE Deprecated Code Features**](https://github.com/CICE-Consortium/CICE/wiki/Deprecated-Code-Features) for a list of features in V6 and later that are scheduled for removal from the code and will no longer be supported.  
 
@@ -38,7 +38,7 @@
 * [Icepack Input Data](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Input-Data)
 * [Icepack Github Repository](https://github.com/CICE-Consortium/Icepack)
 * [Icepack Recent Changes](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Recent-Changes) since the last release
-* Icepack Latest Documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/master/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/master/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
+* Icepack Latest Documentation [(html)](http://cice-consortium-icepack.readthedocs.io/en/main/) [(pdf)](https://media.readthedocs.org/pdf/cice-consortium-icepack/main/cice-consortium-icepack.pdf) including quick start, science guide, user guide, developer guide, porting information, use of Icepack in other models, and more.
 
 ***
 
