@@ -1,7 +1,11 @@
 ***
+<img src="https://github.com/CICE-Consortium/About-Us/wiki/images/RD100_2021_Gold_Logo.png" width="100" title="RD100Gold">
+<img src="https://github.com/CICE-Consortium/About-Us/wiki/images/RD100_2021_Winner_Logo.png" width="100" title="RD100Winner">
 
 ### **CICE Consortium recognition by _R&D World_**   -   *October 2021*   
 the CICE Consortium earned a spot in R&D World’s top 100 R&D innovation awards for 2021.  In addition, the Consortium also won the Gold Medal for Corporate Social Responsibility.  Notably, this award was not just for the CICE sea ice code, but for the Consortium as an organization that fosters collaboration to enhance our software and modeling capabilities. 
+
+[Further information and a complete list of winners](https://www.rdworldonline.com/2021-rd-100-award-winners/ )
 
 ***
 
