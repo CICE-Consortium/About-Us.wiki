@@ -29,9 +29,9 @@ DOE Los Alamos National Laboratory
 DMI Danish Meteorological Institute  
 DoD Naval Research Laboratory, Stennis Space Center  
 ECCC Environment and Climate Change Canada  
-IOPAN Institute of Oceanology, Polish Academy of Sciences
-NOAA Geophysical Fluid Dynamics Laboratory  
-NOAA National Weather Service  
+IOPAN Institute of Oceanology, Polish Academy of Sciences    
+NASA National Aeronautics and Space Administration    
+NOAA National Weather Service & Oceanic and Atmospheric Research      
 NSF National Center for Atmospheric Research
 
 CICE developers who are not affiliated with Consortium Members will be able to access the code and contribute their developments for use by the community, via the Consortium's procedures and with help from Consortium Members. The role of the Consortium is not to develop the model, but to aid the community in its development of the code. Consortium Members may also develop the code under non-Consortium funding streams.
