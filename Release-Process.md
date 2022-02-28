@@ -1,4 +1,4 @@
-**Overview of Release Process**
+#### **Overview of Release Process**
 
 * Determine type of release, minor or major
 * Create release project at https://github.com/CICE-Consortium/CICE/projects and create list of potential release issues/tasks/PRs
@@ -78,7 +78,7 @@
 - [ ] Send out release email s if needed
 
 -----------------------------------------
-**Template for zenodo software record** 
+#### **Template for zenodo software record** 
 
 When a release is tagged, GitHub sends the information to zenodo, which assigns a DOI and creates a draft page for the release.  The draft must be edited for correctness.  The record will not appear on the CICE-Consortium community page until it has been edited. To find it, log in to [zenodo.org](https://zenodo.org) and click on 'Upload'. 
 
