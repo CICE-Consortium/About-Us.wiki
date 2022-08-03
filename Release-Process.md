@@ -21,6 +21,7 @@
 **Detailed Template for CICE release**  (Icepack uses the same process)
 
 - [ ] Verify submodules are up to date, create a PR if not
+- [ ] Run Icepack interface documentation update, ./icepack.setup --docintfc
 - [ ] Update version/release number
   * run "cice.setup --version", then "cice.setup --setvers 6.0.2", then confirm with "cice.setup --version"
   * commit and create a PR
