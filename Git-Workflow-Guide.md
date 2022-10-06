@@ -177,9 +177,9 @@ In general, your forks are public, anyone can read, but nobody can write.  You c
 
 To create the initial sandbox, use git clone.
 
-      git clone https://github.com/username/CICE --recursive
+      git clone https://github.com/username/CICE --recurse-submodules
 
---recursive populates all submodules, which is useful for CICE since Icepack is a submodule.  If you forget to use --recursive then
+--recurse-submodules populates all submodules, which is useful for CICE since Icepack is a submodule.  If you forget to use --recurse-submodules then
 
       git clone https://github.com/username/CICE
       cd CICE
@@ -187,7 +187,7 @@ To create the initial sandbox, use git clone.
 
 When you clone, your sandbox will be set to the head of the main branch.  You can also specify a local directory name with git clone 
 
-      git clone https://github.com/username/CICE --recursive CICE.mysandbox
+      git clone https://github.com/username/CICE --recurse-submodules CICE.mysandbox
 
 Verify with git status and git remote -v
 
@@ -221,7 +221,7 @@ To see which branches exist, in a sandbox,
 
 You can also checkout a branch directly with clone using the -b option from any github location,
 
-      git clone -b branchname https://github.com/username/CICE --recursive
+      git clone -b branchname https://github.com/username/CICE --recurse-submodules
 
 To create a new branch, initialize your sandbox to the version you want to branch from and type,
 
@@ -399,7 +399,7 @@ Now you have a new branch based on the current Consortium main with changes from
 
 Pull and rebase can result in conflicts.  If there are conflicts, they will be reported and you will have to fix them to continue.  With pull, you will have to resolve the conflicts and commit manually.  With rebase, you will have to resolve the conflicts and use git rebase --continue.  See the git documentation for more details about handling conflicts.  In summary, to rebase a branch with conflicts, do the following
 
-      git clone https://github.com/username/CICE --recursive
+      git clone https://github.com/username/CICE --recurse-submodules
       git checkout branchname
       git remote add upstream https://github.com/CICE-Consortium/CICE
       git pull --rebase upstream main (or git fetch upstream main; git rebase upstream/main)
@@ -491,7 +491,7 @@ Here are some reading materials, in increasing level of complexity, about submod
 
 Icepack is a submodule of CICE.  Submodules are pointers to specific versions in an external repository.  Working with Icepack in CICE is like working with a repository in a repository.  When Icepack is cloned by CICE as a submodule, a specific version of Icepack will be downloaded.  Without going into too much detail, Icepack will in a detached HEAD state which means it is a fixed version and cannot be modified easily.  
 
-      git clone https://github.com/username/cice --recursive
+      git clone https://github.com/username/cice --recurse-submodules
       cd cice/icepack
       git remote -v
          origin    https://github.com/CICE-Consortium/Icepack (fetch)
@@ -546,7 +546,7 @@ This is the standard procedure for updating the Icepack submodule in CICE.
 
 When you checkout CICE, a specific version of Icepack will also be cloned.  This version is not ready for modifications, and it can be convenient to develop Icepack changes from a CICE sandbox to facilitate testing within CICE.  You can clone a working version of Icepack to sit within CICE easily as follows,
 
-      git clone https://github.com/username/CICE --recursive CICE.icepack.feature   # checkout CICE
+      git clone https://github.com/username/CICE --recurse-submodules CICE.icepack.feature   # checkout CICE
       cd CICE.icepack.feature
       mv Icepack Icepack.00                            # move the default Icepack
       git clone https://github.com/username/Icepack    # clone Icepack separately
@@ -574,7 +574,7 @@ There are a number of different ways to handle development of Icepack and CICE c
 
 By using this approach, the Icepack submodule in CICE is updated only as final step using an existing version of Icepack from the Consortium repository.  The above steps would look like
 
-      git clone https://github.com/username/CICE cice.mybranch --recursive
+      git clone https://github.com/username/CICE cice.mybranch --recurse-submodules
       cd cice.mybranch
       (update to Consortium CICE main if needed)
       git branch mybranch
@@ -607,7 +607,7 @@ Two things define a specific version of a submodule, the repository of the submo
 
 The Icepack submodule in CICE is generally going to point to the CICE-Consortium Repository.  The [update Icepack in CICE section](https://github.com/CICE-Consortium/About-Us/wiki/Git-Workflow-Guide/#Update-Icepack-in-CICE) documents how to update the Icepack submodule version (hash) in CICE.  This section will document how to change the submodule repository.  If you follow the recommended workflow, **you should NEVER do this**.  But for completeness, we include it in the documentation.  To update the submodule repository, you will execute some git config commands,
 
-      git clone https://github.com/username/CICE cice.mybranch --recursive
+      git clone https://github.com/username/CICE cice.mybranch --recurse-submodules
       cd cice.mybranch
       (update to Consortium CICE main if needed)
       git branch mybranch
@@ -650,7 +650,7 @@ This is not something you should normally do, but it's another way to change the
 
 To summarize, a typical workflow for development on a branch would be
 
-      git clone https://github.com/username/CICE cice.mybranch --recursive
+      git clone https://github.com/username/CICE cice.mybranch --recurse-submodules
       cd cice.mybranch
       git remote add upstream https://github.com/cice-consortium/CICE
       git pull upstream main
