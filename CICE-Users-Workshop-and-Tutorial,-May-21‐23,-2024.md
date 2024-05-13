@@ -12,6 +12,11 @@ Hilton Santa Fe Historic Plaza
 ## Agenda
 Time | Session | Presentation title | Link | 
 ----|:---:|:---:|:---:|
-| **main** | |  | [pdf](https://media.readthedocs.org/pdf/cice-consortium-cice/main/cice-consortium-cice.pdf)  | 
-
+| 9:00 - 9:30 | Welcome, Introductions, Workshop Goals |  | [pdf](https://media.readthedocs.org/pdf/cice-consortium-cice/main/cice-consortium-cice.pdf)  | 
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
