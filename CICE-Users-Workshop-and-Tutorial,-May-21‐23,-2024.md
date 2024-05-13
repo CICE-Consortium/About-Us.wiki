@@ -3,20 +3,110 @@ Hilton Santa Fe Historic Plaza
 100 Sandoval Street, Santa Fe, NM 87501    
 [www.hiltonsantafe.com](https://www.hilton.com/en/hotels/sfehihf-hilton-santa-fe-historic-plaza/?SEO_id=GMB-AMER-HH-SFEHIHF&y_source=1_MTIyMDc1OS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D)
 
-## Video teleconferencing
+[Explore Downtown Santa Fe]()
+
+## Video teleconference information
 
 
 ## Conference room wifi
 
 
 ## Agenda
-Time | Session | Presentation title | Link | 
-----|:---:|:---:|:---:|
-| 9:00 - 9:30 | Welcome, Introductions, Workshop Goals |  | [pdf](https://media.readthedocs.org/pdf/cice-consortium-cice/main/cice-consortium-cice.pdf)  | 
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+### Day 1: May 21, 2024
+| Time | Session | Speaker | Presentation title or topic | Link | 
+|------|----|----|----|----|
+|| **Introduction** ||||
+| 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals ||
+| 0930-1030 || Elizabeth Hunke <br/>Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [pdf]() |
+| 1030-1100 | Break ||||
+||||||
+|| **Wave-Ice Interactions** ||||
+| 1100-1105 |_Deeper Dive_| Elizabeth Hunke | Ice Thickness and Floe Size Distribution||
+| 1105-1135 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements ||
+||| Lettie Roach | Wave-ice modeling in CICE/Icepack ||
+| 1135-1205 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone ||
+||| Mark Orzech | Wave-ice boundary layer in marginal ice zone ||
+||| Vincent Denarié | Modeling the granular MIZ ||
+||| Cecilia Bitz | Modeling how sea ice influences waves / attenuation ||
+||| Erin Thomas | Wave-ice coupling in E3SM ||
+||| Nick Szapiro | Wave-ice coupling in NOAA UFS ||
+| 1205-1230 | _Discussion_ || _What is the state of the art in models and observations?_ ||
+||||||
+| 1230-1400 | Lunch ||||
+||||||
+||**Atmosphere-Ocean-Ice Interactions** ||||
+| 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation ||
+| 1410-1440 |_Featured Talks_| Melinda Webster | Frozen fusion: uniting sea ice observational and modeling perspectives ||
+||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models ||
+|1440-1510 | _Flash Talks_ | Juan Tolento | Radiation ||
+||| Mansi Joshi | Thermo ice growth using Icepack model in the Weddell Sea ||
+||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales ||
+||| Olivia Doty | Freshwater ice in large lakes ||
+||| Bin Zhao | NASA's coupling approach ||
+||| Alice DuVivier | CESM's approach ||
+|1510-1540| _Discussion_ || _What matters when, and why?_  ||
+|1540-1600| Break ||||
+||||||
+| 1600-1700 | **Roundtable** ||||
+| 1600-1605 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective ||
+| 1605-1610 | _Flash Talk_ | Till Rasmussen | 1D EVP ||
+| 1610-1700 | _Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
+||||||
+|1800- | Dinner |||[Casa Chimayo](https://www.casachimayosantafe.com/)|
+||||||
+
+
+### Day 2: May 22, 2024
+| Time | Session | Speaker | Presentation title or topic | Link | 
+|------|----|----|----|----|
+| 0900-0915 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
+| 0915-1200 |**Data Integration and Assimilation**||||
+| 0915-0920 | _Deeper Dive_| Elizabeth Hunke | Prognostic variables in Icepack and CICE ||
+| 0920-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
+||| Dave Bailey | Melt ponds ||
+||| Chris Horvat | Sea Ice Physics, Under-Ice Ecology, Remote Sensing ||
+||| Chris Riedel | Sea Ice Data Assimilation with DART ||
+||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
+||| Neil Barton | Recent UFS testing results with updates in sea ice ||
+| 1010-1030 | Break ||||
+| 1030-1200 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
+||||||
+| 1200-1330 | Lunch ||||
+||||||
+| 1330-1500 | **Community Advances in <br/>CICE/Icepack Modeling I** ||||
+| 1330-1340 | _Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics ||
+| 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack ||
+| 1355-1410 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
+||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations ||
+||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity ||
+| 1410-1425 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows ||
+| 1425-1500 | Break ||||
+| 1500-1600 | _Discussion_ || _What is needed for the CICE/Icepack modeling community to meet its goals?_ ||
+||||||
+| 1600-1700 | _Tutorial Prep_ ||||
+||||||
+
+
+### Day 3: May 23, 2024
+| Time | Session | Speaker | Presentation title or topic | Link | 
+|------|----|----|----|----|
+| 0900-1000 | **Community Advances in <br/>CICE/Icepack Modeling II** ||||
+| 0900-0910 |_Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics ||
+| 0910-0925 |_Featured Talk_| Maddie Smith | New Tracers in Icepack ||
+||||||
+|| **Tutorial** | Dave Bailey and <br/>the Consortium team |||
+| 0925-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
+| 0945-1000 | Break ||||
+| 1000-1200 | _Tutorial_ ||||
+| 1200-1330 | Lunch ||||||
+| 1330-1500 | _Tutorial_ ||||
+||||||
+| 1500-1600 | _Discussion, Q&A_ ||||
+||||||
+
+
+
+
+
+
 
