@@ -9,6 +9,14 @@ Hilton Santa Fe Historic Plaza
 
 ## Video teleconference information
 
+Microsoft Teams [Need help?](https://aka.ms/JoinTeamsMeeting?omkt=en-US)     
+[Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGNjZjRkZTgtODJmMS00YTlkLTljNTktMWNmMmNhZmU3MDFk%40thread.v2/0?context=%7b%22Tid%22%3a%225216f00a-5b2e-4784-b2d3-ed19b748fd60%22%2c%22Oid%22%3a%226b094f23-92e4-44f6-8d80-801095846824%22%7d)     
+Meeting ID: 219 444 803 253     
+Passcode: JsVHaT     
+Dial in by phone     
+[+1 575-323-9652,,794820724#](tel:+15753239652,,794820724#) United States, Las Cruces     
+[Find a local number](https://dialin.teams.microsoft.com/729dbcdc-4739-4781-a749-3e4d45b78024?id=794820724)     
+Phone conference ID: 794 820 724#
 
 ## Conference room wifi
 
@@ -85,7 +93,7 @@ Hilton Santa Fe Historic Plaza
 | 1425-1500 | Break ||||
 | 1500-1600 | _Discussion_ || _What is needed for the CICE/Icepack modeling community to meet its goals?_ ||
 ||||||
-| 1600-1700 | _Tutorial Prep_ ||||
+| 1600-1700 | _Tutorial Prep_ ||| [readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
 ||||||
 
 
@@ -99,9 +107,9 @@ Hilton Santa Fe Historic Plaza
 || **Tutorial** | Dave Bailey and <br/>the Consortium team |||
 | 0925-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
 | 0945-1000 | Break ||||
-| 1000-1200 | _Tutorial_ ||||
+| 1000-1200 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
 | 1200-1330 | Lunch ||||||
-| 1330-1500 | _Tutorial_ ||||
+| 1330-1500 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
 ||||||
 | 1500-1600 | _Discussion, Q&A_ ||||
 ||||||
