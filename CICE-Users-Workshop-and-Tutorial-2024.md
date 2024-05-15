@@ -37,16 +37,16 @@ Promo Code: **SFEHI2023**
 | 1030-1100 | Break || _Coffee, tea, pastries, fruit_ ||
 ||||||
 || **Wave-Ice Interactions** |Chair: <br/>Till Rasmussen|||
-| 1100-1105 |_Deeper Dive_| Elizabeth Hunke | Ice Thickness and Floe Size Distribution||
-| 1105-1135 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements ||
+| 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution||
+| 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements ||
 ||| Lettie Roach | Wave-ice modeling in CICE/Icepack ||
-| 1135-1205 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone ||
+| 1140-1210 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone ||
 ||| Mark Orzech | Wave-ice boundary layer in marginal ice zone ||
 ||| Vincent Denarié | Modeling the granular MIZ ||
 ||| Cecilia Bitz | Modeling how sea ice influences waves / attenuation ||
 ||| Erin Thomas | Wave-ice coupling in E3SM ||
 ||| Nick Szapiro | Wave-ice coupling in NOAA UFS ||
-| 1205-1230 | _Discussion_ || _What is the state of the art in models and observations?_ ||
+| 1210-1230 | _Discussion_ || _What is the state of the art in models and observations?_ ||
 ||||||
 | 1230-1400 | Lunch || _On your own_||
 ||||||
@@ -64,9 +64,9 @@ Promo Code: **SFEHI2023**
 |1540-1600| Break ||||
 ||||||
 || **Roundtable** |Chair: <br/>Elizabeth Hunke|||
-| 1600-1605 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective ||
-| 1605-1610 | _Flash Talk_ | Till Rasmussen | 1D EVP ||
-| 1610-1700 | _Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
+| 1600-1610 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective ||
+| 1610-1615 | _Flash Talk_ | Till Rasmussen | 1D EVP ||
+| 1615-1700 | _Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
 ||||||
 |1800- | Dinner | [Sign up](https://docs.google.com/spreadsheets/d/153SmTju-38VNHayR_gFAcPBkrVrrEi1tOMBrZ7YNZBQ/edit?usp=sharing) ||[Casa Chimayo](https://www.casachimayosantafe.com/)|
 ||||||
@@ -77,7 +77,7 @@ Promo Code: **SFEHI2023**
 |------|----|----|----|----|
 | 0915-0930 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
 ||**Data Integration and Assimilation**|Chair: <br/>Erin Thomas|||
-| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Prognostic variables in Icepack and CICE ||
+| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
 | 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
 ||| Dave Bailey | Melt ponds ||
 ||| Chris Horvat | Sea Ice Physics, Under-Ice Ecology, Remote Sensing ||
@@ -108,11 +108,11 @@ Promo Code: **SFEHI2023**
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
 || **Community Advances in <br/>CICE/Icepack Modeling II** |Chair: <br/>Rick Allard|||
-| 0900-0910 |_Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics ||
-| 0910-0925 |_Featured Talk_| Maddie Smith | New Tracers in Icepack ||
+| 0900-0915 |_Deeper Dive_| Elizabeth Hunke | Tracer Infrastructure ||
+| 0915-0930 |_Featured Talk_| Maddie Smith | New Tracers in Icepack ||
 ||||||
 || **Tutorial** | Dave Bailey and <br/>the Consortium team |||
-| 0925-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
+| 0930-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
 | 0945-1000 | Break ||||
 | 1000-1200 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
 | 1200-1330 | Working Lunch || _Chicken and Vegetarian entrees, salad and sides_ ||
