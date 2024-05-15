@@ -64,7 +64,7 @@ Phone conference ID: 794 820 724#
 | 1605-1610 | _Flash Talk_ | Till Rasmussen | 1D EVP ||
 | 1610-1700 | _Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
 ||||||
-|1800- | Dinner |||[Casa Chimayo](https://www.casachimayosantafe.com/)|
+|1800- | Dinner | [Sign up](https://docs.google.com/spreadsheets/d/153SmTju-38VNHayR_gFAcPBkrVrrEi1tOMBrZ7YNZBQ/edit?usp=sharing) ||[Casa Chimayo](https://www.casachimayosantafe.com/)|
 ||||||
 
 
