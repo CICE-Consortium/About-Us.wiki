@@ -22,6 +22,10 @@ Phone conference ID: 794 820 724#
 
 ## Conference room wifi
 
+Network Name: **Hilton Honors**     
+When the splash page comes up, at the bottom under guest name and room number will be an underlined option stating "I have a promotional code" - click that link.     
+Hit agree to term and conditions.     
+Promo Code: **SFEHI2023**
 
 ## Agenda
 ### Day 1: May 21, 2024
