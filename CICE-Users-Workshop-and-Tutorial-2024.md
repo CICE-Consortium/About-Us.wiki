@@ -5,6 +5,8 @@ Hilton Santa Fe Historic Plaza
 100 Sandoval Street, Santa Fe, NM 87501    
 [www.hiltonsantafe.com](https://www.hilton.com/en/hotels/sfehihf-hilton-santa-fe-historic-plaza/?SEO_id=GMB-AMER-HH-SFEHIHF&y_source=1_MTIyMDc1OS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D)
 
+All sessions will be held in Ballrooms A & B
+
 [Explore Downtown Santa Fe]()
 
 ## Video teleconference information
@@ -28,7 +30,7 @@ Phone conference ID: 794 820 724#
 || **Introduction** ||||
 | 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals ||
 | 0930-1030 || Elizabeth Hunke <br/>Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [pdf]() |
-| 1030-1100 | Break ||||
+| 1030-1100 | Break || _Coffee, tea, pastries, fruit_ ||
 ||||||
 || **Wave-Ice Interactions** ||||
 | 1100-1105 |_Deeper Dive_| Elizabeth Hunke | Ice Thickness and Floe Size Distribution||
@@ -42,7 +44,7 @@ Phone conference ID: 794 820 724#
 ||| Nick Szapiro | Wave-ice coupling in NOAA UFS ||
 | 1205-1230 | _Discussion_ || _What is the state of the art in models and observations?_ ||
 ||||||
-| 1230-1400 | Lunch ||||
+| 1230-1400 | Lunch || _On your own_||
 ||||||
 ||**Atmosphere-Ocean-Ice Interactions** ||||
 | 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation ||
@@ -69,19 +71,20 @@ Phone conference ID: 794 820 724#
 ### Day 2: May 22, 2024
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
-| 0900-0915 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
-| 0915-1200 |**Data Integration and Assimilation**||||
-| 0915-0920 | _Deeper Dive_| Elizabeth Hunke | Prognostic variables in Icepack and CICE ||
-| 0920-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
+| 0915-0930 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
+| 0930-1200 |**Data Integration and Assimilation**||||
+| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Prognostic variables in Icepack and CICE ||
+| 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
 ||| Dave Bailey | Melt ponds ||
 ||| Chris Horvat | Sea Ice Physics, Under-Ice Ecology, Remote Sensing ||
+||| Ben Reeder | Sea ice property inference using cryophones ||
 ||| Chris Riedel | Sea Ice Data Assimilation with DART ||
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
 ||| Neil Barton | Recent UFS testing results with updates in sea ice ||
-| 1010-1030 | Break ||||
+| 1010-1030 | Break || _Coffee, tea, pastries, fruit_ ||
 | 1030-1200 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
 ||||||
-| 1200-1330 | Lunch ||||
+| 1200-1330 | Lunch || _On your own_ ||
 ||||||
 | 1330-1500 | **Community Advances in <br/>CICE/Icepack Modeling I** ||||
 | 1330-1340 | _Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics ||
@@ -108,7 +111,7 @@ Phone conference ID: 794 820 724#
 | 0925-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
 | 0945-1000 | Break ||||
 | 1000-1200 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
-| 1200-1330 | Lunch ||||||
+| 1200-1330 | Working Lunch || _Chicken and Vegetarian entrees, salad and sides_ ||
 | 1330-1500 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
 ||||||
 | 1500-1600 | _Discussion, Q&A_ ||||
