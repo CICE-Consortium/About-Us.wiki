@@ -34,7 +34,7 @@ Promo Code: **SFEHI2023**
 || **Introduction** |Chair: <br/>Elizabeth Hunke|||
 | 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals ||
 | 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [pdf]() |
-| 1030-1100 | Break || _Coffee, tea, pastries, fruit_ ||
+| 1030-1100 | Break || _Coffee, tea, pastries_ ||
 ||||||
 || **Wave-Ice Interactions** |Chair: <br/>Till Rasmussen|||
 | 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution||
@@ -85,7 +85,7 @@ Promo Code: **SFEHI2023**
 ||| Chris Riedel | Sea Ice Data Assimilation with DART ||
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
 ||| Neil Barton | Recent UFS testing results with updates in sea ice ||
-| 1010-1030 | Break || _Coffee, tea, pastries, fruit_ ||
+| 1010-1030 | Break || _Coffee, tea, pastries_ ||
 | 1030-1200 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
 ||||||
 | 1200-1330 | Lunch || _On your own_ ||
@@ -113,7 +113,7 @@ Promo Code: **SFEHI2023**
 ||||||
 || **Tutorial** | Dave Bailey and <br/>the Consortium team |||
 | 0930-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
-| 0945-1000 | Break ||||
+| 0945-1000 | Break || _Coffee, tea, pastries_ ||
 | 1000-1200 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
 | 1200-1330 | Working Lunch || _Chicken and Vegetarian entrees, salad and sides_ ||
 | 1330-1500 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
