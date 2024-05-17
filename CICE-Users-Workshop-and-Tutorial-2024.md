@@ -79,7 +79,7 @@ Promo Code: **SFEHI2023**
 | 0925-0930 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
 | 0930-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
 ||| Dave Bailey | Melt ponds ||
-||| Chris Horvat | Sea Ice Physics, Under-Ice Ecology, Remote Sensing ||
+||| Chris Horvat | A CICE-based DEM in a process model CESM ||
 ||| Ben Reeder | Sea ice property inference using cryophones ||
 ||| Chris Riedel | Sea Ice Data Assimilation with DART ||
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
