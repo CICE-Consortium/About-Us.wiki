@@ -74,12 +74,11 @@ Promo Code: **SFEHI2023**
 ### Day 2: May 22, 2024
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
-| 0915-0925 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
+| 0915-0930 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
 ||**Data Integration and Assimilation**|Chair: <br/>Erin Thomas|||
-| 0925-0930 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
-| 0930-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
+| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
+| 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
 ||| Dave Bailey | Melt ponds ||
-||| Chris Horvat | A CICE-based DEM in a process model CESM ||
 ||| Ben Reeder | Sea ice property inference using cryophones ||
 ||| Chris Riedel | Sea Ice Data Assimilation with DART ||
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
@@ -95,11 +94,12 @@ Promo Code: **SFEHI2023**
 || **Community Advances in <br/>CICE/Icepack Modeling I** |Chair: <br/>Rick Allard|||
 | 1330-1340 | _Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics ||
 | 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack ||
-| 1355-1410 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
+| 1355-1415 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
 ||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations ||
 ||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity ||
-| 1410-1425 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows ||
-| 1425-1500 | Break ||||
+||| Chris Horvat | A CICE-based DEM in a process model CESM ||
+| 1415-1430 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows ||
+| 1430-1500 | Break ||||
 | 1500-1600 | _Discussion_ |Chair: <br/>Tony Craig| _What is needed for the CICE/Icepack modeling community to meet its goals?_ ||
 ||||||
 | 1600-1700 | _Tutorial Prep_ |Chair: <br/>Dave Bailey| _as needed or time allows_| [readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
