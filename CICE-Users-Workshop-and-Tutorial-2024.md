@@ -58,7 +58,7 @@ Promo Code: **SFEHI2023**
 ||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales ||
 ||| Olivia Doty | Freshwater ice in large lakes ||
 ||| Bin Zhao | NASA's coupling approach ||
-||| Alice DuVivier | CESM's approach ||
+||| Alice DuVivier | Investigating coupled processes with CESM ||
 |1510-1540| _Discussion_ || _What matters when, and why?_  ||
 |1540-1600| Break ||||
 ||||||
