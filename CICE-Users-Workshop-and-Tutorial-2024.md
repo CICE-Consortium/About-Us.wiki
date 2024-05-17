@@ -7,7 +7,6 @@ Hilton Santa Fe Historic Plaza
 
 All sessions will be held in Ballrooms A & B
 
-[Explore Downtown Santa Fe]()
 
 ## Video teleconference information
 
