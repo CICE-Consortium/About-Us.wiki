@@ -74,16 +74,17 @@ Promo Code: **SFEHI2023**
 ### Day 2: May 22, 2024
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
-| 0915-0930 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
+| 0915-0925 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
 ||**Data Integration and Assimilation**|Chair: <br/>Erin Thomas|||
-| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
-| 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
+| 0925-0930 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
+| 0930-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
 ||| Dave Bailey | Melt ponds ||
 ||| Chris Horvat | Sea Ice Physics, Under-Ice Ecology, Remote Sensing ||
 ||| Ben Reeder | Sea ice property inference using cryophones ||
 ||| Chris Riedel | Sea Ice Data Assimilation with DART ||
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
 ||| Neil Barton | Recent UFS testing results with updates in sea ice ||
+||| Alek Petty | Using CICE to inform future sea ice observation needs ||
 | 1010-1030 | Break || _Coffee, tea, pastries_ ||
 | 1030-1200 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
 ||||||
