@@ -86,7 +86,9 @@ Promo Code: **SFEHI2023**
 ||| Neil Barton | Recent UFS testing results with updates in sea ice ||
 ||| Alek Petty | Using CICE to inform future sea ice observation needs ||
 | 1010-1030 | Break || _Coffee, tea, pastries_ ||
-| 1030-1200 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
+| 1030-1145 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
+| 1145-1200|Future workshops|Alice DuVivier <br/>Melinda Webster|Sikumiut Field School||
+|||Till Rasmussen|International Ice Charting Working Group||
 ||||||
 | 1200-1330 | Lunch || _On your own_ ||
 ||||||
