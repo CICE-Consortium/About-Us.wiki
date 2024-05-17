@@ -53,7 +53,7 @@ Promo Code: **SFEHI2023**
 | 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation ||
 | 1410-1440 |_Featured Talks_| Melinda Webster | Frozen fusion: uniting sea ice observational and modeling perspectives ||
 ||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models ||
-|1440-1510 | _Flash Talks_ | Juan Tolento | Radiation ||
+|1440-1510 | _Flash Talks_ | Juan Tolento | Refining the treatment of shortwave radiation in E3SM ||
 ||| Mansi Joshi | Thermo ice growth using Icepack model in the Weddell Sea ||
 ||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales ||
 ||| Olivia Doty | Freshwater ice in large lakes ||
