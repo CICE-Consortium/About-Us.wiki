@@ -33,7 +33,7 @@ Promo Code: **SFEHI2023**
 |------|----|----|----|----|
 || **Introduction** |Chair: <br/>Elizabeth Hunke|||
 | 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals ||
-| 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [pdf]() |
+| 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses |  |
 | 1030-1100 | Break || _Coffee, tea, pastries_ ||
 ||||||
 || **Wave-Ice Interactions** |Chair: <br/>Till Rasmussen|||
