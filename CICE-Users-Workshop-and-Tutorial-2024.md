@@ -27,6 +27,7 @@ Hit agree to term and conditions.
 Promo Code: **SFEHI2023**
 
 ## Agenda
+[pdf](https://drive.google.com/file/d/1M24b0CFb0_Dk89ryE17ReFclDbFesGqF/view?usp=drive_link)
 ### Day 1: May 21, 2024
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
