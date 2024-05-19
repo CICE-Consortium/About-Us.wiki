@@ -66,7 +66,7 @@ Promo Code: **SFEHI2023**
 | 1600-1610 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective ||
 | 1610-1615 | _Flash Talk_ | Philippe Blain | Landfast ice ||
 | 1610-1615 || Till Rasmussen | 1D EVP ||
-| 1615-1700 | _Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
+| 1615-1700 | _Roundtable Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
 ||||||
 |1800- | Dinner | [Sign up](https://docs.google.com/spreadsheets/d/153SmTju-38VNHayR_gFAcPBkrVrrEi1tOMBrZ7YNZBQ/edit?usp=sharing) ||[Casa Chimayo](https://www.casachimayosantafe.com/)|
 ||||||
