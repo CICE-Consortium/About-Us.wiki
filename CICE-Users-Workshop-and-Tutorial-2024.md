@@ -118,9 +118,9 @@ Promo Code: **SFEHI2023**
 || **Tutorial** | Dave Bailey and <br/>the Consortium team |||
 | 0930-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
 | 0945-1000 | Break || _Coffee, tea, pastries_ ||
-| 1000-1200 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
+| 1000-1200 | _Tutorial_ |||[doc](https://docs.google.com/document/d/1YZch4eZARF6ta1OAC3hUax2ZUer9V5p_SuxwWXtq21U/edit?usp=sharing)|
 | 1200-1330 | Working Lunch || _Chicken and Vegetarian entrees, salad and sides_ ||
-| 1330-1500 | _Tutorial_ |||[readthedocs](https://cice-consortium-icepack.readthedocs.io/en/main/appendices/tutorial.html)|
+| 1330-1500 | _Tutorial_ |||[doc](https://docs.google.com/document/d/1YZch4eZARF6ta1OAC3hUax2ZUer9V5p_SuxwWXtq21U/edit?usp=sharing)|
 ||||||
 | 1500-1600 | _Discussion, Q&A_ ||||
 ||||||
