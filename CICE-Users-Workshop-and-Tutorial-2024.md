@@ -33,11 +33,11 @@ Promo Code: **SFEHI2023**
 |------|----|----|----|----|
 || **Introduction** |Chair: <br/>Elizabeth Hunke|||
 | 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals ||
-| 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses |  |
+| 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [pdf](https://zenodo.org/records/11264197) |
 | 1030-1100 | Break || _Coffee, tea, pastries_ ||
 ||||||
 || **Wave-Ice Interactions** |Chair: <br/>Till Rasmussen|||
-| 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution||
+| 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution|[pdf](https://zenodo.org/records/11264197)|
 | 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements ||
 ||| Lettie Roach | Wave-ice modeling in CICE/Icepack ||
 | 1140-1210 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone ||
@@ -51,7 +51,7 @@ Promo Code: **SFEHI2023**
 | 1230-1400 | Lunch || _On your own_||
 ||||||
 ||**Atmosphere-Ocean-Ice Interactions** |Chair: <br/>Alek Petty|||
-| 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation ||
+| 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation |[pdf](https://zenodo.org/records/11264197)|
 | 1410-1440 |_Featured Talks_| Melinda Webster | Frozen fusion: uniting sea ice observational and modeling perspectives ||
 ||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models ||
 |1440-1510 | _Flash Talks_ | Juan Tolento | Refining the treatment of shortwave radiation in E3SM ||
@@ -64,7 +64,7 @@ Promo Code: **SFEHI2023**
 |1540-1600| Break ||||
 ||||||
 || **Dynamics & Roundtable** |Chair: <br/>Elizabeth Hunke|||
-| 1600-1610 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective ||
+| 1600-1610 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective |[pdf](https://zenodo.org/records/11264197)|
 | 1610-1615 | _Flash Talk_ | Philippe Blain | Landfast ice ||
 | 1610-1615 || Till Rasmussen | 1D EVP ||
 | 1615-1700 | _Roundtable Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
@@ -78,7 +78,7 @@ Promo Code: **SFEHI2023**
 |------|----|----|----|----|
 | 0915-0930 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
 ||**Data Integration and Assimilation**|Chair: <br/>Erin Thomas|||
-| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE ||
+| 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE |[pdf](https://zenodo.org/records/11264197)|
 | 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
 ||| Dave Bailey | Melt ponds ||
 ||| Ben Reeder | Sea ice property inference using cryophones ||
@@ -95,7 +95,7 @@ Promo Code: **SFEHI2023**
 ||||||
 || **Community Advances in <br/>CICE/Icepack Modeling I** |Chair: <br/>Rick Allard|||
 | 1330-1340 | _Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics ||
-| 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack ||
+| 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack |[pdf](https://zenodo.org/records/11264197)|
 | 1355-1415 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
 ||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations ||
 ||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity ||
@@ -112,11 +112,11 @@ Promo Code: **SFEHI2023**
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
 || **Community Advances in <br/>CICE/Icepack Modeling II** |Chair: <br/>Rick Allard|||
-| 0900-0915 |_Deeper Dive_| Elizabeth Hunke | Tracer Infrastructure ||
+| 0900-0915 |_Deeper Dive_| Elizabeth Hunke | Tracer Infrastructure |[pdf](https://zenodo.org/records/11264197)|
 | 0915-0930 |_Featured Talk_| Maddie Smith | New Tracers in Icepack ||
 ||||||
 || **Tutorial** | Dave Bailey and <br/>the Consortium team |||
-| 0930-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output ||
+| 0930-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output |[pdf](https://zenodo.org/records/11264197)|
 | 0945-1000 | Break || _Coffee, tea, pastries_ ||
 | 1000-1200 | _Tutorial_ |||[doc](https://docs.google.com/document/d/1YZch4eZARF6ta1OAC3hUax2ZUer9V5p_SuxwWXtq21U/edit?usp=sharing)|
 | 1200-1330 | Working Lunch || _Chicken and Vegetarian entrees, salad and sides_ ||
