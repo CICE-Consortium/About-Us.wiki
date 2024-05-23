@@ -155,6 +155,12 @@ We’re getting a little ahead with respect to documentation but to keep your fo
       git pull upstream main
       git push origin main
 
+The upstream branches and tags are NOT updated with the above commands.  If you want to update the branches and tags, also do
+
+      git fetch upstream --tags
+      git push origin --tags
+
+
 and for CICE
 
       git clone https://github.com/username/CICE 
@@ -162,6 +168,8 @@ and for CICE
       git remote add upstream https://github.com/CICE-Consortium/CICE
       git pull upstream main
       git push origin main
+      git fetch upstream --tags
+      git push origin --tags
       git submodule update --init
 
 This entire process clones your fork main which creates a local repo and sandbox, pulls changes from the CICE-Consortium (ie. upstream) main into your local sandbox (which commits those changes to your local repository), and pushes those changes to your fork (origin).  Finally, you will probably want to formally update the submodule in case the pull from the upstream is pointing to a different version.  We encourage all users to NOT commit local changes to main (always work on a branch), and to keep the fork main up to date with the consortium main.
