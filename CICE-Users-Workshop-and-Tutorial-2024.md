@@ -1,5 +1,7 @@
 ## May 21-23, 2024
 
+[Workshop Announcement and Registration Website](https://web.cvent.com/event/9783284e-f6fa-42fb-b690-994de24c9c5c/summary)
+
 ## Venue
 Hilton Santa Fe Historic Plaza    
 100 Sandoval Street, Santa Fe, NM 87501    
