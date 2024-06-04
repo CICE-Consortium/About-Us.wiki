@@ -7,25 +7,6 @@ Hilton Santa Fe Historic Plaza
 
 All sessions will be held in Ballrooms A & B
 
-
-## Video teleconference information
-
-Microsoft Teams [Need help?](https://aka.ms/JoinTeamsMeeting?omkt=en-US)     
-[Join the meeting now](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OGNjZjRkZTgtODJmMS00YTlkLTljNTktMWNmMmNhZmU3MDFk%40thread.v2/0?context=%7b%22Tid%22%3a%225216f00a-5b2e-4784-b2d3-ed19b748fd60%22%2c%22Oid%22%3a%226b094f23-92e4-44f6-8d80-801095846824%22%7d)     
-Meeting ID: 219 444 803 253     
-Passcode: JsVHaT     
-Dial in by phone     
-[+1 575-323-9652,,794820724#](tel:+15753239652,,794820724#) United States, Las Cruces     
-[Find a local number](https://dialin.teams.microsoft.com/729dbcdc-4739-4781-a749-3e4d45b78024?id=794820724)     
-Phone conference ID: 794 820 724#
-
-## Conference room wifi
-
-Network Name: **Hilton Honors**     
-When the splash page comes up, at the bottom under guest name and room number will be an underlined option stating "I have a promotional code" - click that link.     
-Hit agree to term and conditions.     
-Promo Code: **SFEHI2023**
-
 ## Agenda
 [pdf](https://drive.google.com/file/d/1M24b0CFb0_Dk89ryE17ReFclDbFesGqF/view?usp=drive_link)
 ### Day 1: May 21, 2024
