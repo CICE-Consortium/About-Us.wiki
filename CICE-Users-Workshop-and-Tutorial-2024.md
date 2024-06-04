@@ -3,7 +3,7 @@
 ## Venue
 Hilton Santa Fe Historic Plaza    
 100 Sandoval Street, Santa Fe, NM 87501    
-[www.hiltonsantafe.com](https://www.hilton.com/en/hotels/sfehihf-hilton-santa-fe-historic-plaza/?SEO_id=GMB-AMER-HH-SFEHIHF&y_source=1_MTIyMDc1OS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D)
+[www.hiltonsantafe.com](https://www.hilton.com/en/hotels/sfehihf-hilton-santa-fe-historic-plaza/?SEO_id=GMB-AMER-HH-SFEHIHF&y_source=1_MTIyMDc1OS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D)    
 Ballrooms A & B
 
 ## Agenda
