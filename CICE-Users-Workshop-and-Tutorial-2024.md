@@ -14,14 +14,14 @@ Ballrooms A & B
 | Time | Session | Speaker | Presentation title or topic | Link | 
 |------|----|----|----|----|
 || **Introduction** |Chair: <br/>Elizabeth Hunke|||
-| 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals ||
-| 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [pdf](https://zenodo.org/records/11264197) |
+| 0900-0930 || Elizabeth Hunke | Welcome, Introductions, Workshop Goals |[welcome+overview](https://drive.google.com/file/d/1c-SawtxLXzxmjvDdWLkXdH67h_TJiJ5F/view?usp=drive_link)|
+| 0930-1030 || Consortium Team | Overview of CICE / Icepack Capabilities and Uses | [Consortium updates](https://drive.google.com/file/d/1aVQLFjB9V_EUn3jBwNAdAHQDINTddn34/view?usp=drive_link) |
 | 1030-1100 | Break || _Coffee, tea, pastries_ ||
 ||||||
 || **Wave-Ice Interactions** |Chair: <br/>Till Rasmussen|||
 | 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution|[pdf](https://zenodo.org/records/11264197)|
-| 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements ||
-||| Lettie Roach | Wave-ice modeling in CICE/Icepack ||
+| 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements |[pdf](https://drive.google.com/file/d/1siNXJ1F1vQJccuQaJE9wCUj7NEznJ032/view?usp=drive_link)|
+||| Lettie Roach | Wave-ice modeling in CICE/Icepack |[pdf](https://drive.google.com/file/d/1GPebgM2EkWqYGNHi3DNugPx_Gv0u1L-k/view?usp=drive_link)|
 | 1140-1210 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone ||
 ||| Mark Orzech | Wave-ice boundary layer in marginal ice zone ||
 ||| Vincent Denarié | Modeling the granular MIZ ||
@@ -34,13 +34,13 @@ Ballrooms A & B
 ||||||
 ||**Atmosphere-Ocean-Ice Interactions** |Chair: <br/>Alek Petty|||
 | 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation |[pdf](https://zenodo.org/records/11264197)|
-| 1410-1440 |_Featured Talks_| Melinda Webster | Frozen fusion: uniting sea ice observational and modeling perspectives ||
-||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models ||
-|1440-1510 | _Flash Talks_ | Juan Tolento | Refining the treatment of shortwave radiation in E3SM ||
-||| Mansi Joshi | Thermodynamic ice growth using ICESat-2, and CICE Icepack in Weddell Sea ||
-||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales ||
-||| Olivia Doty | Freshwater ice in large lakes ||
-||| Bin Zhao | NASA's coupling approach ||
+| 1410-1440 |_Featured Talks_| Melinda Webster | Frozen fusion: uniting sea ice observational and modeling perspectives |[pdf](https://drive.google.com/file/d/1E2vDUTUaaxMf2_tjybAlw-IRmBRq8M0o/view?usp=drive_link)|
+||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models |[pdf])https://drive.google.com/file/d/1I3stnyduGNRCeiGrRMg66VV7rx2dEbtR/view?usp=drive_link)|
+|1440-1510 | _Flash Talks_ | Juan Tolento | Refining the treatment of shortwave radiation in E3SM |[pdf](https://drive.google.com/file/d/1qnnZ0sf8TL0LtuU1b71yFHWmuxOMq_Bn/view?usp=drive_link)|
+||| Mansi Joshi | Thermodynamic ice growth using ICESat-2, and CICE Icepack in Weddell Sea |[pdf](https://drive.google.com/file/d/1wCCn8GqkqInaXXY8w5COwFFKHFjZZBgy/view?usp=drive_link)|
+||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales |[pdf](https://drive.google.com/file/d/1Ko7NUbjwMAcW3vuXEx8Nm4b6QusFGdkD/view?usp=drive_link)|
+||| Olivia Doty | Freshwater ice in large lakes |[pdf](https://drive.google.com/file/d/1kQEGoRXfq_RFCHbnhq1XBhj-dq4gmimT/view?usp=drive_link)|
+||| Bin Zhao | NASA's coupling approach |[pdf](https://drive.google.com/file/d/1zz-n9M86Q2ihdgg0QLLi2_nkh8aIm4Lg/view?usp=drive_link)|
 ||| Alice DuVivier | Investigating coupled processes with CESM ||
 |1510-1540| _Discussion_ || _What matters when, and why?_  ||
 |1540-1600| Break ||||
@@ -70,8 +70,8 @@ Ballrooms A & B
 ||| Alek Petty | Using CICE to inform future sea ice observation needs ||
 | 1010-1030 | Break || _Coffee, tea, pastries_ ||
 | 1030-1145 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
-| 1145-1200|Future workshops|Alice DuVivier <br/>Melinda Webster|Sikumiut Field School||
-|||Till Rasmussen|International Ice Charting Working Group||
+| 1145-1200|Future workshops|Alice DuVivier <br/>Melinda Webster|Sikumiut Field School|[pptx](https://docs.google.com/presentation/d/1k-nfsdvi--8EggC6YMCW1Sp_e56cp3vj/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
+|||Till Rasmussen|International Ice Charting Working Group|[pptx](https://docs.google.com/presentation/d/1a3LDZIKIZzmEfCeeyyfuwH8nDtVa2WOR/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 ||||||
 | 1200-1330 | Lunch || _On your own_ ||
 ||||||
@@ -82,7 +82,7 @@ Ballrooms A & B
 ||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations ||
 ||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity ||
 ||| Chris Horvat | A CICE-based DEM in a process model CESM ||
-| 1415-1430 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows ||
+| 1415-1430 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows |[pdf](https://drive.google.com/file/d/1TvfovUfX1qoVtSf2S97JcP2Fk3T6oP3y/view?usp=drive_link)|
 | 1430-1500 | Break ||||
 | 1500-1600 | _Discussion_ |Chair: <br/>Tony Craig| _What is needed for the CICE/Icepack modeling community to meet its goals?_ ||
 ||||||
@@ -95,7 +95,7 @@ Ballrooms A & B
 |------|----|----|----|----|
 || **Community Advances in <br/>CICE/Icepack Modeling II** |Chair: <br/>Rick Allard|||
 | 0900-0915 |_Deeper Dive_| Elizabeth Hunke | Tracer Infrastructure |[pdf](https://zenodo.org/records/11264197)|
-| 0915-0930 |_Featured Talk_| Maddie Smith | New Tracers in Icepack ||
+| 0915-0930 |_Featured Talk_| Maddie Smith | New Tracers in Icepack |[pdf](https://drive.google.com/file/d/1KMH2kKspbXE2h2C84jt0zBbJLVErufNi/view?usp=drive_link)|
 ||||||
 || **Tutorial** | Dave Bailey and <br/>the Consortium team |||
 | 0930-0945 | _Deeper Dive_ | Dave Bailey | Icepack namelists & output |[pdf](https://zenodo.org/records/11264197)|
