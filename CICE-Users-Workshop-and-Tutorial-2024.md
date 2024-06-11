@@ -22,12 +22,12 @@ Ballrooms A & B
 | 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution|[pdf](https://zenodo.org/records/11264197)|
 | 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements |[pdf](https://drive.google.com/file/d/1siNXJ1F1vQJccuQaJE9wCUj7NEznJ032/view?usp=drive_link)|
 ||| Lettie Roach | Wave-ice modeling in CICE/Icepack |[pdf](https://drive.google.com/file/d/1GPebgM2EkWqYGNHi3DNugPx_Gv0u1L-k/view?usp=drive_link)|
-| 1140-1210 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone ||
-||| Mark Orzech | Wave-ice boundary layer in marginal ice zone ||
-||| Vincent Denarié | Modeling the granular MIZ ||
-||| Cecilia Bitz | Modeling how sea ice influences waves / attenuation ||
+| 1140-1210 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone |[pdf](https://drive.google.com/file/d/13p8WafepYKoYvgUrDBXb2XLAB_vXmPC5/view?usp=drive_link)|
+||| Mark Orzech | Wave-ice boundary layer in marginal ice zone |[pdf](https://drive.google.com/file/d/1ApeXY1eC5FdoygDayvXKCvIFWrIMdNbo/view?usp=drive_link)|
+||| Vincent Denarié | Modeling the granular MIZ |[pdf](https://drive.google.com/file/d/1GArfa3ns3gAJbFYNTKsaC0mIXlzGTK2H/view?usp=drive_link)|
+||| Cecilia Bitz | Modeling how sea ice influences waves / attenuation |[pdf](https://drive.google.com/file/d/1vSLedjzN5G5CQwlJQ9AScQ4aZ9nKjAQa/view?usp=drive_link)|
 ||| Erin Thomas | Wave-ice coupling in E3SM ||
-||| Nick Szapiro | Wave-ice coupling in NOAA UFS ||
+||| Nick Szapiro | Wave-ice coupling in NOAA UFS |[pdf](https://drive.google.com/file/d/1A9SbkHLubG9114VodIW7M46auXHJRr4K/view?usp=drive_link)|
 | 1210-1230 | _Discussion_ || _What is the state of the art in models and observations?_ ||
 ||||||
 | 1230-1400 | Lunch || _On your own_||
@@ -47,8 +47,8 @@ Ballrooms A & B
 ||||||
 || **Dynamics & Roundtable** |Chair: <br/>Elizabeth Hunke|||
 | 1600-1610 | _Deeper Dive_| Elizabeth Hunke | Dynamics / A historical perspective |[pdf](https://zenodo.org/records/11264197)|
-| 1610-1615 | _Flash Talk_ | Philippe Blain | Landfast ice ||
-| 1610-1615 || Till Rasmussen | 1D EVP ||
+| 1610-1615 | _Flash Talk_ | Philippe Blain | Landfast ice |[pdf](https://drive.google.com/file/d/1m4NyDGwh-x4f3AjNQn86SSUUoL2D4ATQ/view?usp=drive_link)|
+| 1610-1615 || Till Rasmussen | 1D EVP |[pdf](https://docs.google.com/presentation/d/14GOJVfQeTGNZdCdo6zNednahKvrKVOEP/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 | 1615-1700 | _Roundtable Discussion_ || _Future CICE/Icepack Development Directions & Requirements_ ||
 ||||||
 |1800- | Dinner | [Sign up](https://docs.google.com/spreadsheets/d/153SmTju-38VNHayR_gFAcPBkrVrrEi1tOMBrZ7YNZBQ/edit?usp=sharing) ||[Casa Chimayo](https://www.casachimayosantafe.com/)|
@@ -63,9 +63,9 @@ Ballrooms A & B
 | 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE |[pdf](https://zenodo.org/records/11264197)|
 | 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements |[pdf](https://drive.google.com/file/d/1NRI_uNrJB24wMkUGig20eo2ozAZBbKi_/view?usp=drive_link)|
 ||| Dave Bailey | Melt ponds ||
-||| Ben Reeder | Sea ice property inference using cryophones ||
-||| Chris Riedel | Sea Ice Data Assimilation with DART ||
-||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
+||| Ben Reeder | Sea ice property inference using cryophones |[pdf](https://drive.google.com/file/d/1ccnBuF-x31OLJwwAFebtyK2dSCinxKaV/view?usp=drive_link)|
+||| Chris Riedel | Sea Ice Data Assimilation with DART |[pdf](https://drive.google.com/file/d/1RAkExkUaCUV4n-kjHyCFdduYO5cZ3ETP/view?usp=drive_link)|
+||| Dorukhan Ardag | Sea ice data assimilation with JEDI |[pdf](https://drive.google.com/file/d/1ItJ_Pwlz0EORrLQLF8KPzSRQRkjyyhm4/view?usp=drive_link)|
 ||| Neil Barton | Recent UFS testing results with updates in sea ice |[pdf](https://drive.google.com/file/d/1TKVKOcdj-4epBIIWILiBBFWXRSJyPdII/view?usp=drive_link)|
 ||| Alek Petty | Using CICE to inform future sea ice observation needs |[pdf](https://drive.google.com/file/d/1vydlQdCcULY8PBscguLbJkFDEzdNUQHC/view?usp=drive_link)|
 | 1010-1030 | Break || _Coffee, tea, pastries_ ||
@@ -81,7 +81,7 @@ Ballrooms A & B
 | 1355-1415 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
 ||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations |[pdf](https://drive.google.com/file/d/15UKhj-Om5ivrvpUFNzhAvdtnUrQqiX7l/view?usp=drive_link)|
 ||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity |[pdf](https://drive.google.com/file/d/1t7C6__QFxmkDnoIs9OMktaZ9D025p6Mx/view?usp=drive_link)|
-||| Chris Horvat | A CICE-based DEM in a process model CESM |[pdf](https://docs.google.com/presentation/d/1JO3OkgXCTQT85v_Nwsf6sTS9cuutRDxr/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
+||| Chris Horvat | A CICE-based DEM in a process model CESM |[pptx](https://docs.google.com/presentation/d/1JO3OkgXCTQT85v_Nwsf6sTS9cuutRDxr/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 | 1415-1430 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows |[pdf](https://drive.google.com/file/d/1TvfovUfX1qoVtSf2S97JcP2Fk3T6oP3y/view?usp=drive_link)|
 | 1430-1500 | Break ||||
 | 1500-1600 | _Discussion_ |Chair: <br/>Tony Craig| _What is needed for the CICE/Icepack modeling community to meet its goals?_ ||
