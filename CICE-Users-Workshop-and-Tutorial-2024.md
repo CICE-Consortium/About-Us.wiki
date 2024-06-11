@@ -61,13 +61,13 @@ Ballrooms A & B
 | 0915-0930 || Elizabeth Hunke | Opening Remarks and Goals for Day 2 ||
 ||**Data Integration and Assimilation**|Chair: <br/>Erin Thomas|||
 | 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE |[pdf](https://zenodo.org/records/11264197)|
-| 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements ||
+| 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements |[pdf](https://drive.google.com/file/d/1NRI_uNrJB24wMkUGig20eo2ozAZBbKi_/view?usp=drive_link)|
 ||| Dave Bailey | Melt ponds ||
 ||| Ben Reeder | Sea ice property inference using cryophones ||
 ||| Chris Riedel | Sea Ice Data Assimilation with DART ||
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI ||
-||| Neil Barton | Recent UFS testing results with updates in sea ice ||
-||| Alek Petty | Using CICE to inform future sea ice observation needs ||
+||| Neil Barton | Recent UFS testing results with updates in sea ice |[pdf](https://drive.google.com/file/d/1TKVKOcdj-4epBIIWILiBBFWXRSJyPdII/view?usp=drive_link)|
+||| Alek Petty | Using CICE to inform future sea ice observation needs |[pdf](https://drive.google.com/file/d/1vydlQdCcULY8PBscguLbJkFDEzdNUQHC/view?usp=drive_link)|
 | 1010-1030 | Break || _Coffee, tea, pastries_ ||
 | 1030-1145 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
 | 1145-1200|Future workshops|Alice DuVivier <br/>Melinda Webster|Sikumiut Field School|[pptx](https://docs.google.com/presentation/d/1k-nfsdvi--8EggC6YMCW1Sp_e56cp3vj/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
