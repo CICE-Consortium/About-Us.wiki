@@ -35,7 +35,7 @@ Ballrooms A & B
 ||**Atmosphere-Ocean-Ice Interactions** |Chair: <br/>Alek Petty|||
 | 1400-1410 | _Deeper Dive_| Dave Bailey | Radiation |[pdf](https://zenodo.org/records/11264197)|
 | 1410-1440 |_Featured Talks_| Melinda Webster | Frozen fusion: uniting sea ice observational and modeling perspectives |[pdf](https://drive.google.com/file/d/1E2vDUTUaaxMf2_tjybAlw-IRmBRq8M0o/view?usp=drive_link)|
-||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models |[pdf])https://drive.google.com/file/d/1I3stnyduGNRCeiGrRMg66VV7rx2dEbtR/view?usp=drive_link)|
+||| Andrew Roberts | Unlocking advanced sea ice coupling in Earth system models |[pdf](https://drive.google.com/file/d/1I3stnyduGNRCeiGrRMg66VV7rx2dEbtR/view?usp=drive_link)|
 |1440-1510 | _Flash Talks_ | Juan Tolento | Refining the treatment of shortwave radiation in E3SM |[pdf](https://drive.google.com/file/d/1qnnZ0sf8TL0LtuU1b71yFHWmuxOMq_Bn/view?usp=drive_link)|
 ||| Mansi Joshi | Thermodynamic ice growth using ICESat-2, and CICE Icepack in Weddell Sea |[pdf](https://drive.google.com/file/d/1wCCn8GqkqInaXXY8w5COwFFKHFjZZBgy/view?usp=drive_link)|
 ||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales |[pdf](https://drive.google.com/file/d/1Ko7NUbjwMAcW3vuXEx8Nm4b6QusFGdkD/view?usp=drive_link)|
