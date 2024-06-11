@@ -79,9 +79,9 @@ Ballrooms A & B
 | 1330-1340 | _Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics |[pdf](https://zenodo.org/records/11264197)|
 | 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack ||
 | 1355-1415 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
-||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations ||
-||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity ||
-||| Chris Horvat | A CICE-based DEM in a process model CESM ||
+||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations |[pdf](https://drive.google.com/file/d/15UKhj-Om5ivrvpUFNzhAvdtnUrQqiX7l/view?usp=drive_link)|
+||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity |[pdf](https://drive.google.com/file/d/1t7C6__QFxmkDnoIs9OMktaZ9D025p6Mx/view?usp=drive_link)|
+||| Chris Horvat | A CICE-based DEM in a process model CESM |[pdf](https://docs.google.com/presentation/d/1JO3OkgXCTQT85v_Nwsf6sTS9cuutRDxr/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 | 1415-1430 | _Featured Talk_ | Anton Steketee | Advances in CICE Model Software and Workflows |[pdf](https://drive.google.com/file/d/1TvfovUfX1qoVtSf2S97JcP2Fk3T6oP3y/view?usp=drive_link)|
 | 1430-1500 | Break ||||
 | 1500-1600 | _Discussion_ |Chair: <br/>Tony Craig| _What is needed for the CICE/Icepack modeling community to meet its goals?_ ||
