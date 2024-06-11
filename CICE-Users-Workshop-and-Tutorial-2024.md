@@ -41,7 +41,7 @@ Ballrooms A & B
 ||| Chelsea Parker | Modeling sea ice - atmosphere interactions across scales |[pdf](https://drive.google.com/file/d/1Ko7NUbjwMAcW3vuXEx8Nm4b6QusFGdkD/view?usp=drive_link)|
 ||| Olivia Doty | Freshwater ice in large lakes |[pdf](https://drive.google.com/file/d/1kQEGoRXfq_RFCHbnhq1XBhj-dq4gmimT/view?usp=drive_link)|
 ||| Bin Zhao | NASA's coupling approach |[pdf](https://drive.google.com/file/d/1zz-n9M86Q2ihdgg0QLLi2_nkh8aIm4Lg/view?usp=drive_link)|
-||| Alice DuVivier | Investigating coupled processes with CESM ||
+||| Alice DuVivier | Investigating coupled processes with CESM |[pdf](https://drive.google.com/file/d/14xCXMCsaK53oZpOTQeTL__t-j3N-zjsr/view?usp=drive_link)|
 |1510-1540| _Discussion_ || _What matters when, and why?_  ||
 |1540-1600| Break ||||
 ||||||
