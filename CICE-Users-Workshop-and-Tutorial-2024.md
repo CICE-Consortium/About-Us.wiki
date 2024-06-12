@@ -20,7 +20,7 @@ Ballrooms A & B
 ||||||
 || **Wave-Ice Interactions** |Chair: <br/>Till Rasmussen|||
 | 1100-1110 |_Deeper Dive_| Elizabeth Hunke | Thermodynamics and Ice Thickness Distribution|[pdf](https://zenodo.org/records/11264197)|
-| 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements |[pdf](https://drive.google.com/file/d/1siNXJ1F1vQJccuQaJE9wCUj7NEznJ032/view?usp=drive_link)|
+| 1110-1140 |_Featured Talks_| Dany Dumont | Wave-ice observations & measurements |[pdf](https://drive.google.com/file/d/1siNXJ1F1vQJccuQaJE9wCUj7NEznJ032/view?usp=drive_link) </br>[video](https://vimeo.com/147758432?share=copy) </br>[video](https://vimeo.com/148160078)|
 ||| Lettie Roach | Wave-ice modeling in CICE/Icepack |[pdf](https://drive.google.com/file/d/1GPebgM2EkWqYGNHi3DNugPx_Gv0u1L-k/view?usp=drive_link)|
 | 1140-1210 | _Flash Talks_ | Noah Day | Unsupervised classification of the Antarctic marginal ice zone |[pdf](https://drive.google.com/file/d/13p8WafepYKoYvgUrDBXb2XLAB_vXmPC5/view?usp=drive_link)|
 ||| Mark Orzech | Wave-ice boundary layer in marginal ice zone |[pdf](https://drive.google.com/file/d/1ApeXY1eC5FdoygDayvXKCvIFWrIMdNbo/view?usp=drive_link)|
