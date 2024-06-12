@@ -26,7 +26,7 @@ Ballrooms A & B
 ||| Mark Orzech | Wave-ice boundary layer in marginal ice zone |[pdf](https://drive.google.com/file/d/1ApeXY1eC5FdoygDayvXKCvIFWrIMdNbo/view?usp=drive_link)|
 ||| Vincent Denarié | Modeling the granular MIZ |[pdf](https://drive.google.com/file/d/1GArfa3ns3gAJbFYNTKsaC0mIXlzGTK2H/view?usp=drive_link)|
 ||| Cecilia Bitz | Modeling how sea ice influences waves / attenuation |[pdf](https://drive.google.com/file/d/1vSLedjzN5G5CQwlJQ9AScQ4aZ9nKjAQa/view?usp=drive_link)|
-||| Erin Thomas | Wave-ice coupling in E3SM ||
+||| Erin Thomas | Wave-ice coupling in E3SM |[pdf](https://drive.google.com/file/d/1JxAjiGFpJ7aXJv6YI9KJlYF4W39moTEQ/view?usp=drive_link)|
 ||| Nick Szapiro | Wave-ice coupling in NOAA UFS |[pdf](https://drive.google.com/file/d/1A9SbkHLubG9114VodIW7M46auXHJRr4K/view?usp=drive_link)|
 | 1210-1230 | _Discussion_ || _What is the state of the art in models and observations?_ ||
 ||||||
@@ -62,14 +62,14 @@ Ballrooms A & B
 ||**Data Integration and Assimilation**|Chair: <br/>Erin Thomas|||
 | 0930-0935 | _Deeper Dive_| Elizabeth Hunke | Timescales and Prognostic variables in Icepack and CICE |[pdf](https://zenodo.org/records/11264197)|
 | 0935-1010 | _Flash Talks_ | Xiaochun Wang | MOSAiC ice thickness measurements |[pdf](https://drive.google.com/file/d/1NRI_uNrJB24wMkUGig20eo2ozAZBbKi_/view?usp=drive_link)|
-||| Dave Bailey | Melt ponds ||
+||| Dave Bailey | Melt ponds |[pdf](https://docs.google.com/presentation/d/1xk8lYl8Gq9OU4gr9Gm55_1wZG1aA4FAb/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 ||| Ben Reeder | Sea ice property inference using cryophones |[pdf](https://drive.google.com/file/d/1ccnBuF-x31OLJwwAFebtyK2dSCinxKaV/view?usp=drive_link)|
 ||| Chris Riedel | Sea Ice Data Assimilation with DART |[pdf](https://drive.google.com/file/d/1RAkExkUaCUV4n-kjHyCFdduYO5cZ3ETP/view?usp=drive_link)|
 ||| Dorukhan Ardag | Sea ice data assimilation with JEDI |[pdf](https://drive.google.com/file/d/1ItJ_Pwlz0EORrLQLF8KPzSRQRkjyyhm4/view?usp=drive_link)|
 ||| Neil Barton | Recent UFS testing results with updates in sea ice |[pdf](https://drive.google.com/file/d/1TKVKOcdj-4epBIIWILiBBFWXRSJyPdII/view?usp=drive_link)|
 ||| Alek Petty | Using CICE to inform future sea ice observation needs |[pdf](https://drive.google.com/file/d/1vydlQdCcULY8PBscguLbJkFDEzdNUQHC/view?usp=drive_link)|
 | 1010-1030 | Break || _Coffee, tea, pastries_ ||
-| 1030-1145 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ ||
+| 1030-1145 | _Panel Discussion_ | David Hebert <br/>Yongfei Zhang <br/>Molly Wieringa| _Expanding and applying data-model fusion concepts to improve predictions_ |[pdf](https://drive.google.com/file/d/1tCYbqjN9vWMNd3ib7PDPWGgdYlr-LHoS/view?usp=drive_link) </br>[pdf](https://drive.google.com/file/d/1F3ryXnK5cfj-2LOTzOIVA633yLakk-QT/view?usp=drive_link)|
 | 1145-1200|Future workshops|Alice DuVivier <br/>Melinda Webster|Sikumiut Field School|[pptx](https://docs.google.com/presentation/d/1k-nfsdvi--8EggC6YMCW1Sp_e56cp3vj/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 |||Till Rasmussen|International Ice Charting Working Group|[pptx](https://docs.google.com/presentation/d/1a3LDZIKIZzmEfCeeyyfuwH8nDtVa2WOR/edit?usp=drive_link&ouid=118183440821417665084&rtpof=true&sd=true)|
 ||||||
