@@ -77,7 +77,7 @@ Ballrooms A & B
 ||||||
 || **Community Advances in <br/>CICE/Icepack Modeling I** |Chair: <br/>Rick Allard|||
 | 1330-1340 | _Deeper Dive_| Elizabeth Hunke | Mushy Thermodynamics |[pdf](https://zenodo.org/records/11264197)|
-| 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack ||
+| 1340-1355 |_Featured Talk_| Nicole Jeffery | Introduction to biogeochemistry in Icepack |[pdf](https://drive.google.com/file/d/1zP3lif1riqAvVfwYKGGFBcKSvhsMqLyP/view?usp=drive_link)|
 | 1355-1415 | _Flash Talks_ | Pat Wongpan | Interannual variability of primary production by algae in Antarctic sea ice during the satellite era ||
 ||| Lorenzo Zampieri | Towards refined winter heat conduction parameterizations |[pdf](https://drive.google.com/file/d/15UKhj-Om5ivrvpUFNzhAvdtnUrQqiX7l/view?usp=drive_link)|
 ||| Andrew Roberts | Sea ice state space:  lemniscs & macroporosity |[pdf](https://drive.google.com/file/d/1t7C6__QFxmkDnoIs9OMktaZ9D025p6Mx/view?usp=drive_link)|
