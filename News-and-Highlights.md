@@ -1,12 +1,12 @@
 ***
 
-### **CICE version 6.5.1 and Icepack version 1.4.1 released**   -   *May 2024*   
-Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+### **CICE Users Workshop and Tutorial 2024** - *May 2024*
+There was a Workshop and Tutorial in Santa Fe, NM from May 21 to 23, 2024.  The agenda and talks can be viewed here, [CICE Users Workshop and Tutorial 2024](https://github.com/CICE-Consortium/About-Us/wiki/CICE-Users-Workshop-and-Tutorial-2024)
 
 ***
 
-### **CICE Users Workshop and Tutorial 2024** - *May 2024*
-There was a Workshop and Tutorial in Santa Fe, NM from May 21 to 23, 2024.  The agenda and talks can be viewed here, [CICE Users Workshop and Tutorial 2024](https://github.com/CICE-Consortium/About-Us/wiki/CICE-Users-Workshop-and-Tutorial-2024)
+### **CICE version 6.5.1 and Icepack version 1.4.1 released**   -   *May 2024*   
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
 ***
 
