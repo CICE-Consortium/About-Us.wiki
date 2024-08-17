@@ -71,8 +71,8 @@
   * Paste the results into this page and save
   * Continue to update the tag page as new test results for the release tag are produced
 - [ ] Verify the output link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) is working and pointing to reasonable data
-  * For Icepack, run "run_testoutput.csh" on the release version and add a new output page to the wiki
-  * For CICE,
+  * For Icepack, use "run_testoutput.csh" to generate plots for the release version then add a new output page to the wiki
+  * For CICE, edit "ciceplots.csh", run the script, and add a new output page to the wiki
 - [ ] Add the zenodo link
   * Create the zenodo page at zenodo
   * Edit the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
