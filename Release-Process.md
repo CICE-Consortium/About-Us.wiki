@@ -53,11 +53,9 @@
 - [ ] Verify the html and pdf links in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * If they don't exist, trigger readthedocs manually
     * login to readthedocs.org
-    * got to "My Projects"
     * click on "cice-consortium cice"
-    * click on "Versions"
-    * click "Activate" on the new tag at the bottom of the page
-    * click on "Active" and "Save"
+    * click on "Add Version"
+    * search for version, click "Activate"
   * Wait a few minutes and verify the html and pdf links in [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
 - [ ] Update the tests link in the [Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table)
   * Go to [Test Results](https://github.com/CICE-Consortium/Test-Results/wiki) wiki page
