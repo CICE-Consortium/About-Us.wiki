@@ -44,6 +44,7 @@
 
 ### Internal Documentation
 * [Release Process](https://github.com/CICE-Consortium/About-Us/wiki/Release-Process)
+* [Automated Testing](https://github.com/CICE-Consortium/About-Us/wiki/Automated-Testing)
 * [LCOV Installation](https://github.com/CICE-Consortium/About-Us/wiki/LCOV-Installation)
 
 ***
