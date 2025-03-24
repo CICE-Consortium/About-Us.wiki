@@ -1,4 +1,27 @@
 
+Use of gcov/lcov is supported with the gnu compiler and is currently working on Derecho.  Coverage testing is turned on at the cice.setup and icepack.setup command line with the --coverage argument.  That typically looks like
+
+    ./cice.setup --suite first_suite,prod_suite,base_suite,travis_suite,decomp_suite,reprosum_suite,io_suite,omp_suite,gridsys_suite,perf_suite,quick_suite,unittest_suite -m derecho -e gnu --testid T${date} --coverage
+
+or 
+
+    ./icepack.setup --suite base_suite,io_suite,travis_suite,quick_suite -m derecho -e gnu --testid T${date} --coverage
+
+The --coverage flag does several things.  The ICE_COVERAGE flag is set to true in the icepack.settings or cice.settings file.  This triggers extra compiler flags
+
+    FFLAGS   += -O0 -g -fprofile-arcs -ftest-coverage
+    CFLAGS   += -O0 -g -coverage
+    LDFLAGS  += -g -ftest-coverage -fprofile-arcs
+
+set in the configuration/scripts/machines/Macros file.  Finally, a post-processing script, report_lcov.csh is run after the suite is complete.  This extracts the coverage information and then posts the results at https://apcraig.github.io/.  For CICE, there are some extra steps.  The CICE sandbox is copied to a new location before compilation begins and !LCOV_EXCL_LINE are added to the end of Fortran continuation lines to improve coverage reporting.
+
+The post-processing part of coverage testing can be time consuming.
+
+***
+
+# The Process below is no longer used, but will be preserved for historical purposes.
+
+***
 
 ## Check if lcov already exists
 
