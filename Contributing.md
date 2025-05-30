@@ -55,4 +55,11 @@ The CICE and Icepack model documentation source is in the `doc/source` folder of
 ### Code review and merging process
 Your pull request will be reviewed by members of the Consortium. You might be asked to polish your PR, add tests or modify documentation before it is merged into the `main` branch. Please respond to this feedback and feel free to ask questions. Once the reviewers are satisfied with the pull request, it will be merged into the `main` branch. Any forward development at this point should happen in a new branch.
 
-
+### About the CICE copyrighted software:
+ 
+The CICE code was originally developed and copyrighted in 1998 by the University of California, the management and operations (M&O) contractor at the time for Los Alamos National Laboratory (LANL) on behalf of the US Department of Energy (DOE).  Software code and copyrights developed at LANL are transferred from the original M&O contractor to each successive M&O contractor for LANL.  In the case of the CICE copyrighted software, the code and copyrights have been transferred as follows:
+ 
+- 2017: from UC to Los Alamos National Security LLC (LANS). During this period, the CICE code was updated from version 5.1.2 to version 6, which was released under the BSD-3 OSI Open-Source license as open-source software. 
+- 2018: from LANS to Triad National Security, LLC (Triad).  Triad continues to provide CICE software as an Open-Source release under BSD-3.  New developments created external to LANL may be copyrightable by their developers/owners in accordance with copyright law and other requirements. 
+ 
+This is not intended as legal advice. For additional copyright information, please contact your legal representative.  For questions related to the CICE software, please contact the Consortium.
