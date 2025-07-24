@@ -27,7 +27,7 @@
   * run "cice.setup --version", then "cice.setup --setvers 6.0.2", then confirm with "cice.setup --version"
   * check release date in zenodo template
   * commit and create a PR
-- [ ] Review zenodo.json template, test in sandbox.zenodo.org (see https://github.com/CICE-Consortium/About-Us/wiki/Release-Process#testing-zenodojson-updates-prior-to-release)
+- [ ] Review the zenodo.json template, test in sandbox.zenodo.org if it has changed since last release (see https://github.com/CICE-Consortium/About-Us/wiki/Release-Process#testing-zenodojson-updates-prior-to-release)
 - [ ] Review Copyright and PR updates if needed (https://docs.google.com/document/d/1S6bdbJg4VpqkoO12p2Zap3JbLNnPHbSJhHWF4jwzwtQ) and check copyrights in code.
 - [ ] Verify that html and pdf documentation is generated fine on current main, commit/PR any fixes
 - [ ] Test release candidate on multiple platforms (after all PRs are complete)
