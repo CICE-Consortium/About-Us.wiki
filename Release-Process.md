@@ -27,7 +27,7 @@
   * run "cice.setup --version", then "cice.setup --setvers 6.0.2", then confirm with "cice.setup --version"
   * check release date in zenodo template
   * commit and create a PR
-- [ ] Review zenodo.json template, test in sandbox.zenodo.org
+- [ ] Review zenodo.json template, test in sandbox.zenodo.org (see below)
 - [ ] Review Copyright and PR updates if needed (https://docs.google.com/document/d/1S6bdbJg4VpqkoO12p2Zap3JbLNnPHbSJhHWF4jwzwtQ) and check copyrights in code.
 - [ ] Verify that html and pdf documentation is generated fine on current main, commit/PR any fixes
 - [ ] Test release candidate on multiple platforms (after all PRs are complete)
@@ -148,4 +148,25 @@ Template:
 - [ ] Access right:  Open Access
 - [ ] License:  "Creative Commons Attribution 4.0 International"
 - [ ] Save and Publish
+
+-----------------------------------------
+#### **Testing zenodo.json Updates Prior to Release***
+
+Zenodo information is saved in the .zenodo.json file that's in the main directory of Icepack and CICE.  If these files have changed since the last release, they should be tested prior to the official release.  This can be done by creating a test release and tag in a fork and using sandbox.zenodo.org to verify a fake DOI is produced correctly.  This testing should NOT be done from the CICE-Consortium Repositories, use a private fork.  We do not want to populate the CICE-Consortium repositories with test releases.  To test zenodo, do the following,
+
+- Logon to sandbox.zenodo.org with your github login
+- Click on My Account -> Github
+- Enable your repository, this is probably your personal fork of Icepack and/or CICE.  We do NOT want to use the CICE-Consortium repositories for this testing
+- Got to github, create a release tag in the repository
+  - Go to your fork/repository
+  - Click on "Create a new release" under Releases on the right hand side
+  - In "Select tag", create a new tag like "zenodotest01" and hit "create new tag" in that box.
+  - In the "Target" window, point to the branch of interest
+  - Add a title and some cursory release notes
+  - Click the "Set as a pre-release" box.  This is not important but just marks the release in your github fork at pre-release.
+  - Click "Publish Release"
+- Go back to sandbox.zenodo.org.  The fake DOIs should be visible in your "dashboard".  If the DOIs were not generated, there should be some error messages somewhere.
+- Notes
+  - Make sure you are testing a branch with the latest .zenodo.json file
+  - After everything is reviewed and working, you can delete the tag/release in your fork if you like
 
