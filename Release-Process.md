@@ -152,7 +152,7 @@ Template:
 -----------------------------------------
 #### **Testing zenodo.json Updates Prior to Release***
 
-Zenodo information is saved in the .zenodo.json file that's in the main directory of Icepack and CICE.  If these files have changed since the last release, they should be tested prior to the official release.  This can be done by creating a test release and tag in a fork and using sandbox.zenodo.org to verify a fake DOI is produced correctly.  This testing should NOT be done from the CICE-Consortium Repositories, use a private fork.  We do not want to populate the CICE-Consortium repositories with test releases.  To test zenodo, do the following,
+Zenodo information is saved in the .zenodo.json file that's in the main directory of Icepack and CICE.  If these files have changed since the last release, they should be tested prior to the official release.  This can be done by creating a fake tag and release in a fork and then the .zenodo.json file can be verified using sandbox.zenodo.org.  This testing should NOT be done from the CICE-Consortium Repositories, use a private fork.  We do not want to populate the CICE-Consortium repositories with fake releases.  To test zenodo, do the following,
 
 - Logon to sandbox.zenodo.org with your github login
 - Click on My Account -> Github
@@ -165,8 +165,8 @@ Zenodo information is saved in the .zenodo.json file that's in the main director
   - Add a title and some cursory release notes
   - Click the "Set as a pre-release" box.  This is not important but just marks the release in your github fork at pre-release.
   - Click "Publish Release"
-- Go back to sandbox.zenodo.org.  The fake DOIs should be visible in your "dashboard".  If the DOIs were not generated, there should be some error messages somewhere.
+- Go back to sandbox.zenodo.org.  The fake DOIs should be visible in your "dashboard".  If the DOIs were not generated, there should be some error messages somewhere.  Fix the .zenodo.json file and test again with a new fake release.
 - Notes
   - Make sure you are testing a branch with the latest .zenodo.json file
-  - After everything is reviewed and working, you can delete the tag/release in your fork if you like
+  - After everything is reviewed and working, you can delete the tag/release in your fork
 
