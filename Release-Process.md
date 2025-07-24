@@ -156,9 +156,9 @@ Zenodo information is saved in the .zenodo.json file that's in the main director
 
 - Logon to [sandbox.zenodo.org](https://sandbox.zenodo.org) with your github login
 - Click on My Account -> Github
-- Enable your repository, this is probably your personal fork of Icepack and/or CICE.  We do NOT want to use the CICE-Consortium repositories for this testing
+- Enable your repository, this is probably your personal fork of Icepack and/or CICE (ie. github_username/Icepack).  We do NOT want to use the CICE-Consortium repositories for this testing
 - Got to github, create a release tag in the repository
-  - Go to your fork/repository
+  - Go to your fork/repository (ie. https://github.com/github_username/Icepack)
   - Click on "Create a new release" under Releases on the right hand side
   - In "Select tag", create a new tag like "zenodotest01" and hit "create new tag" in that box.
   - In the "Target" window, point to the branch of interest
