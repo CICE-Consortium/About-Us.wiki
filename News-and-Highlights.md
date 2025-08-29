@@ -1,5 +1,10 @@
 ***
 
+### **CICE version 6.6.2 and Icepack version 1.5.2 released**   -   *Aug 2025*   
+Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
+
+***
+
 ### **CICE version 6.6.1 and Icepack version 1.5.1 released**   -   *Jul 2025*   
 Updated code releases can be found at the [CICE Release Table](https://github.com/CICE-Consortium/CICE/wiki/CICE-Release-Table) and [Icepack Release Table](https://github.com/CICE-Consortium/Icepack/wiki/Icepack-Release-Table), or through our [Zenodo community](https://zenodo.org/communities/cice-consortium).
 
