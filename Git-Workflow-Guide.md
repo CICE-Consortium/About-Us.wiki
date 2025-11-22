@@ -480,6 +480,8 @@ There are times where a PR is conflicting with the destination code, where the P
      git push origin feature2
      (create pull request for feature2 branch)
 
+If updating the icepack submodule is causing issues in your CICE PR, then in the feature2 branch, update icepack, commit and push feature2 to your fork first, then pull feature and push to feature2 in your fork without committing additional changes to icepack.
+
 # Submodules
 
 ## Submodule Overview
