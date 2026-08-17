@@ -9,7 +9,7 @@ If you still need help getting started using the model after reviewing the model
 **Please do not use our issue tracker for general support questions.**
 
 [resources]: https://github.com/CICE-Consortium/About-Us/wiki/Resource-Index
-[forum]: https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/
+[forum]: https://bb.cgd.ucar.edu/cesm/forums/cice-consortium.146/
 
 ## Reporting issues
 We use GitHub issues mainly for confirmed bugs in the model and discussion of Consortium-led development tasks. 
