@@ -9,7 +9,7 @@
 * [FAQ](https://github.com/CICE-Consortium/About-Us/wiki/FAQ) (Frequently Asked Questions)
 * [Users and Citations](https://github.com/CICE-Consortium/About-Us/wiki/Users-and-Citations) (publications) that use CICE, Icepack, or a component of either model
 * [CICE Consortium Zenodo Community](https://zenodo.org/communities/cice-consortium?page=1&size=20) where datasets and code are published and assigned a DOI (Digital Object Identifier)
-* **Community** [**Forum**](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/) - **first point of contact with the Consortium**
+* **Community** [**Forum**](https://bb.cgd.ucar.edu/cesm/forums/cice-consortium.146/) - **first point of contact with the Consortium**
 
 ***
 

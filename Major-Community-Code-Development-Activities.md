@@ -1,7 +1,7 @@
 
 ## **Large or lengthy efforts to develop and validate CICE and/or Icepack**
 
-_**To include or update your project, please provide only the pertinent information in the (WHICH) thread at the [CICE Community Forum](https://xenforo.cgd.ucar.edu/cesm/forums/cice-consortium.146/).**_
+_**To include or update your project, please provide only the pertinent information in the (WHICH) thread at the [CICE Community Forum](https://bb.cgd.ucar.edu/cesm/forums/cice-consortium.146/).**_
 
 > This page is under development.  Suggestions:
 > * Add a link to here from https://github.com/CICE-Consortium/About-Us/wiki/Contributing under the “Contributing to development” section.
